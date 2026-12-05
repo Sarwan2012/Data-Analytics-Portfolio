@@ -1,0 +1,11 @@
+UPLOAD TO GITHUB
+1. Extract the ZIP file on your computer.
+2. Open your GitHub repository.
+3. Click Add file > Upload files.
+4. Open the extracted Restaurant_Sales_Analytics folder and select all its contents (Dataset, Excel, SQL, Python, PowerBI, Screenshots, README.md).
+5. Drag the selected contents into the GitHub upload area. Upload the contents, not an extra nested folder if possible.
+6. Scroll down, enter commit message: Add Restaurant Sales Analytics project.
+7. Click Commit changes.
+8. Open the repository and confirm the folders and README are visible.
+
+Before claiming the Power BI dashboard is finished, build the PBIX in Power BI Desktop using PowerBI/POWER_BI_GUIDE.md and upload the PBIX plus a dashboard screenshot.
