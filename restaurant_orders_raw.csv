@@ -1,0 +1,1201 @@
+Order_ID,Order_Date,Order_Hour,Branch,Item,Category,Quantity,Unit_Price_PKR,Discount_Percent,Gross_Sales_PKR,Net_Sales_PKR,Estimated_Cost_PKR,Payment_Method,Order_Type,Order_Status,Customer_Rating
+ORD-00001,2026-03-23,15,Clifton,Beef Burger,Fast Food,1,1100,0,1100,1100.0,532.04,Online Wallet,Dine-in,Completed,4.0
+ORD-00002,2026-01-05,11,Clifton,Chicken Biryani,Main Course,1,850,0,850,850.0,468.68,Online Wallet,Delivery,Completed,4.0
+ORD-00003,2026-02-27,15,DHA,Cold Coffee,Beverages,1,450,0,450,450.0,277.78,Cash,Dine-in,Completed,5.0
+ORD-00004,2026-02-13,18,Gulshan,Beef Burger,Fast Food,1,1100,0,1100,1100.0,564.67,Online Wallet,Takeaway,Completed,4.0
+ORD-00005,2026-02-18,22,Clifton,Beef Burger,Fast Food,1,1100,15,1100,935.0,638.9,Cash,Dine-in,Completed,5.0
+ORD-00006,2026-02-07,19,Gulshan,Beef Burger,Fast Food,3,1100,0,3300,3300.0,1712.15,Card,Takeaway,Completed,3.0
+ORD-00007,2026-02-04,17,DHA,Beef Burger,Fast Food,2,1100,0,2200,2200.0,1229.53,Online Wallet,Delivery,Completed,4.0
+ORD-00008,2026-03-29,11,DHA,Pepperoni Pizza,Pizza,3,1900,0,5700,5700.0,2733.45,Cash,Dine-in,Completed,5.0
+ORD-00009,2026-03-14,22,DHA,Pepperoni Pizza,Pizza,1,1900,5,1900,1805.0,993.44,Cash,Dine-in,Completed,5.0
+ORD-00010,2026-03-10,18,Gulshan,Margherita Pizza,Pizza,2,1500,5,3000,2850.0,1960.3,Online Wallet,Takeaway,Completed,3.0
+ORD-00011,2026-01-07,19,DHA,Beef Burger,Fast Food,1,1100,0,1100,1100.0,688.53,Online Wallet,Takeaway,Completed,4.0
+ORD-00012,2026-03-12,20,Clifton,Chicken Biryani,Main Course,2,850,0,1700,1700.0,1015.32,Card,Dine-in,Completed,4.0
+ORD-00013,2026-01-21,17,Gulshan,French Fries,Snacks,1,350,15,350,297.5,226.7,Online Wallet,Dine-in,Completed,5.0
+ORD-00014,2026-02-08,16,Clifton,Fresh Lime,Beverages,2,250,0,500,500.0,258.61,Cash,Delivery,Cancelled,4.0
+ORD-00015,2026-01-03,17,Gulshan,Beef Burger,Fast Food,3,1100,0,3300,3300.0,1591.45,Cash,Delivery,Completed,4.0
+ORD-00016,2026-01-09,23,Clifton,Fresh Lime,Beverages,2,250,0,500,500.0,295.77,Online Wallet,Takeaway,Completed,5.0
+ORD-00017,2026-03-11,20,Clifton,Chicken Karahi,Main Course,2,2200,5,4400,4180.0,2986.45,Card,Dine-in,Completed,4.0
+ORD-00018,2026-01-09,17,Clifton,Pepperoni Pizza,Pizza,1,1900,10,1900,1710.0,911.68,Cash,Dine-in,Completed,2.0
+ORD-00019,2026-01-05,19,Clifton,Pepperoni Pizza,Pizza,1,1900,0,1900,1900.0,935.57,Online Wallet,Delivery,Completed,4.0
+ORD-00020,2026-03-02,18,Clifton,Club Sandwich,Snacks,1,750,0,750,750.0,443.5,Cash,Delivery,Completed,5.0
+ORD-00021,2026-03-24,22,Gulshan,Beef Burger,Fast Food,1,1100,15,1100,935.0,559.04,Online Wallet,Takeaway,Completed,3.0
+ORD-00022,2026-01-24,22,Gulshan,Margherita Pizza,Pizza,1,1500,0,1500,1500.0,802.82,Online Wallet,Delivery,Completed,5.0
+ORD-00023,2026-01-12,22,Gulshan,Chicken Karahi,Main Course,1,2200,5,2200,2090.0,1199.34,Card,Dine-in,Completed,5.0
+ORD-00024,2026-02-03,23,Clifton,French Fries,Snacks,1,350,15,350,297.5,234.12,Card,Dine-in,Completed,3.0
+ORD-00025,2026-01-28,18,DHA,Chicken Biryani,Main Course,2,850,10,1700,1530.0,740.94,Online Wallet,Delivery,Completed,3.0
+ORD-00026,2026-03-07,21,Gulshan,Beef Burger,Fast Food,3,1100,0,3300,3300.0,1896.54,Online Wallet,Dine-in,Completed,4.0
+ORD-00027,2026-01-06,20,Gulshan,Cold Coffee,Beverages,1,450,15,450,382.5,257.29,Online Wallet,Delivery,Cancelled,4.0
+ORD-00028,2026-02-03,18,Gulshan,Club Sandwich,Snacks,1,750,15,750,637.5,373.5,Cash,Takeaway,Completed,5.0
+ORD-00029,2026-03-14,15,Gulshan,Beef Burger,Fast Food,1,1100,0,1100,1100.0,606.68,Cash,Takeaway,Completed,4.0
+ORD-00030,2026-02-26,22,Clifton,Fresh Lime,Beverages,2,250,10,500,450.0,337.9,Online Wallet,Takeaway,Completed,5.0
+ORD-00031,2026-01-14,15,Gulshan,Zinger Burger,Fast Food,1,950,0,950,950.0,582.38,Online Wallet,Takeaway,Completed,3.0
+ORD-00032,2026-03-23,22,DHA,Margherita Pizza,Pizza,1,1500,0,1500,1500.0,983.08,Card,Dine-in,Completed,1.0
+ORD-00033,2026-01-17,19,Gulshan,Margherita Pizza,Pizza,1,1500,5,1500,1425.0,845.16,Online Wallet,Dine-in,Completed,4.0
+ORD-00034,2026-02-17,18,Gulshan,Cold Coffee,Beverages,1,450,5,450,427.5,203.91,Card,Dine-in,Completed,5.0
+ORD-00035,2026-03-27,19,Gulshan,Beef Burger,Fast Food,1,1100,10,1100,990.0,714.86,Cash,Dine-in,Completed,5.0
+ORD-00036,2026-01-23,21,Clifton,Club Sandwich,Snacks,1,750,15,750,637.5,495.28,Online Wallet,Dine-in,Completed,4.0
+ORD-00037,2026-03-31,17,DHA,Beef Burger,Fast Food,1,1100,0,1100,1100.0,707.56,Card,Takeaway,Completed,5.0
+ORD-00038,2026-01-30,17,DHA,Chicken Karahi,Main Course,1,2200,0,2200,2200.0,1151.92,Card,Delivery,Completed,4.0
+ORD-00039,2026-03-28,23,DHA,Fresh Lime,Beverages,1,250,0,250,250.0,112.5,Cash,Dine-in,Completed,4.0
+ORD-00040,2026-02-14,22,Gulshan,Pepperoni Pizza,Pizza,1,1900,10,1900,1710.0,855.13,Online Wallet,Takeaway,Completed,1.0
+ORD-00041,2026-03-10,23,Clifton,Chicken Karahi,Main Course,1,2200,0,2200,2200.0,1466.76,Cash,Delivery,Completed,5.0
+ORD-00042,2026-03-06,17,DHA,Margherita Pizza,Pizza,2,1500,0,3000,3000.0,1573.87,Online Wallet,Takeaway,Completed,5.0
+ORD-00043,2026-01-23,10,DHA,Cold Coffee,Beverages,2,450,5,900,855.0,506.22,Online Wallet,Delivery,Completed,5.0
+ORD-00044,2026-03-01,21,Clifton,French Fries,Snacks,1,350,0,350,350.0,193.52,Cash,Delivery,Cancelled,3.0
+ORD-00045,2026-03-07,17,Gulshan,Cold Coffee,Beverages,1,450,0,450,450.0,267.72,Cash,Dine-in,Completed,5.0
+ORD-00046,2026-03-20,21,DHA,Beef Burger,Fast Food,1,1100,15,1100,935.0,626.64,Cash,Dine-in,Completed,5.0
+ORD-00047,2026-01-01,23,Gulshan,Beef Burger,Fast Food,2,1100,0,2200,2200.0,1024.61,Online Wallet,Dine-in,Completed,5.0
+ORD-00048,2026-01-16,23,DHA,French Fries,Snacks,1,350,5,350,332.5,207.75,Online Wallet,Delivery,Completed,5.0
+ORD-00049,2026-02-24,19,Gulshan,Fresh Lime,Beverages,1,250,0,250,250.0,153.34,Online Wallet,Takeaway,Completed,5.0
+ORD-00050,2026-03-08,21,DHA,French Fries,Snacks,2,350,0,700,700.0,374.06,Card,Delivery,Completed,3.0
+ORD-00051,2026-01-20,13,Clifton,Chicken Karahi,Main Course,1,2200,0,2200,2200.0,1328.07,Card,Takeaway,Completed,2.0
+ORD-00052,2026-02-23,10,Clifton,Club Sandwich,Snacks,3,750,10,2250,2025.0,1498.45,Card,Takeaway,Completed,1.0
+ORD-00053,2026-02-15,21,Gulshan,Margherita Pizza,Pizza,2,1500,5,3000,2850.0,1679.81,Card,Dine-in,Completed,4.0
+ORD-00054,2026-03-04,19,DHA,Chicken Biryani,Main Course,1,850,15,850,722.5,507.09,Cash,Delivery,Completed,4.0
+ORD-00055,2026-02-20,19,Gulshan,Cold Coffee,Beverages,2,450,0,900,900.0,397.64,Cash,Takeaway,Completed,4.0
+ORD-00056,2026-01-28,23,Gulshan,French Fries,Snacks,1,350,5,350,332.5,172.32,Card,Dine-in,Completed,5.0
+ORD-00057,2026-01-07,20,Gulshan,Pepperoni Pizza,Pizza,1,1900,0,1900,1900.0,1183.93,Cash,Dine-in,Completed,5.0
+ORD-00058,2026-01-31,16,DHA,Zinger Burger,Fast Food,1,950,0,950,950.0,538.3,Cash,Delivery,Completed,5.0
+ORD-00059,2026-01-15,23,DHA,Zinger Burger,Fast Food,4,950,0,3800,3800.0,2167.74,Card,Delivery,Completed,
+ORD-00060,2026-03-17,20,Clifton,Chicken Karahi,Main Course,1,2200,0,2200,2200.0,1410.37,Cash,Takeaway,Completed,4.0
+ORD-00061,2026-03-26,22,Gulshan,Pepperoni Pizza,Pizza,1,1900,15,1900,1615.0,966.57,Card,Takeaway,Completed,5.0
+ORD-00062,2026-02-28,20,Clifton,Zinger Burger,Fast Food,1,950,15,950,807.5,527.87,Card,Takeaway,Completed,4.0
+ORD-00063,2026-03-17,14,Gulshan,Margherita Pizza,Pizza,1,1500,0,1500,1500.0,953.99,Card,Delivery,Completed,5.0
+ORD-00064,2026-02-18,16,DHA,Pepperoni Pizza,Pizza,1,1900,0,1900,1900.0,887.83,Card,Delivery,Completed,5.0
+ORD-00065,2026-02-05,21,Gulshan,Fresh Lime,Beverages,1,250,0,250,250.0,110.56,Online Wallet,Takeaway,Completed,5.0
+ORD-00066,2026-03-04,19,Clifton,French Fries,Snacks,2,350,0,700,700.0,347.55,Online Wallet,Takeaway,Completed,4.0
+ORD-00067,2026-03-09,18,DHA,Pepperoni Pizza,Pizza,1,1900,15,1900,1615.0,1069.89,Card,Dine-in,Completed,3.0
+ORD-00068,2026-01-25,21,Clifton,Pepperoni Pizza,Pizza,1,1900,10,1900,1710.0,1267.73,Card,Takeaway,Completed,5.0
+ORD-00069,2026-03-09,17,DHA,Cold Coffee,Beverages,1,450,0,450,450.0,286.42,Cash,Delivery,Completed,4.0
+ORD-00070,2026-02-05,23,DHA,Chicken Biryani,Main Course,4,850,10,3400,3060.0,1686.25,Cash,Dine-in,Completed,4.0
+ORD-00071,2026-03-02,17,Gulshan,French Fries,Snacks,1,350,0,350,350.0,234.86,Cash,Takeaway,Completed,4.0
+ORD-00072,2026-03-15,14,Clifton,Chicken Biryani,Main Course,1,850,10,850,765.0,566.76,Card,Delivery,Completed,4.0
+ORD-00073,2026-03-21,19,DHA,Chicken Karahi,Main Course,2,2200,5,4400,4180.0,2363.39,Card,Delivery,Completed,5.0
+ORD-00074,2026-03-20,17,Gulshan,Beef Burger,Fast Food,3,1100,0,3300,3300.0,1922.69,Cash,Delivery,Completed,2.0
+ORD-00075,2026-01-01,11,DHA,Club Sandwich,Snacks,1,750,10,750,675.0,406.63,Online Wallet,Takeaway,Completed,2.0
+ORD-00076,2026-01-30,22,Gulshan,Margherita Pizza,Pizza,2,1500,15,3000,2550.0,1720.04,Online Wallet,Dine-in,Completed,5.0
+ORD-00077,2026-02-04,20,DHA,Zinger Burger,Fast Food,1,950,0,950,950.0,594.78,Card,Dine-in,Completed,4.0
+ORD-00078,2026-02-08,19,DHA,Club Sandwich,Snacks,3,750,10,2250,2025.0,1260.89,Online Wallet,Takeaway,Completed,5.0
+ORD-00079,2026-01-04,20,Clifton,Beef Burger,Fast Food,1,1100,15,1100,935.0,701.08,Card,Delivery,Cancelled,2.0
+ORD-00080,2026-01-23,16,Clifton,French Fries,Snacks,1,350,5,350,332.5,230.36,Card,Dine-in,Completed,4.0
+ORD-00081,2026-02-22,18,DHA,Pepperoni Pizza,Pizza,1,1900,0,1900,1900.0,1221.72,Online Wallet,Takeaway,Completed,5.0
+ORD-00082,2026-03-12,14,Clifton,Chicken Biryani,Main Course,1,850,0,850,850.0,412.78,Cash,Delivery,Completed,5.0
+ORD-00083,2026-03-01,21,,Club Sandwich,Snacks,1,750,10,750,675.0,385.55,Cash,Takeaway,Completed,4.0
+ORD-00084,2026-02-06,23,Gulshan,French Fries,Snacks,3,350,5,1050,997.5,474.15,Online Wallet,Dine-in,Completed,4.0
+ORD-00085,2026-01-02,22,Gulshan,Fresh Lime,Beverages,1,250,0,250,250.0,169.5,Online Wallet,Dine-in,Completed,4.0
+ORD-00086,2026-02-07,23,Clifton,Fresh Lime,Beverages,2,250,5,500,475.0,318.51,Cash,Takeaway,Completed,3.0
+ORD-00087,2026-03-18,17,DHA,Fresh Lime,Beverages,2,250,0,500,500.0,322.32,Card,Delivery,Completed,4.0
+ORD-00088,2026-01-01,20,DHA,Margherita Pizza,Pizza,2,1500,10,3000,2700.0,1712.34,Online Wallet,Takeaway,Completed,4.0
+ORD-00089,2026-03-12,23,DHA,Fresh Lime,Beverages,1,250,0,250,250.0,161.52,Cash,Takeaway,Completed,2.0
+ORD-00090,2026-03-02,20,Gulshan,Club Sandwich,Snacks,1,750,15,750,637.5,469.52,Cash,Delivery,Completed,5.0
+ORD-00091,2026-02-12,22,Gulshan,Beef Burger,Fast Food,3,1100,5,3300,3135.0,1471.55,Card,Delivery,Completed,5.0
+ORD-00092,2026-01-10,21,DHA,French Fries,Snacks,2,350,0,700,700.0,355.62,Online Wallet,Delivery,Completed,4.0
+ORD-00093,2026-02-10,17,DHA,French Fries,Snacks,3,350,0,1050,1050.0,609.57,Cash,Delivery,Completed,3.0
+ORD-00094,2026-01-13,11,Gulshan,Beef Burger,Fast Food,1,1100,15,1100,935.0,547.65,Card,Takeaway,Completed,4.0
+ORD-00095,2026-01-19,16,Clifton,Chicken Karahi,Main Course,1,2200,10,2200,1980.0,1313.99,Card,Delivery,Completed,5.0
+ORD-00096,2026-03-05,19,DHA,Cold Coffee,Beverages,1,450,5,450,427.5,263.63,Card,Delivery,Completed,4.0
+ORD-00097,2026-01-10,23,DHA,French Fries,Snacks,3,350,10,1050,945.0,522.67,Card,Dine-in,Completed,5.0
+ORD-00098,2026-03-03,17,Gulshan,Beef Burger,Fast Food,1,1100,10,1100,990.0,564.66,Online Wallet,Takeaway,Completed,4.0
+ORD-00099,2026-03-14,22,Gulshan,Chicken Biryani,Main Course,3,850,15,2550,2167.5,1400.33,Online Wallet,Takeaway,Completed,3.0
+ORD-00100,2026-01-25,21,Gulshan,Cold Coffee,Beverages,1,450,15,450,382.5,278.79,Online Wallet,Delivery,Completed,2.0
+ORD-00101,2026-02-26,22,DHA,Chicken Biryani,Main Course,2,850,15,1700,1445.0,772.08,Cash,Dine-in,Completed,3.0
+ORD-00102,2026-03-11,17,DHA,Pepperoni Pizza,Pizza,1,1900,0,1900,1900.0,1208.25,Card,Delivery,Completed,
+ORD-00103,2026-01-15,17,Clifton,French Fries,Snacks,4,350,0,1400,1400.0,862.51,Card,Delivery,Completed,4.0
+ORD-00104,2026-02-20,21,Clifton,Chicken Biryani,Main Course,1,850,0,850,850.0,457.51,Card,Delivery,Completed,5.0
+ORD-00105,2026-01-14,20,Gulshan,Chicken Karahi,Main Course,1,2200,10,2200,1980.0,1429.78,Online Wallet,Dine-in,Completed,5.0
+ORD-00106,2026-03-01,23,DHA,Margherita Pizza,Pizza,2,1500,0,3000,3000.0,1369.03,Cash,Dine-in,Completed,4.0
+ORD-00107,2026-03-10,21,DHA,Zinger Burger,Fast Food,1,950,0,950,950.0,564.61,Online Wallet,Delivery,Cancelled,5.0
+ORD-00108,2026-02-23,23,DHA,Beef Burger,Fast Food,2,1100,10,2200,1980.0,1157.44,Cash,Takeaway,Completed,4.0
+ORD-00109,2026-01-31,22,Gulshan,Pepperoni Pizza,Pizza,1,1900,15,1900,1615.0,979.46,Card,Takeaway,Completed,3.0
+ORD-00110,2026-01-16,20,DHA,French Fries,Snacks,1,350,0,350,350.0,205.4,Cash,Dine-in,Completed,5.0
+ORD-00111,2026-01-27,16,DHA,Beef Burger,Fast Food,2,1100,10,2200,1980.0,1042.49,Cash,Delivery,Completed,1.0
+ORD-00112,2026-01-19,22,DHA,Zinger Burger,Fast Food,1,950,0,950,950.0,426.15,Cash,Delivery,Completed,4.0
+ORD-00113,2026-01-23,14,DHA,Margherita Pizza,Pizza,1,1500,15,1500,1275.0,794.17,Card,Delivery,Completed,4.0
+ORD-00114,2026-02-27,21,Clifton,Fresh Lime,Beverages,1,250,10,250,225.0,107.82,Card,Takeaway,Completed,5.0
+ORD-00115,2026-01-04,14,DHA,Chicken Biryani,Main Course,4,850,5,3400,3230.0,1804.83,Cash,Dine-in,Completed,4.0
+ORD-00116,2026-01-19,20,Clifton,Beef Burger,Fast Food,1,1100,10,1100,990.0,643.06,Online Wallet,Takeaway,Completed,4.0
+ORD-00117,2026-03-19,20,Clifton,Club Sandwich,Snacks,1,750,15,750,637.5,337.31,Online Wallet,Dine-in,Completed,4.0
+ORD-00118,2026-01-30,21,DHA,Club Sandwich,Snacks,1,750,5,750,712.5,392.75,Online Wallet,Takeaway,Completed,4.0
+ORD-00119,2026-01-20,14,Gulshan,French Fries,Snacks,1,350,0,350,350.0,155.48,Online Wallet,Dine-in,Completed,4.0
+ORD-00120,2026-03-13,22,DHA,Fresh Lime,Beverages,1,250,0,250,250.0,131.7,Online Wallet,Dine-in,Cancelled,5.0
+ORD-00121,2026-03-18,15,Gulshan,Margherita Pizza,Pizza,1,1500,10,1500,1350.0,827.89,Card,Delivery,Completed,4.0
+ORD-00122,2026-02-05,23,Clifton,Cold Coffee,Beverages,1,450,5,450,427.5,287.88,Online Wallet,Delivery,Completed,4.0
+ORD-00123,2026-03-19,18,Gulshan,Margherita Pizza,Pizza,1,1500,0,1500,1500.0,904.05,Cash,Dine-in,Completed,4.0
+ORD-00124,2026-02-21,14,DHA,Beef Burger,Fast Food,1,1100,15,1100,935.0,739.94,Card,Takeaway,Completed,4.0
+ORD-00125,2026-02-17,22,Clifton,Margherita Pizza,Pizza,2,1500,10,3000,2700.0,1725.05,Cash,Delivery,Completed,3.0
+ORD-00126,2026-02-26,16,DHA,Club Sandwich,Snacks,1,750,5,750,712.5,395.77,Card,Dine-in,Completed,4.0
+ORD-00127,2026-03-28,17,Gulshan,Cold Coffee,Beverages,1,450,15,450,382.5,225.09,Cash,Dine-in,Refunded,4.0
+ORD-00128,2026-01-28,10,Gulshan,Zinger Burger,Fast Food,2,950,0,1900,1900.0,960.09,Cash,Takeaway,Completed,4.0
+ORD-00129,2026-01-30,13,Gulshan,Fresh Lime,Beverages,1,250,15,250,212.5,157.4,Card,Dine-in,Completed,4.0
+ORD-00130,2026-01-10,20,DHA,Pepperoni Pizza,Pizza,2,1900,10,3800,3420.0,1995.57,Cash,Takeaway,Completed,3.0
+ORD-00131,2026-03-21,22,Clifton,French Fries,Snacks,2,350,0,700,700.0,310.04,Card,Delivery,Completed,2.0
+ORD-00132,2026-02-09,20,Gulshan,Pepperoni Pizza,Pizza,1,1900,0,1900,1900.0,835.73,Card,Takeaway,Completed,5.0
+ORD-00133,2026-03-24,16,Clifton,Zinger Burger,Fast Food,1,950,0,950,950.0,462.22,Cash,Dine-in,Completed,5.0
+ORD-00134,2026-03-22,19,Clifton,French Fries,Snacks,1,350,10,350,315.0,216.15,Online Wallet,Delivery,Cancelled,5.0
+ORD-00135,2026-02-11,20,Clifton,Pepperoni Pizza,Pizza,1,1900,0,1900,1900.0,1029.65,Cash,Takeaway,Completed,4.0
+ORD-00136,2026-02-09,17,Gulshan,French Fries,Snacks,1,350,0,350,350.0,180.56,Online Wallet,Delivery,Completed,4.0
+ORD-00137,2026-03-01,19,Clifton,Cold Coffee,Beverages,1,450,15,450,382.5,293.82,Cash,Takeaway,Completed,5.0
+ORD-00138,2026-03-06,22,Clifton,Zinger Burger,Fast Food,3,950,5,2850,2707.5,1273.69,Cash,Delivery,Completed,5.0
+ORD-00139,2026-01-06,20,DHA,Chicken Karahi,Main Course,2,2200,5,4400,4180.0,2447.53,Card,Takeaway,Completed,5.0
+ORD-00140,2026-03-28,13,Clifton,Cold Coffee,Beverages,1,450,15,450,382.5,264.73,Card,Takeaway,Completed,4.0
+ORD-00141,2026-03-26,21,DHA,Cold Coffee,Beverages,3,450,0,1350,1350.0,595.61,Online Wallet,Delivery,Completed,5.0
+ORD-00142,2026-01-17,18,Gulshan,Cold Coffee,Beverages,2,450,0,900,900.0,450.44,Online Wallet,Delivery,Completed,5.0
+ORD-00143,2026-03-29,18,Gulshan,Fresh Lime,Beverages,1,250,15,250,212.5,132.52,Cash,Takeaway,Completed,5.0
+ORD-00144,2026-03-04,17,Clifton,Chicken Karahi,Main Course,1,2200,0,2200,2200.0,1012.63,Online Wallet,Delivery,Completed,5.0
+ORD-00145,2026-01-05,18,Clifton,Pepperoni Pizza,Pizza,3,1900,10,5700,5130.0,2588.21,Online Wallet,Dine-in,Completed,5.0
+ORD-00146,2026-01-06,19,Clifton,Club Sandwich,Snacks,1,750,15,750,637.5,361.32,Card,Dine-in,Completed,4.0
+ORD-00147,2026-02-09,23,DHA,French Fries,Snacks,3,350,0,1050,1050.0,541.42,Card,Takeaway,Refunded,4.0
+ORD-00148,2026-02-23,17,DHA,Zinger Burger,Fast Food,2,950,10,1900,1710.0,866.37,Online Wallet,Dine-in,Completed,5.0
+ORD-00149,2026-03-08,22,DHA,Beef Burger,Fast Food,1,1100,0,1100,1100.0,540.02,Cash,Dine-in,Completed,5.0
+ORD-00150,2026-02-14,17,DHA,Chicken Biryani,Main Course,1,850,5,850,807.5,467.94,Cash,Dine-in,Refunded,4.0
+ORD-00151,2026-01-13,22,Gulshan,Pepperoni Pizza,Pizza,2,1900,0,3800,3800.0,1633.84,Online Wallet,Takeaway,Completed,4.0
+ORD-00152,2026-01-01,20,Clifton,Beef Burger,Fast Food,1,1100,0,1100,1100.0,700.8,Card,Dine-in,Completed,5.0
+ORD-00153,2026-01-31,21,Gulshan,Margherita Pizza,Pizza,1,1500,0,1500,1500.0,793.73,Card,Delivery,Completed,4.0
+ORD-00154,2026-03-22,19,Gulshan,Fresh Lime,Beverages,2,250,15,500,425.0,228.66,Online Wallet,Takeaway,Completed,3.0
+ORD-00155,2026-03-27,20,Clifton,Beef Burger,Fast Food,1,1100,0,1100,1100.0,481.36,Online Wallet,Dine-in,Completed,4.0
+ORD-00156,2026-03-02,10,DHA,Chicken Biryani,Main Course,2,850,0,1700,1700.0,826.11,Cash,Delivery,Completed,5.0
+ORD-00157,2026-01-14,18,Clifton,Cold Coffee,Beverages,2,450,0,900,900.0,409.22,Cash,Delivery,Completed,4.0
+ORD-00158,2026-03-31,21,DHA,French Fries,Snacks,2,350,0,700,700.0,305.48,Cash,Dine-in,Completed,5.0
+ORD-00159,2026-01-06,22,Gulshan,Pepperoni Pizza,Pizza,3,1900,10,5700,5130.0,2984.17,Online Wallet,Dine-in,Completed,4.0
+ORD-00160,2026-01-07,19,DHA,Pepperoni Pizza,Pizza,1,1900,0,1900,1900.0,1013.85,Card,Dine-in,Completed,4.0
+ORD-00161,2026-03-05,14,DHA,Pepperoni Pizza,Pizza,3,1900,10,5700,5130.0,2789.28,Online Wallet,Dine-in,Completed,4.0
+ORD-00162,2026-02-11,19,Gulshan,Beef Burger,Fast Food,1,1100,15,1100,935.0,546.55,Online Wallet,Takeaway,Completed,4.0
+ORD-00163,2026-01-06,23,Gulshan,Pepperoni Pizza,Pizza,2,1900,5,3800,3610.0,1867.26,Online Wallet,Delivery,Cancelled,4.0
+ORD-00164,2026-03-07,21,Gulshan,Zinger Burger,Fast Food,3,950,0,2850,2850.0,1825.86,Cash,Dine-in,Completed,5.0
+ORD-00165,2026-02-16,15,DHA,Pepperoni Pizza,Pizza,1,1900,10,1900,1710.0,814.0,Card,Takeaway,Completed,5.0
+ORD-00166,2026-03-15,17,Gulshan,Zinger Burger,Fast Food,1,950,5,950,902.5,476.65,Online Wallet,Dine-in,Cancelled,4.0
+ORD-00167,2026-02-19,16,Clifton,Fresh Lime,Beverages,1,250,0,250,250.0,150.76,Card,Dine-in,Completed,3.0
+ORD-00168,2026-01-10,14,DHA,French Fries,Snacks,1,350,15,350,297.5,187.51,Online Wallet,Takeaway,Completed,5.0
+ORD-00169,2026-03-12,21,Clifton,Fresh Lime,Beverages,1,250,0,250,250.0,160.34,Cash,Takeaway,Cancelled,4.0
+ORD-00170,2026-01-16,11,DHA,Chicken Karahi,Main Course,2,2200,0,4400,4400.0,2752.19,Card,Delivery,Completed,3.0
+ORD-00171,2026-01-12,20,Clifton,Beef Burger,Fast Food,1,1100,15,1100,935.0,667.6,Cash,Dine-in,Completed,5.0
+ORD-00172,2026-03-24,15,Clifton,Beef Burger,Fast Food,1,1100,15,1100,935.0,609.96,Online Wallet,Delivery,Completed,3.0
+ORD-00173,2026-01-17,19,Gulshan,Club Sandwich,Snacks,1,750,0,750,750.0,477.12,Card,Delivery,Completed,3.0
+ORD-00174,2026-03-08,23,Clifton,Margherita Pizza,Pizza,3,1500,0,4500,4500.0,2119.67,Card,Delivery,Completed,4.0
+ORD-00175,2026-03-06,20,Clifton,Zinger Burger,Fast Food,2,950,10,1900,1710.0,874.17,Card,Delivery,Completed,2.0
+ORD-00176,2026-01-04,17,Clifton,Beef Burger,Fast Food,1,1100,15,1100,935.0,682.51,Card,Delivery,Completed,5.0
+ORD-00177,2026-03-05,22,DHA,Fresh Lime,Beverages,1,250,0,250,250.0,136.39,Card,Dine-in,Completed,5.0
+ORD-00178,2026-01-21,20,Clifton,French Fries,Snacks,1,350,5,350,332.5,165.57,Card,Delivery,Completed,5.0
+ORD-00179,2026-02-14,14,Gulshan,Club Sandwich,Snacks,1,750,0,750,750.0,415.42,Card,Takeaway,Completed,4.0
+ORD-00180,2026-01-13,19,Gulshan,Chicken Biryani,Main Course,1,850,5,850,807.5,547.98,Card,Delivery,Cancelled,5.0
+ORD-00181,2026-01-25,22,Gulshan,Zinger Burger,Fast Food,1,950,10,950,855.0,514.3,Card,Delivery,Completed,4.0
+ORD-00182,2026-01-31,19,Clifton,Chicken Karahi,Main Course,2,2200,0,4400,4400.0,1905.82,Online Wallet,Takeaway,Completed,4.0
+ORD-00183,2026-01-02,21,DHA,Beef Burger,Fast Food,1,1100,0,1100,1100.0,670.07,Cash,Delivery,Completed,4.0
+ORD-00184,2026-02-16,21,Clifton,Fresh Lime,Beverages,1,250,5,250,237.5,137.78,Online Wallet,Delivery,Completed,3.0
+ORD-00185,2026-01-13,18,Clifton,Club Sandwich,Snacks,1,750,0,750,750.0,423.78,Online Wallet,Takeaway,Completed,4.0
+ORD-00186,2026-01-06,19,Clifton,Chicken Biryani,Main Course,1,850,0,850,850.0,534.68,Cash,Takeaway,Completed,5.0
+ORD-00187,2026-02-10,17,Clifton,Zinger Burger,Fast Food,1,950,10,950,855.0,581.61,Online Wallet,Takeaway,Completed,5.0
+ORD-00188,2026-02-08,14,DHA,French Fries,Snacks,2,350,0,700,700.0,354.29,Online Wallet,Delivery,Completed,5.0
+ORD-00189,2026-03-18,21,Clifton,French Fries,Snacks,1,350,15,350,297.5,218.24,Cash,Delivery,Completed,4.0
+ORD-00190,2026-03-09,21,Clifton,Cold Coffee,Beverages,2,450,5,900,855.0,412.58,Cash,Dine-in,Completed,1.0
+ORD-00191,2026-02-10,19,DHA,Club Sandwich,Snacks,1,750,15,750,637.5,354.76,Online Wallet,Delivery,Completed,2.0
+ORD-00192,2026-01-18,19,Gulshan,Fresh Lime,Beverages,1,250,0,250,250.0,169.88,Card,Delivery,Completed,4.0
+ORD-00193,2026-02-15,17,DHA,Margherita Pizza,Pizza,2,1500,0,3000,3000.0,2006.72,Card,Delivery,Completed,3.0
+ORD-00194,2026-03-04,21,Gulshan,Pepperoni Pizza,Pizza,1,1900,10,1900,1710.0,1259.25,Online Wallet,Delivery,Completed,4.0
+ORD-00195,2026-02-20,17,DHA,Pepperoni Pizza,Pizza,3,1900,0,5700,5700.0,2824.45,Card,Delivery,Completed,4.0
+ORD-00196,2026-03-03,20,Gulshan,Chicken Karahi,Main Course,1,2200,10,2200,1980.0,1079.09,Online Wallet,Delivery,Completed,4.0
+ORD-00197,2026-02-01,17,DHA,Chicken Biryani,Main Course,2,850,10,1700,1530.0,813.75,Online Wallet,Takeaway,Completed,3.0
+ORD-00198,2026-01-18,23,DHA,Chicken Biryani,Main Course,4,850,0,3400,3400.0,1787.71,Online Wallet,Dine-in,Completed,5.0
+ORD-00199,2026-02-06,14,Clifton,Pepperoni Pizza,Pizza,1,1900,0,1900,1900.0,1246.52,Online Wallet,Delivery,Completed,5.0
+ORD-00200,2026-01-05,11,,Zinger Burger,Fast Food,1,950,0,950,950.0,629.68,Cash,Delivery,Completed,5.0
+ORD-00201,2026-02-07,23,DHA,Chicken Biryani,Main Course,1,850,10,850,765.0,490.22,Online Wallet,Delivery,Completed,4.0
+ORD-00202,2026-01-18,18,Clifton,Fresh Lime,Beverages,1,250,0,250,250.0,157.57,Card,Delivery,Completed,3.0
+ORD-00203,2026-02-13,22,DHA,Margherita Pizza,Pizza,2,1500,0,3000,3000.0,1396.89,Online Wallet,Takeaway,Completed,3.0
+ORD-00204,2026-03-27,23,DHA,Beef Burger,Fast Food,1,1100,0,1100,1100.0,598.55,Cash,Takeaway,Completed,5.0
+ORD-00205,2026-02-12,20,Gulshan,Margherita Pizza,Pizza,2,1500,10,3000,2700.0,1268.92,Online Wallet,Dine-in,Completed,4.0
+ORD-00206,2026-01-21,21,DHA,Club Sandwich,Snacks,2,750,15,1500,1275.0,930.24,Card,Delivery,Completed,3.0
+ORD-00207,2026-01-18,18,DHA,French Fries,Snacks,1,350,15,350,297.5,236.98,Online Wallet,Delivery,Completed,5.0
+ORD-00208,2026-02-01,20,Clifton,Cold Coffee,Beverages,3,450,0,1350,1350.0,751.45,,Dine-in,Completed,5.0
+ORD-00209,2026-03-06,22,Clifton,Chicken Karahi,Main Course,2,2200,0,4400,4400.0,2036.23,Cash,Delivery,Completed,4.0
+ORD-00210,2026-01-12,19,Gulshan,Fresh Lime,Beverages,1,250,0,250,250.0,134.47,Online Wallet,Takeaway,Completed,5.0
+ORD-00211,2026-02-09,20,DHA,Chicken Biryani,Main Course,1,850,0,850,850.0,521.82,Online Wallet,Dine-in,Completed,4.0
+ORD-00212,2026-01-08,19,Clifton,Beef Burger,Fast Food,4,1100,5,4400,4180.0,1884.3,Online Wallet,Delivery,Completed,5.0
+ORD-00213,2026-02-17,21,Clifton,Club Sandwich,Snacks,1,750,5,750,712.5,388.25,Cash,Delivery,Completed,5.0
+ORD-00214,2026-01-16,21,Gulshan,Zinger Burger,Fast Food,4,950,5,3800,3610.0,2118.5,Cash,Takeaway,Completed,4.0
+ORD-00215,2026-03-11,18,Clifton,Club Sandwich,Snacks,1,750,0,750,750.0,363.26,Cash,Dine-in,Completed,5.0
+ORD-00216,2026-02-23,13,DHA,Cold Coffee,Beverages,2,450,0,900,900.0,434.32,Online Wallet,Delivery,Completed,5.0
+ORD-00217,2026-01-07,20,Gulshan,Chicken Karahi,Main Course,2,2200,5,4400,4180.0,2350.17,Cash,Delivery,Completed,5.0
+ORD-00218,2026-01-30,22,Gulshan,Cold Coffee,Beverages,1,450,10,450,405.0,279.39,Online Wallet,Delivery,Completed,3.0
+ORD-00219,2026-02-08,22,DHA,Margherita Pizza,Pizza,1,1500,10,1500,1350.0,973.09,Online Wallet,Takeaway,Completed,2.0
+ORD-00220,2026-02-14,19,Gulshan,Club Sandwich,Snacks,2,750,0,1500,1500.0,901.56,Online Wallet,Takeaway,Completed,4.0
+ORD-00221,2026-01-29,22,DHA,Margherita Pizza,Pizza,3,1500,0,4500,4500.0,2832.76,Online Wallet,Delivery,Completed,3.0
+ORD-00222,2026-02-01,19,Clifton,Margherita Pizza,Pizza,1,1500,15,1500,1275.0,660.84,Online Wallet,Dine-in,Completed,2.0
+ORD-00223,2026-02-18,21,Clifton,Cold Coffee,Beverages,2,450,0,900,900.0,422.03,Cash,Takeaway,Completed,3.0
+ORD-00224,2026-02-12,16,Clifton,Margherita Pizza,Pizza,3,1500,0,4500,4500.0,2137.82,Card,Dine-in,Completed,5.0
+ORD-00225,2026-01-27,17,Clifton,Club Sandwich,Snacks,3,750,10,2250,2025.0,1133.14,Card,Takeaway,Completed,4.0
+ORD-00226,2026-03-07,22,DHA,French Fries,Snacks,1,350,15,350,297.5,189.72,Card,Takeaway,Completed,2.0
+ORD-00227,2026-01-29,20,Gulshan,Zinger Burger,Fast Food,1,950,10,950,855.0,629.89,Cash,Takeaway,Completed,4.0
+ORD-00228,2026-03-14,18,DHA,Chicken Karahi,Main Course,1,2200,15,2200,1870.0,1463.66,Online Wallet,Delivery,Completed,5.0
+ORD-00229,2026-02-28,21,Clifton,Zinger Burger,Fast Food,2,950,0,1900,1900.0,881.62,Online Wallet,Dine-in,Completed,4.0
+ORD-00230,2026-01-10,20,Gulshan,Chicken Biryani,Main Course,2,850,5,1700,1615.0,774.77,Cash,Dine-in,Completed,4.0
+ORD-00231,2026-02-17,22,Gulshan,Chicken Biryani,Main Course,2,850,15,1700,1445.0,1126.79,Cash,Delivery,Completed,4.0
+ORD-00232,2026-01-02,17,Clifton,Chicken Biryani,Main Course,1,850,0,850,850.0,475.4,Online Wallet,Takeaway,Completed,5.0
+ORD-00233,2026-01-23,16,DHA,Beef Burger,Fast Food,3,1100,10,3300,2970.0,1513.75,Card,Takeaway,Completed,2.0
+ORD-00234,2026-02-21,21,Clifton,French Fries,Snacks,2,350,15,700,595.0,335.11,Online Wallet,Dine-in,Completed,3.0
+ORD-00235,2026-02-18,21,DHA,Club Sandwich,Snacks,1,750,0,750,750.0,439.17,Online Wallet,Takeaway,Completed,4.0
+ORD-00236,2026-01-13,22,DHA,Fresh Lime,Beverages,3,250,0,750,750.0,356.23,Card,Dine-in,Completed,5.0
+ORD-00237,2026-03-29,16,Gulshan,Margherita Pizza,Pizza,3,1500,10,4500,4050.0,2659.99,Cash,Delivery,Completed,3.0
+ORD-00238,2026-02-20,22,Clifton,Beef Burger,Fast Food,1,1100,10,1100,990.0,530.78,Card,Takeaway,Completed,5.0
+ORD-00239,2026-01-18,19,DHA,Beef Burger,Fast Food,1,1100,0,1100,1100.0,477.36,Online Wallet,Delivery,Completed,5.0
+ORD-00240,2026-02-20,19,Clifton,Pepperoni Pizza,Pizza,1,1900,0,1900,1900.0,1185.07,Card,Takeaway,Completed,3.0
+ORD-00241,2026-03-16,17,DHA,Club Sandwich,Snacks,1,750,10,750,675.0,372.6,Cash,Takeaway,Completed,5.0
+ORD-00242,2026-03-23,14,DHA,Zinger Burger,Fast Food,2,950,0,1900,1900.0,976.19,Card,Takeaway,Cancelled,3.0
+ORD-00243,2026-01-12,19,DHA,Zinger Burger,Fast Food,1,950,10,950,855.0,536.02,Online Wallet,Dine-in,Completed,4.0
+ORD-00244,2026-02-11,14,Gulshan,Club Sandwich,Snacks,1,750,5,750,712.5,390.62,Online Wallet,Delivery,Completed,3.0
+ORD-00245,2026-02-18,15,DHA,Zinger Burger,Fast Food,1,950,0,950,950.0,465.3,Card,Takeaway,Completed,4.0
+ORD-00246,2026-01-10,19,DHA,Pepperoni Pizza,Pizza,1,1900,0,1900,1900.0,1154.12,Cash,Dine-in,Completed,4.0
+ORD-00247,2026-02-20,18,Clifton,Pepperoni Pizza,Pizza,3,1900,5,5700,5415.0,3585.64,Online Wallet,Dine-in,Completed,4.0
+ORD-00248,2026-03-19,23,Clifton,Chicken Karahi,Main Course,1,2200,0,2200,2200.0,1475.74,Online Wallet,Takeaway,Completed,5.0
+ORD-00249,2026-02-01,23,Clifton,Pepperoni Pizza,Pizza,1,1900,5,1900,1805.0,978.32,Cash,Delivery,Completed,5.0
+ORD-00250,2026-01-04,17,DHA,French Fries,Snacks,3,350,0,1050,1050.0,560.7,Online Wallet,Takeaway,Completed,3.0
+ORD-00251,2026-02-08,21,Clifton,Chicken Karahi,Main Course,1,2200,0,2200,2200.0,1333.12,Card,Delivery,Completed,4.0
+ORD-00252,2026-03-06,22,Gulshan,Club Sandwich,Snacks,1,750,0,750,750.0,451.82,Cash,Dine-in,Completed,5.0
+ORD-00253,2026-02-15,20,DHA,Zinger Burger,Fast Food,2,950,0,1900,1900.0,1076.23,Card,Dine-in,Completed,1.0
+ORD-00254,2026-02-03,21,DHA,Chicken Karahi,Main Course,1,2200,10,2200,1980.0,1243.17,Card,Takeaway,Completed,5.0
+ORD-00255,2026-03-17,17,Gulshan,Fresh Lime,Beverages,1,250,0,250,250.0,136.38,Cash,Delivery,Cancelled,3.0
+ORD-00256,2026-02-09,18,Clifton,Pepperoni Pizza,Pizza,1,1900,0,1900,1900.0,1055.43,Online Wallet,Takeaway,Completed,4.0
+ORD-00257,2026-02-08,18,Gulshan,Chicken Biryani,Main Course,2,850,0,1700,1700.0,723.98,Online Wallet,Dine-in,Completed,4.0
+ORD-00258,2026-03-12,17,Gulshan,Zinger Burger,Fast Food,1,950,5,950,902.5,635.74,Cash,Delivery,Completed,5.0
+ORD-00259,2026-02-20,19,Gulshan,Chicken Biryani,Main Course,2,850,0,1700,1700.0,912.71,Cash,Takeaway,Completed,5.0
+ORD-00260,2026-01-09,18,DHA,Cold Coffee,Beverages,1,450,10,450,405.0,210.87,Online Wallet,Takeaway,Completed,4.0
+ORD-00261,2026-03-23,14,DHA,Pepperoni Pizza,Pizza,2,1900,10,3800,3420.0,1983.83,Online Wallet,Dine-in,Completed,5.0
+ORD-00262,2026-02-08,14,Gulshan,Cold Coffee,Beverages,2,450,15,900,765.0,409.34,Card,Delivery,Completed,3.0
+ORD-00263,2026-02-19,16,Clifton,Club Sandwich,Snacks,2,750,10,1500,1350.0,779.65,Online Wallet,Dine-in,Completed,4.0
+ORD-00264,2026-03-04,20,Gulshan,Margherita Pizza,Pizza,1,1500,0,1500,1500.0,958.37,Card,Dine-in,Completed,3.0
+ORD-00265,2026-02-19,19,DHA,Fresh Lime,Beverages,1,250,5,250,237.5,131.59,Card,Dine-in,Completed,3.0
+ORD-00266,2026-01-04,17,Clifton,Chicken Karahi,Main Course,1,2200,0,2200,2200.0,1052.61,Online Wallet,Takeaway,Completed,4.0
+ORD-00267,2026-01-15,18,Gulshan,Cold Coffee,Beverages,1,450,10,450,405.0,285.32,Online Wallet,Takeaway,Completed,4.0
+ORD-00268,2026-02-24,17,DHA,Beef Burger,Fast Food,2,1100,15,2200,1870.0,1353.77,Card,Takeaway,Refunded,5.0
+ORD-00269,2026-01-12,17,Clifton,French Fries,Snacks,3,350,0,1050,1050.0,652.75,Online Wallet,Takeaway,Completed,5.0
+ORD-00270,2026-03-20,22,Clifton,Club Sandwich,Snacks,1,750,0,750,750.0,468.05,Card,Delivery,Completed,4.0
+ORD-00271,2026-03-10,20,Clifton,Zinger Burger,Fast Food,1,950,15,950,807.5,471.28,Online Wallet,Dine-in,Cancelled,3.0
+ORD-00272,2026-02-22,22,Clifton,Chicken Biryani,Main Course,4,850,15,3400,2890.0,1540.17,Card,Dine-in,Completed,5.0
+ORD-00273,2026-03-28,20,Gulshan,Club Sandwich,Snacks,1,750,10,750,675.0,438.32,Online Wallet,Dine-in,Completed,4.0
+ORD-00274,2026-02-05,10,Clifton,Pepperoni Pizza,Pizza,1,1900,5,1900,1805.0,959.68,Cash,Delivery,Completed,5.0
+ORD-00275,2026-03-23,23,DHA,Pepperoni Pizza,Pizza,3,1900,10,5700,5130.0,2983.41,Card,Takeaway,Completed,5.0
+ORD-00276,2026-02-13,21,Gulshan,Fresh Lime,Beverages,2,250,10,500,450.0,320.81,Cash,Dine-in,Completed,5.0
+ORD-00277,2026-02-28,10,Gulshan,Chicken Biryani,Main Course,1,850,0,850,850.0,454.52,Online Wallet,Dine-in,Cancelled,5.0
+ORD-00278,2026-02-08,18,Clifton,Zinger Burger,Fast Food,3,950,0,2850,2850.0,1266.16,Online Wallet,Dine-in,Completed,2.0
+ORD-00279,2026-03-22,14,Gulshan,Margherita Pizza,Pizza,2,1500,0,3000,3000.0,1594.8,Card,Dine-in,Completed,3.0
+ORD-00280,2026-01-29,18,DHA,Fresh Lime,Beverages,2,250,0,500,500.0,211.05,Online Wallet,Dine-in,Completed,4.0
+ORD-00281,2026-01-30,18,DHA,Club Sandwich,Snacks,1,750,0,750,750.0,335.12,Cash,Delivery,Completed,5.0
+ORD-00282,2026-01-19,16,Gulshan,Beef Burger,Fast Food,1,1100,0,1100,1100.0,636.55,Online Wallet,Delivery,Completed,3.0
+ORD-00283,2026-02-22,14,Clifton,Cold Coffee,Beverages,2,450,0,900,900.0,398.28,Online Wallet,Takeaway,Completed,4.0
+ORD-00284,2026-02-24,14,Clifton,Pepperoni Pizza,Pizza,2,1900,0,3800,3800.0,1869.64,Online Wallet,Delivery,Completed,4.0
+ORD-00285,2026-03-30,16,Gulshan,Chicken Biryani,Main Course,3,850,15,2550,2167.5,1651.67,Online Wallet,Takeaway,Completed,4.0
+ORD-00286,2026-01-07,20,Gulshan,Chicken Karahi,Main Course,1,2200,0,2200,2200.0,1061.9,Card,Takeaway,Completed,3.0
+ORD-00287,2026-03-14,19,Gulshan,Club Sandwich,Snacks,1,750,15,750,637.5,348.69,Cash,Delivery,Refunded,2.0
+ORD-00288,2026-02-03,18,Clifton,Chicken Karahi,Main Course,1,2200,0,2200,2200.0,1466.64,Online Wallet,Takeaway,Completed,4.0
+ORD-00289,2026-02-21,17,Clifton,Beef Burger,Fast Food,2,1100,10,2200,1980.0,1276.38,Cash,Dine-in,Completed,4.0
+ORD-00290,2026-02-20,13,Clifton,Cold Coffee,Beverages,2,450,15,900,765.0,537.37,Cash,Dine-in,Completed,4.0
+ORD-00291,2026-02-25,21,Gulshan,Beef Burger,Fast Food,1,1100,10,1100,990.0,477.74,Cash,Dine-in,Completed,5.0
+ORD-00292,2026-03-31,21,Gulshan,Chicken Biryani,Main Course,1,850,0,850,850.0,472.58,Card,Dine-in,Completed,5.0
+ORD-00293,2026-02-04,19,DHA,Beef Burger,Fast Food,2,1100,0,2200,2200.0,1115.63,Online Wallet,Delivery,Completed,5.0
+ORD-00294,2026-03-05,20,DHA,French Fries,Snacks,1,350,0,350,350.0,192.46,Cash,Delivery,Completed,5.0
+ORD-00295,2026-01-15,22,DHA,Chicken Karahi,Main Course,2,2200,0,4400,4400.0,1898.38,Card,Takeaway,Completed,5.0
+ORD-00296,2026-01-23,19,DHA,Chicken Biryani,Main Course,1,850,15,850,722.5,520.69,Online Wallet,Takeaway,Completed,4.0
+ORD-00297,2026-01-10,12,Clifton,Cold Coffee,Beverages,1,450,10,450,405.0,267.78,Cash,Takeaway,Completed,2.0
+ORD-00298,2026-03-01,20,Gulshan,Margherita Pizza,Pizza,2,1500,0,3000,3000.0,1515.29,Card,Delivery,Completed,5.0
+ORD-00299,2026-03-21,23,Clifton,Chicken Karahi,Main Course,1,2200,10,2200,1980.0,1479.9,Online Wallet,Dine-in,Completed,3.0
+ORD-00300,2026-02-22,21,DHA,Chicken Biryani,Main Course,1,850,0,850,850.0,497.54,Cash,Delivery,Completed,4.0
+ORD-00301,2026-02-09,23,Gulshan,Beef Burger,Fast Food,1,1100,0,1100,1100.0,582.07,Online Wallet,Takeaway,Refunded,3.0
+ORD-00302,2026-01-30,21,Clifton,Fresh Lime,Beverages,1,250,0,250,250.0,134.8,Cash,Delivery,Completed,5.0
+ORD-00303,2026-01-10,15,DHA,Cold Coffee,Beverages,2,450,5,900,855.0,533.01,Card,Delivery,Completed,5.0
+ORD-00304,2026-02-11,16,Clifton,Pepperoni Pizza,Pizza,1,1900,0,1900,1900.0,834.9,Cash,Dine-in,Completed,3.0
+ORD-00305,2026-02-27,23,DHA,French Fries,Snacks,1,350,0,350,350.0,195.77,Card,Takeaway,Completed,5.0
+ORD-00306,2026-01-12,21,DHA,Zinger Burger,Fast Food,2,950,0,1900,1900.0,1206.24,Cash,Dine-in,Completed,5.0
+ORD-00307,2026-02-15,22,DHA,Club Sandwich,Snacks,1,750,15,750,637.5,373.27,Card,Delivery,Completed,5.0
+ORD-00308,2026-02-01,13,Gulshan,Beef Burger,Fast Food,1,1100,0,1100,1100.0,496.74,Cash,Dine-in,Completed,5.0
+ORD-00309,2026-02-17,13,Gulshan,Beef Burger,Fast Food,2,1100,0,2200,2200.0,1448.77,Online Wallet,Takeaway,Refunded,5.0
+ORD-00310,2026-01-12,23,Clifton,Pepperoni Pizza,Pizza,1,1900,5,1900,1805.0,823.02,Card,Takeaway,Completed,1.0
+ORD-00311,2026-03-29,17,Gulshan,Club Sandwich,Snacks,1,750,0,750,750.0,492.12,Cash,Delivery,Completed,5.0
+ORD-00312,2026-02-01,14,DHA,Margherita Pizza,Pizza,1,1500,10,1500,1350.0,816.82,Cash,Delivery,Completed,5.0
+ORD-00313,2026-03-09,23,DHA,Chicken Karahi,Main Course,2,2200,10,4400,3960.0,2757.3,Card,Delivery,Completed,5.0
+ORD-00314,2026-02-14,11,Gulshan,Cold Coffee,Beverages,1,450,5,450,427.5,220.64,Card,Dine-in,Completed,5.0
+ORD-00315,2026-03-02,23,Clifton,Fresh Lime,Beverages,1,250,10,250,225.0,169.97,Cash,Takeaway,Completed,4.0
+ORD-00316,2026-01-08,22,Gulshan,Chicken Karahi,Main Course,2,2200,5,4400,4180.0,2253.9,Cash,Delivery,Completed,4.0
+ORD-00317,2026-03-31,18,Gulshan,Pepperoni Pizza,Pizza,3,1900,0,5700,5700.0,3436.52,Online Wallet,Dine-in,Completed,5.0
+ORD-00318,2026-03-05,12,Gulshan,Fresh Lime,Beverages,1,250,5,250,237.5,107.47,Online Wallet,Takeaway,Completed,1.0
+ORD-00319,2026-03-20,22,DHA,Chicken Karahi,Main Course,2,2200,0,4400,4400.0,2668.18,Cash,Dine-in,Completed,3.0
+ORD-00320,2026-01-19,18,DHA,Beef Burger,Fast Food,3,1100,0,3300,3300.0,2210.16,Online Wallet,Dine-in,Cancelled,4.0
+ORD-00321,2026-02-11,21,Clifton,Zinger Burger,Fast Food,4,950,15,3800,3230.0,2533.31,Card,Dine-in,Cancelled,5.0
+ORD-00322,2026-03-13,22,Clifton,Cold Coffee,Beverages,2,450,0,900,900.0,533.73,Online Wallet,Takeaway,Completed,3.0
+ORD-00323,2026-01-01,20,Clifton,Cold Coffee,Beverages,1,450,10,450,405.0,192.79,Cash,Delivery,Cancelled,4.0
+ORD-00324,2026-03-05,23,Gulshan,Zinger Burger,Fast Food,1,950,0,950,950.0,457.78,Online Wallet,Delivery,Completed,5.0
+ORD-00325,2026-02-12,13,Gulshan,French Fries,Snacks,1,350,0,350,350.0,169.71,Online Wallet,Dine-in,Completed,2.0
+ORD-00326,2026-02-26,18,Gulshan,Club Sandwich,Snacks,4,750,5,3000,2850.0,1644.6,Card,Delivery,Completed,5.0
+ORD-00327,2026-03-29,11,DHA,Chicken Karahi,Main Course,1,2200,0,2200,2200.0,1381.14,Cash,Dine-in,Completed,4.0
+ORD-00328,2026-02-18,23,Clifton,Zinger Burger,Fast Food,2,950,10,1900,1710.0,1263.27,Card,Delivery,Completed,2.0
+ORD-00329,2026-03-25,14,Gulshan,Zinger Burger,Fast Food,2,950,5,1900,1805.0,875.61,Card,Delivery,Completed,4.0
+ORD-00330,2026-03-11,12,DHA,Margherita Pizza,Pizza,2,1500,0,3000,3000.0,1445.29,Cash,Dine-in,Completed,4.0
+ORD-00331,2026-02-24,19,Gulshan,Beef Burger,Fast Food,1,1100,15,1100,935.0,640.78,Cash,Delivery,Completed,4.0
+ORD-00332,2026-01-11,19,DHA,French Fries,Snacks,3,350,0,1050,1050.0,655.27,Cash,Delivery,Completed,4.0
+ORD-00333,2026-01-24,12,DHA,Pepperoni Pizza,Pizza,3,1900,0,5700,5700.0,2670.52,Cash,Takeaway,Completed,4.0
+ORD-00334,2026-01-20,19,Gulshan,Beef Burger,Fast Food,1,1100,0,1100,1100.0,693.14,Online Wallet,Dine-in,Completed,5.0
+ORD-00335,2026-03-08,19,DHA,Club Sandwich,Snacks,4,750,15,3000,2550.0,1936.18,Card,Dine-in,Completed,4.0
+ORD-00336,2026-01-05,21,Gulshan,Fresh Lime,Beverages,2,250,10,500,450.0,314.06,Card,Dine-in,Completed,5.0
+ORD-00337,2026-01-22,13,Gulshan,Chicken Karahi,Main Course,2,2200,0,4400,4400.0,1896.82,Online Wallet,Dine-in,Completed,5.0
+ORD-00338,2026-02-03,20,DHA,Pepperoni Pizza,Pizza,3,1900,0,5700,5700.0,2522.97,Online Wallet,Takeaway,Completed,5.0
+ORD-00339,2026-01-02,15,Clifton,Cold Coffee,Beverages,2,450,5,900,855.0,404.33,Cash,Dine-in,Completed,4.0
+ORD-00340,2026-01-13,17,Clifton,Margherita Pizza,Pizza,3,1500,0,4500,4500.0,2917.14,Online Wallet,Takeaway,Completed,2.0
+ORD-00341,2026-02-05,19,DHA,Club Sandwich,Snacks,1,750,10,750,675.0,447.76,Online Wallet,Dine-in,Completed,2.0
+ORD-00342,2026-03-02,21,DHA,Margherita Pizza,Pizza,3,1500,0,4500,4500.0,2285.3,Online Wallet,Delivery,Completed,3.0
+ORD-00343,2026-01-30,22,DHA,Zinger Burger,Fast Food,1,950,15,950,807.5,508.45,Online Wallet,Delivery,Completed,3.0
+ORD-00344,2026-02-26,21,Gulshan,Chicken Karahi,Main Course,3,2200,5,6600,6270.0,4043.46,Online Wallet,Dine-in,Completed,2.0
+ORD-00345,2026-03-06,11,Gulshan,Club Sandwich,Snacks,1,750,10,750,675.0,486.47,Cash,Dine-in,Completed,2.0
+ORD-00346,2026-01-07,19,Gulshan,Pepperoni Pizza,Pizza,2,1900,0,3800,3800.0,1959.93,Online Wallet,Dine-in,Completed,4.0
+ORD-00347,2026-03-04,18,DHA,Cold Coffee,Beverages,1,450,5,450,427.5,257.66,Online Wallet,Delivery,Completed,3.0
+ORD-00348,2026-01-04,16,Gulshan,Club Sandwich,Snacks,1,750,10,750,675.0,467.07,Online Wallet,Dine-in,Completed,4.0
+ORD-00349,2026-02-22,22,Clifton,Fresh Lime,Beverages,1,250,15,250,212.5,105.58,Cash,Dine-in,Completed,4.0
+ORD-00350,2026-02-09,19,DHA,Margherita Pizza,Pizza,1,1500,5,1500,1425.0,962.12,Online Wallet,Delivery,Completed,5.0
+ORD-00351,2026-02-20,23,Clifton,Cold Coffee,Beverages,1,450,10,450,405.0,305.93,Online Wallet,Delivery,Completed,5.0
+ORD-00352,2026-02-08,20,DHA,Beef Burger,Fast Food,1,1100,0,1100,1100.0,744.67,Online Wallet,Delivery,Completed,5.0
+ORD-00353,2026-03-25,22,Clifton,Margherita Pizza,Pizza,1,1500,10,1500,1350.0,928.54,Card,Delivery,Completed,4.0
+ORD-00354,2026-01-18,19,Gulshan,Chicken Biryani,Main Course,2,850,0,1700,1700.0,828.67,Online Wallet,Delivery,Completed,5.0
+ORD-00355,2026-01-25,20,Clifton,Pepperoni Pizza,Pizza,2,1900,0,3800,3800.0,2274.08,Card,Delivery,Completed,4.0
+ORD-00356,2026-01-22,21,Clifton,Fresh Lime,Beverages,1,250,0,250,250.0,135.6,Cash,Delivery,Completed,5.0
+ORD-00357,2026-03-25,18,DHA,Beef Burger,Fast Food,1,1100,0,1100,1100.0,674.84,Card,Takeaway,Completed,4.0
+ORD-00358,2026-03-01,23,Gulshan,Beef Burger,Fast Food,1,1100,15,1100,935.0,628.9,Online Wallet,Dine-in,Completed,5.0
+ORD-00359,2026-02-18,15,DHA,Fresh Lime,Beverages,1,250,0,250,250.0,161.61,Card,Delivery,Refunded,5.0
+ORD-00360,2026-02-28,14,Gulshan,Zinger Burger,Fast Food,1,950,15,950,807.5,443.55,Card,Delivery,Completed,2.0
+ORD-00361,2026-02-27,15,Gulshan,Margherita Pizza,Pizza,1,1500,0,1500,1500.0,854.75,Cash,Delivery,Completed,4.0
+ORD-00362,2026-02-24,11,DHA,Club Sandwich,Snacks,1,750,5,750,712.5,389.75,Cash,Takeaway,Completed,5.0
+ORD-00363,2026-03-09,17,DHA,Chicken Karahi,Main Course,1,2200,0,2200,2200.0,1282.46,Card,Dine-in,Completed,3.0
+ORD-00364,2026-03-06,17,Clifton,Cold Coffee,Beverages,1,450,0,450,450.0,285.39,Online Wallet,Delivery,Completed,4.0
+ORD-00365,2026-02-25,16,DHA,Zinger Burger,Fast Food,1,950,5,950,902.5,487.73,Cash,Dine-in,Cancelled,3.0
+ORD-00366,2026-01-17,15,Gulshan,Chicken Karahi,Main Course,2,2200,10,4400,3960.0,2425.3,Card,Delivery,Completed,4.0
+ORD-00367,2026-03-10,20,Clifton,Cold Coffee,Beverages,1,450,0,450,450.0,266.45,Cash,Takeaway,Completed,4.0
+ORD-00368,2026-01-16,21,DHA,Fresh Lime,Beverages,1,250,15,250,212.5,114.95,Card,Delivery,Completed,3.0
+ORD-00369,2026-03-08,22,Clifton,Margherita Pizza,Pizza,2,1500,15,3000,2550.0,1366.99,Online Wallet,Dine-in,Completed,4.0
+ORD-00370,2026-01-14,22,DHA,French Fries,Snacks,1,350,0,350,350.0,217.79,Online Wallet,Takeaway,Refunded,4.0
+ORD-00371,2026-01-06,19,Gulshan,Fresh Lime,Beverages,1,250,0,250,250.0,149.73,Online Wallet,Dine-in,Completed,5.0
+ORD-00372,2026-03-15,13,DHA,French Fries,Snacks,1,350,0,350,350.0,217.94,Online Wallet,Dine-in,Completed,4.0
+ORD-00373,2026-02-07,22,DHA,Margherita Pizza,Pizza,1,1500,0,1500,1500.0,947.14,Online Wallet,Takeaway,Completed,4.0
+ORD-00374,2026-01-15,15,DHA,Beef Burger,Fast Food,3,1100,0,3300,3300.0,1394.3,Card,Takeaway,Completed,5.0
+ORD-00375,2026-02-04,19,DHA,Beef Burger,Fast Food,1,1100,0,1100,1100.0,514.3,Card,Delivery,Cancelled,5.0
+ORD-00376,2026-02-23,23,Gulshan,Zinger Burger,Fast Food,1,950,15,950,807.5,578.42,Card,Delivery,Completed,4.0
+ORD-00377,2026-03-14,20,Clifton,French Fries,Snacks,1,350,5,350,332.5,217.9,Cash,Takeaway,Completed,5.0
+ORD-00378,2026-01-15,18,Clifton,Club Sandwich,Snacks,1,750,0,750,750.0,366.01,Online Wallet,Delivery,Completed,4.0
+ORD-00379,2026-03-14,19,Clifton,Chicken Karahi,Main Course,4,2200,15,8800,7480.0,5693.75,Cash,Takeaway,Completed,5.0
+ORD-00380,2026-02-01,15,Clifton,French Fries,Snacks,1,350,15,350,297.5,205.37,Cash,Dine-in,Completed,5.0
+ORD-00381,2026-01-21,13,Gulshan,Fresh Lime,Beverages,3,250,5,750,712.5,484.54,Card,Takeaway,Completed,2.0
+ORD-00382,2026-01-29,13,Clifton,Fresh Lime,Beverages,2,250,5,500,475.0,316.22,Card,Dine-in,Completed,5.0
+ORD-00383,2026-02-27,10,Gulshan,Pepperoni Pizza,Pizza,1,1900,5,1900,1805.0,1166.15,Online Wallet,Delivery,Completed,1.0
+ORD-00384,2026-01-12,19,Clifton,Cold Coffee,Beverages,4,450,15,1800,1530.0,898.55,Card,Takeaway,Completed,4.0
+ORD-00385,2026-01-07,20,Clifton,Chicken Karahi,Main Course,3,2200,0,6600,6600.0,3733.22,Card,Delivery,Completed,4.0
+ORD-00386,2026-01-13,23,Clifton,Chicken Karahi,Main Course,1,2200,0,2200,2200.0,1398.69,Card,Delivery,Completed,3.0
+ORD-00387,2026-01-22,19,Gulshan,French Fries,Snacks,1,350,15,350,297.5,214.57,Cash,Dine-in,Completed,5.0
+ORD-00388,2026-02-20,14,Clifton,Chicken Karahi,Main Course,1,2200,0,2200,2200.0,1334.0,Online Wallet,Delivery,Completed,3.0
+ORD-00389,2026-02-27,19,Gulshan,French Fries,Snacks,2,350,10,700,630.0,318.5,Online Wallet,Takeaway,Completed,5.0
+ORD-00390,2026-03-03,16,Gulshan,Fresh Lime,Beverages,2,250,0,500,500.0,299.94,Card,Delivery,Completed,5.0
+ORD-00391,2026-02-11,22,DHA,Fresh Lime,Beverages,3,250,5,750,712.5,506.0,Card,Takeaway,Completed,5.0
+ORD-00392,2026-02-27,21,Clifton,Zinger Burger,Fast Food,1,950,10,950,855.0,571.9,Online Wallet,Takeaway,Completed,5.0
+ORD-00393,2026-03-12,21,Gulshan,Chicken Karahi,Main Course,1,2200,10,2200,1980.0,1332.63,Online Wallet,Delivery,Cancelled,5.0
+ORD-00394,2026-01-23,14,DHA,Fresh Lime,Beverages,1,250,15,250,212.5,125.95,Online Wallet,Delivery,Completed,5.0
+ORD-00395,2026-02-23,20,Gulshan,Fresh Lime,Beverages,1,250,5,250,237.5,157.54,Cash,Delivery,Completed,2.0
+ORD-00396,2026-02-04,22,DHA,Zinger Burger,Fast Food,4,950,15,3800,3230.0,1843.55,Cash,Delivery,Completed,2.0
+ORD-00397,2026-02-27,22,Clifton,Beef Burger,Fast Food,2,1100,15,2200,1870.0,1346.99,Card,Dine-in,Completed,4.0
+ORD-00398,2026-03-31,18,Clifton,Margherita Pizza,Pizza,2,1500,0,3000,3000.0,1982.66,Card,Delivery,Cancelled,2.0
+ORD-00399,2026-02-02,22,Clifton,Chicken Karahi,Main Course,2,2200,5,4400,4180.0,2797.5,Card,Delivery,Completed,4.0
+ORD-00400,2026-03-19,16,Gulshan,Chicken Karahi,Main Course,2,2200,0,4400,4400.0,2184.54,Cash,Delivery,Completed,4.0
+ORD-00401,2026-02-18,16,Gulshan,Chicken Biryani,Main Course,1,850,10,850,765.0,415.4,Card,Takeaway,Completed,5.0
+ORD-00402,2026-01-20,21,Clifton,Chicken Biryani,Main Course,1,850,0,850,850.0,488.91,Card,Takeaway,Completed,5.0
+ORD-00403,2026-03-12,16,Gulshan,Pepperoni Pizza,Pizza,1,1900,15,1900,1615.0,955.02,Online Wallet,Dine-in,Completed,4.0
+ORD-00404,2026-03-10,21,DHA,Club Sandwich,Snacks,1,750,0,750,750.0,487.26,Cash,Delivery,Completed,4.0
+ORD-00405,2026-03-13,22,Clifton,Chicken Biryani,Main Course,1,850,0,850,850.0,455.49,Cash,Dine-in,Completed,5.0
+ORD-00406,2026-02-11,20,Clifton,Club Sandwich,Snacks,3,750,0,2250,2250.0,1170.74,Card,Delivery,Completed,5.0
+ORD-00407,2026-02-27,19,Gulshan,French Fries,Snacks,1,350,15,350,297.5,164.52,Online Wallet,Delivery,Cancelled,1.0
+ORD-00408,2026-01-09,19,Clifton,Chicken Karahi,Main Course,2,2200,0,4400,4400.0,2837.5,Online Wallet,Delivery,Completed,5.0
+ORD-00409,2026-03-24,21,Gulshan,Beef Burger,Fast Food,2,1100,0,2200,2200.0,937.59,Cash,Dine-in,Completed,5.0
+ORD-00410,2026-03-13,19,DHA,Beef Burger,Fast Food,2,1100,0,2200,2200.0,1445.08,Card,Takeaway,Completed,1.0
+ORD-00411,2026-03-28,13,,Beef Burger,Fast Food,1,1100,15,1100,935.0,668.0,Online Wallet,Dine-in,Completed,4.0
+ORD-00412,2026-03-06,14,DHA,Beef Burger,Fast Food,1,1100,15,1100,935.0,548.19,Card,Takeaway,Completed,5.0
+ORD-00413,2026-01-04,18,Clifton,French Fries,Snacks,1,350,0,350,350.0,159.41,Card,Delivery,Completed,3.0
+ORD-00414,2026-03-28,20,Gulshan,Pepperoni Pizza,Pizza,3,1900,0,5700,5700.0,3214.32,Online Wallet,Delivery,Completed,4.0
+ORD-00415,2026-03-12,21,Clifton,Beef Burger,Fast Food,1,1100,15,1100,935.0,674.05,Online Wallet,Dine-in,Completed,3.0
+ORD-00416,2026-01-29,21,Gulshan,Cold Coffee,Beverages,2,450,0,900,900.0,404.82,Online Wallet,Takeaway,Completed,5.0
+ORD-00417,2026-01-10,21,DHA,Margherita Pizza,Pizza,2,1500,0,3000,3000.0,1336.6,Card,Dine-in,Completed,5.0
+ORD-00418,2026-01-31,18,Clifton,Beef Burger,Fast Food,1,1100,0,1100,1100.0,719.43,Online Wallet,Takeaway,Completed,5.0
+ORD-00419,2026-01-20,16,Gulshan,Cold Coffee,Beverages,2,450,0,900,900.0,602.33,Online Wallet,Delivery,Completed,5.0
+ORD-00420,2026-02-05,19,DHA,Pepperoni Pizza,Pizza,1,1900,15,1900,1615.0,961.79,Card,Delivery,Completed,3.0
+ORD-00421,2026-03-24,15,DHA,Cold Coffee,Beverages,1,450,0,450,450.0,289.47,Online Wallet,Delivery,Completed,2.0
+ORD-00422,2026-01-10,20,Clifton,Chicken Biryani,Main Course,3,850,15,2550,2167.5,1091.68,Cash,Dine-in,Completed,4.0
+ORD-00423,2026-03-11,17,Clifton,Fresh Lime,Beverages,1,250,0,250,250.0,128.78,Card,Dine-in,Completed,4.0
+ORD-00424,2026-03-07,17,Clifton,Beef Burger,Fast Food,1,1100,10,1100,990.0,465.03,Online Wallet,Dine-in,Cancelled,5.0
+ORD-00425,2026-01-18,20,Clifton,French Fries,Snacks,1,350,10,350,315.0,233.33,Online Wallet,Takeaway,Cancelled,5.0
+ORD-00426,2026-01-06,18,Gulshan,Chicken Karahi,Main Course,2,2200,0,4400,4400.0,1919.91,Online Wallet,Takeaway,Completed,4.0
+ORD-00427,2026-02-28,21,DHA,Chicken Biryani,Main Course,1,850,15,850,722.5,428.62,Online Wallet,Takeaway,Completed,4.0
+ORD-00428,2026-03-14,20,Clifton,Zinger Burger,Fast Food,1,950,5,950,902.5,489.23,Card,Takeaway,Completed,5.0
+ORD-00429,2026-01-29,19,Clifton,Fresh Lime,Beverages,1,250,0,250,250.0,136.65,Cash,Takeaway,Completed,3.0
+ORD-00430,2026-01-10,15,Gulshan,Fresh Lime,Beverages,2,250,0,500,500.0,229.53,Online Wallet,Dine-in,Completed,4.0
+ORD-00431,2026-02-12,20,DHA,Beef Burger,Fast Food,1,1100,5,1100,1045.0,599.0,Cash,Dine-in,Completed,2.0
+ORD-00432,2026-03-15,22,Gulshan,Cold Coffee,Beverages,1,450,15,450,382.5,248.98,Card,Dine-in,Completed,4.0
+ORD-00433,2026-02-21,21,DHA,Cold Coffee,Beverages,4,450,15,1800,1530.0,764.71,Cash,Dine-in,Completed,4.0
+ORD-00434,2026-03-02,21,Gulshan,French Fries,Snacks,1,350,5,350,332.5,201.68,Online Wallet,Delivery,Completed,4.0
+ORD-00435,2026-01-22,17,Gulshan,Pepperoni Pizza,Pizza,3,1900,10,5700,5130.0,3269.26,Cash,Dine-in,Completed,4.0
+ORD-00436,2026-03-06,19,Gulshan,Club Sandwich,Snacks,2,750,10,1500,1350.0,667.56,Online Wallet,Delivery,Completed,5.0
+ORD-00437,2026-01-12,10,Clifton,French Fries,Snacks,2,350,10,700,630.0,392.15,Online Wallet,Takeaway,Cancelled,4.0
+ORD-00438,2026-02-17,22,DHA,Chicken Biryani,Main Course,2,850,5,1700,1615.0,815.43,Card,Delivery,Completed,5.0
+ORD-00439,2026-03-31,21,Gulshan,Cold Coffee,Beverages,1,450,0,450,450.0,218.78,Card,Delivery,Completed,5.0
+ORD-00440,2026-02-22,10,Clifton,Margherita Pizza,Pizza,1,1500,15,1500,1275.0,920.02,Cash,Takeaway,Completed,
+ORD-00441,2026-03-30,20,Clifton,Pepperoni Pizza,Pizza,1,1900,0,1900,1900.0,874.46,Card,Delivery,Completed,4.0
+ORD-00442,2026-02-05,20,Clifton,Club Sandwich,Snacks,2,750,5,1500,1425.0,845.32,Online Wallet,Takeaway,Completed,4.0
+ORD-00443,2026-02-09,15,Gulshan,Cold Coffee,Beverages,1,450,15,450,382.5,235.58,Online Wallet,Dine-in,Completed,4.0
+ORD-00444,2026-03-31,18,Clifton,Zinger Burger,Fast Food,1,950,10,950,855.0,497.94,Online Wallet,Delivery,Completed,2.0
+ORD-00445,2026-02-19,20,DHA,Chicken Biryani,Main Course,2,850,0,1700,1700.0,922.48,Cash,Takeaway,Completed,3.0
+ORD-00446,2026-01-05,20,Clifton,Club Sandwich,Snacks,3,750,5,2250,2137.5,1304.17,Cash,Dine-in,Completed,5.0
+ORD-00447,2026-02-26,19,Clifton,Chicken Biryani,Main Course,1,850,15,850,722.5,562.7,Online Wallet,Delivery,Completed,5.0
+ORD-00448,2026-03-20,10,DHA,Zinger Burger,Fast Food,2,950,0,1900,1900.0,916.19,Card,Takeaway,Completed,5.0
+ORD-00449,2026-02-21,13,DHA,Cold Coffee,Beverages,1,450,0,450,450.0,275.22,Online Wallet,Delivery,Completed,5.0
+ORD-00450,2026-02-14,23,DHA,Pepperoni Pizza,Pizza,4,1900,0,7600,7600.0,3639.16,Online Wallet,Dine-in,Completed,4.0
+ORD-00451,2026-02-22,18,Clifton,Fresh Lime,Beverages,1,250,0,250,250.0,137.71,Card,Delivery,Completed,5.0
+ORD-00452,2026-03-15,21,DHA,Margherita Pizza,Pizza,2,1500,5,3000,2850.0,1699.27,Online Wallet,Takeaway,Completed,5.0
+ORD-00453,2026-01-04,21,Clifton,French Fries,Snacks,1,350,0,350,350.0,181.82,Cash,Takeaway,Completed,4.0
+ORD-00454,2026-02-15,17,Clifton,Fresh Lime,Beverages,1,250,15,250,212.5,159.09,Online Wallet,Takeaway,Completed,2.0
+ORD-00455,2026-01-23,17,Clifton,French Fries,Snacks,1,350,0,350,350.0,228.38,Cash,Takeaway,Cancelled,5.0
+ORD-00456,2026-01-31,22,DHA,Chicken Karahi,Main Course,3,2200,0,6600,6600.0,3165.32,Cash,Dine-in,Completed,3.0
+ORD-00457,2026-01-11,22,DHA,French Fries,Snacks,2,350,10,700,630.0,468.35,Card,Delivery,Completed,5.0
+ORD-00458,2026-03-04,17,Gulshan,Zinger Burger,Fast Food,4,950,10,3800,3420.0,1872.9,Online Wallet,Takeaway,Completed,4.0
+ORD-00459,2026-03-11,21,Gulshan,Chicken Biryani,Main Course,1,850,5,850,807.5,547.15,Online Wallet,Delivery,Completed,4.0
+ORD-00460,2026-03-30,14,DHA,Chicken Biryani,Main Course,1,850,0,850,850.0,440.85,Cash,Delivery,Completed,4.0
+ORD-00461,2026-02-04,19,Clifton,French Fries,Snacks,3,350,0,1050,1050.0,540.9,Card,Takeaway,Completed,5.0
+ORD-00462,2026-02-05,21,Clifton,French Fries,Snacks,1,350,0,350,350.0,236.11,Card,Dine-in,Completed,4.0
+ORD-00463,2026-02-18,22,DHA,Chicken Karahi,Main Course,1,2200,15,2200,1870.0,1009.54,Cash,Delivery,Completed,4.0
+ORD-00464,2026-02-10,12,Gulshan,French Fries,Snacks,1,350,10,350,315.0,225.12,Cash,Dine-in,Completed,5.0
+ORD-00465,2026-03-02,18,DHA,Beef Burger,Fast Food,1,1100,0,1100,1100.0,536.29,Card,Dine-in,Completed,4.0
+ORD-00466,2026-02-14,20,DHA,Cold Coffee,Beverages,1,450,10,450,405.0,265.03,Card,Takeaway,Refunded,5.0
+ORD-00467,2026-03-04,19,Gulshan,French Fries,Snacks,3,350,5,1050,997.5,608.53,Online Wallet,Takeaway,Cancelled,4.0
+ORD-00468,2026-03-20,18,Clifton,Cold Coffee,Beverages,1,450,0,450,450.0,198.26,Card,Delivery,Completed,4.0
+ORD-00469,2026-03-24,23,Clifton,Club Sandwich,Snacks,1,750,5,750,712.5,467.29,Card,Takeaway,Completed,3.0
+ORD-00470,2026-01-03,21,Gulshan,Zinger Burger,Fast Food,2,950,15,1900,1615.0,922.31,Cash,Takeaway,Completed,3.0
+ORD-00471,2026-01-09,20,Gulshan,French Fries,Snacks,1,350,0,350,350.0,217.15,Card,Delivery,Refunded,3.0
+ORD-00472,2026-03-25,19,Clifton,Club Sandwich,Snacks,1,750,0,750,750.0,458.83,Cash,Dine-in,Completed,2.0
+ORD-00473,2026-02-15,20,DHA,Pepperoni Pizza,Pizza,3,1900,5,5700,5415.0,3838.92,Cash,Delivery,Completed,4.0
+ORD-00474,2026-03-17,20,Clifton,Cold Coffee,Beverages,1,450,15,450,382.5,263.39,Online Wallet,Takeaway,Completed,5.0
+ORD-00475,2026-03-03,18,DHA,Fresh Lime,Beverages,1,250,0,250,250.0,133.72,Cash,Dine-in,Completed,4.0
+ORD-00476,2026-01-18,23,DHA,Pepperoni Pizza,Pizza,1,1900,10,1900,1710.0,802.11,Card,Dine-in,Cancelled,5.0
+ORD-00477,2026-02-07,16,DHA,Cold Coffee,Beverages,1,450,0,450,450.0,253.14,Card,Dine-in,Completed,3.0
+ORD-00478,2026-03-24,19,Clifton,Club Sandwich,Snacks,2,750,0,1500,1500.0,732.56,Online Wallet,Delivery,Completed,4.0
+ORD-00479,2026-03-25,13,Gulshan,Fresh Lime,Beverages,2,250,5,500,475.0,234.44,Online Wallet,Takeaway,Completed,5.0
+ORD-00480,2026-02-04,12,Gulshan,Cold Coffee,Beverages,1,450,0,450,450.0,191.27,Cash,Takeaway,Completed,4.0
+ORD-00481,2026-02-26,16,DHA,Chicken Biryani,Main Course,1,850,0,850,850.0,360.25,Card,Takeaway,Completed,5.0
+ORD-00482,2026-01-05,21,DHA,Pepperoni Pizza,Pizza,1,1900,0,1900,1900.0,825.68,Cash,Dine-in,Completed,5.0
+ORD-00483,2026-02-02,21,DHA,Club Sandwich,Snacks,2,750,0,1500,1500.0,1010.09,Cash,Delivery,Completed,5.0
+ORD-00484,2026-01-26,23,Clifton,French Fries,Snacks,2,350,0,700,700.0,388.85,Card,Takeaway,Completed,3.0
+ORD-00485,2026-01-06,17,Gulshan,Fresh Lime,Beverages,1,250,0,250,250.0,136.28,Online Wallet,Dine-in,Completed,5.0
+ORD-00486,2026-01-31,20,Gulshan,Club Sandwich,Snacks,1,750,0,750,750.0,469.91,Cash,Dine-in,Completed,4.0
+ORD-00487,2026-03-30,14,Gulshan,French Fries,Snacks,2,350,0,700,700.0,361.59,Online Wallet,Delivery,Completed,4.0
+ORD-00488,2026-03-22,20,DHA,Chicken Biryani,Main Course,1,850,15,850,722.5,391.02,Cash,Takeaway,Completed,5.0
+ORD-00489,2026-03-24,11,Clifton,Pepperoni Pizza,Pizza,2,1900,5,3800,3610.0,2320.39,Cash,Takeaway,Completed,5.0
+ORD-00490,2026-03-04,16,DHA,French Fries,Snacks,1,350,10,350,315.0,210.43,Card,Delivery,Completed,4.0
+ORD-00491,2026-03-18,17,DHA,Fresh Lime,Beverages,1,250,10,250,225.0,115.08,Card,Dine-in,Completed,5.0
+ORD-00492,2026-03-06,18,DHA,Club Sandwich,Snacks,2,750,0,1500,1500.0,871.7,Online Wallet,Dine-in,Completed,5.0
+ORD-00493,2026-03-10,20,DHA,Club Sandwich,Snacks,1,750,15,750,637.5,412.02,Card,Delivery,Completed,4.0
+ORD-00494,2026-01-13,15,Gulshan,Fresh Lime,Beverages,2,250,0,500,500.0,318.58,Cash,Takeaway,Completed,3.0
+ORD-00495,2026-01-05,20,DHA,Cold Coffee,Beverages,2,450,5,900,855.0,531.95,Cash,Takeaway,Completed,3.0
+ORD-00496,2026-01-10,23,DHA,Chicken Biryani,Main Course,3,850,0,2550,2550.0,1505.76,Online Wallet,Dine-in,Completed,4.0
+ORD-00497,2026-02-23,17,Gulshan,Pepperoni Pizza,Pizza,2,1900,0,3800,3800.0,2409.76,Card,Dine-in,Completed,5.0
+ORD-00498,2026-03-08,16,Gulshan,Beef Burger,Fast Food,1,1100,0,1100,1100.0,614.06,Online Wallet,Delivery,Completed,5.0
+ORD-00499,2026-03-13,20,Clifton,Fresh Lime,Beverages,1,250,0,250,250.0,154.81,Online Wallet,Takeaway,Completed,5.0
+ORD-00500,2026-01-22,15,DHA,Zinger Burger,Fast Food,1,950,10,950,855.0,482.37,Card,Takeaway,Refunded,4.0
+ORD-00501,2026-02-11,21,Clifton,Pepperoni Pizza,Pizza,1,1900,15,1900,1615.0,1010.71,Online Wallet,Dine-in,Completed,4.0
+ORD-00502,2026-03-12,18,DHA,Margherita Pizza,Pizza,1,1500,5,1500,1425.0,804.52,Online Wallet,Dine-in,Completed,4.0
+ORD-00503,2026-02-08,18,Clifton,Chicken Biryani,Main Course,1,850,0,850,850.0,404.48,Card,Delivery,Completed,4.0
+ORD-00504,2026-03-15,15,Clifton,Cold Coffee,Beverages,1,450,0,450,450.0,242.86,Cash,Dine-in,Completed,4.0
+ORD-00505,2026-02-08,21,DHA,Beef Burger,Fast Food,2,1100,10,2200,1980.0,1449.03,Cash,Takeaway,Completed,5.0
+ORD-00506,2026-03-30,18,Clifton,Cold Coffee,Beverages,2,450,0,900,900.0,517.28,Card,Dine-in,Completed,5.0
+ORD-00507,2026-02-12,22,Gulshan,Pepperoni Pizza,Pizza,3,1900,5,5700,5415.0,3011.29,Online Wallet,Delivery,Completed,5.0
+ORD-00508,2026-01-02,20,Clifton,Club Sandwich,Snacks,1,750,10,750,675.0,323.03,Online Wallet,Dine-in,Completed,3.0
+ORD-00509,2026-03-28,14,DHA,Club Sandwich,Snacks,4,750,10,3000,2700.0,1708.7,Cash,Dine-in,Completed,4.0
+ORD-00510,2026-03-02,14,Clifton,Cold Coffee,Beverages,2,450,10,900,810.0,471.41,Cash,Dine-in,Completed,4.0
+ORD-00511,2026-01-26,20,Gulshan,French Fries,Snacks,1,350,10,350,315.0,164.85,Cash,Dine-in,Completed,4.0
+ORD-00512,2026-02-25,21,DHA,Pepperoni Pizza,Pizza,2,1900,10,3800,3420.0,1684.52,Cash,Takeaway,Completed,4.0
+ORD-00513,2026-03-25,20,DHA,Chicken Biryani,Main Course,2,850,0,1700,1700.0,1150.54,Online Wallet,Dine-in,Refunded,4.0
+ORD-00514,2026-01-30,22,Gulshan,Chicken Karahi,Main Course,2,2200,0,4400,4400.0,2714.85,Cash,Delivery,Completed,5.0
+ORD-00515,2026-02-06,19,Clifton,Chicken Biryani,Main Course,1,850,0,850,850.0,424.43,Online Wallet,Dine-in,Completed,3.0
+ORD-00516,2026-03-08,15,Gulshan,Margherita Pizza,Pizza,1,1500,10,1500,1350.0,914.67,Card,Delivery,Completed,5.0
+ORD-00517,2026-03-09,21,Gulshan,Chicken Biryani,Main Course,1,850,0,850,850.0,419.77,Card,Delivery,Completed,5.0
+ORD-00518,2026-01-09,21,Gulshan,Club Sandwich,Snacks,2,750,15,1500,1275.0,962.31,Card,Delivery,Completed,4.0
+ORD-00519,2026-02-18,19,Gulshan,Fresh Lime,Beverages,4,250,0,1000,1000.0,655.01,Cash,Dine-in,Completed,4.0
+ORD-00520,2026-02-28,23,DHA,Fresh Lime,Beverages,3,250,0,750,750.0,322.75,Card,Delivery,Completed,3.0
+ORD-00521,2026-02-14,23,Gulshan,Pepperoni Pizza,Pizza,1,1900,0,1900,1900.0,914.69,Online Wallet,Takeaway,Completed,5.0
+ORD-00522,2026-01-04,22,Gulshan,Fresh Lime,Beverages,3,250,0,750,750.0,344.58,Online Wallet,Takeaway,Completed,4.0
+ORD-00523,2026-03-28,17,DHA,Cold Coffee,Beverages,3,450,15,1350,1147.5,646.83,Online Wallet,Takeaway,Completed,4.0
+ORD-00524,2026-01-17,22,DHA,Chicken Karahi,Main Course,2,2200,10,4400,3960.0,2467.31,Online Wallet,Delivery,Completed,5.0
+ORD-00525,2026-01-18,20,Gulshan,Club Sandwich,Snacks,4,750,0,3000,3000.0,1771.86,Online Wallet,Delivery,Completed,5.0
+ORD-00526,2026-01-16,21,DHA,Zinger Burger,Fast Food,1,950,0,950,950.0,578.59,Card,Takeaway,Completed,4.0
+ORD-00527,2026-03-23,16,Clifton,Margherita Pizza,Pizza,1,1500,0,1500,1500.0,671.64,Online Wallet,Takeaway,Completed,5.0
+ORD-00528,2026-03-20,18,DHA,Chicken Karahi,Main Course,2,2200,0,4400,4400.0,2634.36,Cash,Delivery,Completed,5.0
+ORD-00529,2026-03-02,15,Gulshan,Pepperoni Pizza,Pizza,1,1900,5,1900,1805.0,1040.77,Card,Dine-in,Completed,5.0
+ORD-00530,2026-02-22,13,DHA,Chicken Karahi,Main Course,2,2200,0,4400,4400.0,2714.9,Online Wallet,Takeaway,Cancelled,5.0
+ORD-00531,2026-02-28,22,DHA,Chicken Karahi,Main Course,1,2200,0,2200,2200.0,1271.74,Online Wallet,Delivery,Completed,4.0
+ORD-00532,2026-03-10,20,Gulshan,Fresh Lime,Beverages,2,250,15,500,425.0,312.3,Cash,Delivery,Completed,4.0
+ORD-00533,2026-01-06,16,DHA,Fresh Lime,Beverages,1,250,15,250,212.5,167.57,Card,Takeaway,Completed,3.0
+ORD-00534,2026-02-07,15,DHA,Cold Coffee,Beverages,3,450,15,1350,1147.5,748.46,Cash,Delivery,Completed,4.0
+ORD-00535,2026-01-24,18,Gulshan,Cold Coffee,Beverages,3,450,15,1350,1147.5,758.79,Cash,Takeaway,Completed,4.0
+ORD-00536,2026-01-26,22,Clifton,French Fries,Snacks,1,350,0,350,350.0,209.95,Online Wallet,Dine-in,Completed,3.0
+ORD-00537,2026-02-27,21,Gulshan,Pepperoni Pizza,Pizza,1,1900,15,1900,1615.0,987.74,Card,Delivery,Completed,4.0
+ORD-00538,2026-01-22,16,Clifton,Pepperoni Pizza,Pizza,2,1900,15,3800,3230.0,2448.32,Cash,Takeaway,Completed,4.0
+ORD-00539,2026-02-27,23,DHA,Margherita Pizza,Pizza,2,1500,0,3000,3000.0,1960.86,Cash,Takeaway,Completed,4.0
+ORD-00540,2026-03-05,17,DHA,Fresh Lime,Beverages,2,250,10,500,450.0,324.75,Card,Takeaway,Completed,4.0
+ORD-00541,2026-03-18,20,Gulshan,Cold Coffee,Beverages,1,450,10,450,405.0,221.54,Cash,Dine-in,Completed,3.0
+ORD-00542,2026-03-25,22,Gulshan,Pepperoni Pizza,Pizza,1,1900,0,1900,1900.0,1127.5,Cash,Dine-in,Completed,4.0
+ORD-00543,2026-01-23,21,Clifton,Zinger Burger,Fast Food,2,950,10,1900,1710.0,1124.5,Cash,Takeaway,Completed,5.0
+ORD-00544,2026-02-16,22,DHA,Chicken Biryani,Main Course,1,850,0,850,850.0,428.34,Online Wallet,Dine-in,Completed,4.0
+ORD-00545,2026-01-18,19,Gulshan,Beef Burger,Fast Food,2,1100,0,2200,2200.0,1112.31,Online Wallet,Dine-in,Completed,3.0
+ORD-00546,2026-03-22,20,Clifton,Fresh Lime,Beverages,4,250,5,1000,950.0,608.26,Card,Takeaway,Completed,5.0
+ORD-00547,2026-02-10,15,Clifton,Margherita Pizza,Pizza,1,1500,10,1500,1350.0,768.0,Online Wallet,Delivery,Completed,4.0
+ORD-00548,2026-01-24,10,Clifton,Cold Coffee,Beverages,1,450,0,450,450.0,303.57,Cash,Delivery,Completed,5.0
+ORD-00549,2026-03-20,22,Clifton,Club Sandwich,Snacks,1,750,0,750,750.0,383.18,Cash,Delivery,Completed,4.0
+ORD-00550,2026-01-09,10,DHA,Margherita Pizza,Pizza,1,1500,10,1500,1350.0,756.33,Card,Delivery,Completed,4.0
+ORD-00551,2026-01-04,19,Gulshan,Zinger Burger,Fast Food,1,950,0,950,950.0,626.8,Online Wallet,Dine-in,Completed,4.0
+ORD-00552,2026-03-22,19,Clifton,French Fries,Snacks,3,350,10,1050,945.0,685.59,Cash,Delivery,Completed,4.0
+ORD-00553,2026-03-28,21,DHA,Pepperoni Pizza,Pizza,1,1900,0,1900,1900.0,900.88,Cash,Dine-in,Completed,4.0
+ORD-00554,2026-01-04,16,Gulshan,Pepperoni Pizza,Pizza,4,1900,15,7600,6460.0,4247.72,Online Wallet,Dine-in,Completed,5.0
+ORD-00555,2026-02-09,19,DHA,Pepperoni Pizza,Pizza,2,1900,0,3800,3800.0,2004.9,Card,Dine-in,Completed,4.0
+ORD-00556,2026-01-23,22,Gulshan,Beef Burger,Fast Food,1,1100,0,1100,1100.0,684.45,Card,Delivery,Completed,3.0
+ORD-00557,2026-02-13,18,Gulshan,French Fries,Snacks,2,350,10,700,630.0,350.49,Online Wallet,Delivery,Completed,5.0
+ORD-00558,2026-01-27,14,Gulshan,Chicken Biryani,Main Course,1,850,15,850,722.5,548.12,Online Wallet,Delivery,Completed,5.0
+ORD-00559,2026-02-12,20,Clifton,French Fries,Snacks,3,350,0,1050,1050.0,583.12,Card,Delivery,Completed,5.0
+ORD-00560,2026-02-11,21,DHA,Chicken Karahi,Main Course,1,2200,0,2200,2200.0,1228.46,Cash,Dine-in,Completed,4.0
+ORD-00561,2026-01-02,18,Gulshan,Cold Coffee,Beverages,1,450,0,450,450.0,213.17,Online Wallet,Takeaway,Completed,4.0
+ORD-00562,2026-01-22,12,Clifton,Beef Burger,Fast Food,1,1100,0,1100,1100.0,616.61,Cash,Dine-in,Completed,4.0
+ORD-00563,2026-01-12,20,Clifton,Club Sandwich,Snacks,1,750,15,750,637.5,431.24,Card,Delivery,Completed,4.0
+ORD-00564,2026-02-12,13,DHA,Chicken Karahi,Main Course,2,2200,15,4400,3740.0,2773.84,Online Wallet,Dine-in,Cancelled,3.0
+ORD-00565,2026-03-31,21,Gulshan,French Fries,Snacks,1,350,0,350,350.0,209.29,Cash,Dine-in,Completed,5.0
+ORD-00566,2026-03-20,22,DHA,Margherita Pizza,Pizza,3,1500,5,4500,4275.0,2104.52,Card,Takeaway,Completed,2.0
+ORD-00567,2026-03-02,17,Clifton,Beef Burger,Fast Food,1,1100,5,1100,1045.0,703.89,Cash,Delivery,Completed,3.0
+ORD-00568,2026-01-14,20,DHA,Pepperoni Pizza,Pizza,1,1900,0,1900,1900.0,1189.46,Cash,Delivery,Completed,4.0
+ORD-00569,2026-01-21,21,DHA,French Fries,Snacks,1,350,0,350,350.0,165.95,Online Wallet,Takeaway,Completed,4.0
+ORD-00570,2026-01-31,21,Gulshan,Zinger Burger,Fast Food,2,950,0,1900,1900.0,1163.25,Online Wallet,Delivery,Completed,4.0
+ORD-00571,2026-03-13,19,Clifton,Beef Burger,Fast Food,2,1100,0,2200,2200.0,1100.2,Online Wallet,Takeaway,Completed,4.0
+ORD-00572,2026-03-24,22,Gulshan,Chicken Biryani,Main Course,1,850,0,850,850.0,553.08,Cash,Delivery,Completed,3.0
+ORD-00573,2026-03-10,16,DHA,Margherita Pizza,Pizza,1,1500,10,1500,1350.0,804.39,Online Wallet,Delivery,Completed,4.0
+ORD-00574,2026-02-25,23,Gulshan,Pepperoni Pizza,Pizza,4,1900,10,7600,6840.0,3208.04,Card,Dine-in,Completed,4.0
+ORD-00575,2026-03-12,18,Gulshan,Chicken Biryani,Main Course,1,850,10,850,765.0,538.39,Cash,Takeaway,Completed,5.0
+ORD-00576,2026-02-20,20,DHA,Pepperoni Pizza,Pizza,2,1900,5,3800,3610.0,1972.99,Cash,Dine-in,Completed,4.0
+ORD-00577,2026-02-16,10,Gulshan,Club Sandwich,Snacks,1,750,15,750,637.5,339.48,Online Wallet,Takeaway,Completed,5.0
+ORD-00578,2026-01-18,22,DHA,Beef Burger,Fast Food,1,1100,5,1100,1045.0,708.0,Online Wallet,Dine-in,Completed,4.0
+ORD-00579,2026-02-24,16,Clifton,Fresh Lime,Beverages,2,250,5,500,475.0,256.19,Card,Delivery,Completed,4.0
+ORD-00580,2026-03-06,11,DHA,Margherita Pizza,Pizza,1,1500,10,1500,1350.0,854.78,Online Wallet,Takeaway,Completed,3.0
+ORD-00581,2026-03-03,22,DHA,Beef Burger,Fast Food,1,1100,15,1100,935.0,612.55,Card,Delivery,Completed,2.0
+ORD-00582,2026-03-20,23,Clifton,Beef Burger,Fast Food,1,1100,15,1100,935.0,674.12,Online Wallet,Delivery,Completed,4.0
+ORD-00583,2026-01-07,19,Clifton,Pepperoni Pizza,Pizza,1,1900,0,1900,1900.0,1029.62,Card,Takeaway,Completed,4.0
+ORD-00584,2026-02-07,21,Clifton,Margherita Pizza,Pizza,0,1500,15,1500,1275.0,989.92,Card,Dine-in,Completed,5.0
+ORD-00585,2026-03-16,22,DHA,Zinger Burger,Fast Food,2,950,15,1900,1615.0,1287.24,Card,Dine-in,Completed,3.0
+ORD-00586,2026-01-10,22,Gulshan,Margherita Pizza,Pizza,1,1500,10,1500,1350.0,739.58,Online Wallet,Dine-in,Completed,5.0
+ORD-00587,2026-01-20,21,Clifton,French Fries,Snacks,1,350,0,350,350.0,170.77,Cash,Takeaway,Completed,5.0
+ORD-00588,2026-01-19,21,DHA,Cold Coffee,Beverages,3,450,0,1350,1350.0,861.0,Cash,Delivery,Completed,4.0
+ORD-00589,2026-03-23,12,Gulshan,Zinger Burger,Fast Food,1,950,15,950,807.5,606.93,Cash,Dine-in,Completed,4.0
+ORD-00590,2026-03-02,21,DHA,Margherita Pizza,Pizza,0,1500,10,1500,1350.0,721.13,Cash,Delivery,Completed,5.0
+ORD-00591,2026-01-02,18,Gulshan,Margherita Pizza,Pizza,3,1500,5,4500,4275.0,2336.94,Cash,Delivery,Completed,5.0
+ORD-00592,2026-02-25,17,Clifton,Cold Coffee,Beverages,3,450,0,1350,1350.0,684.57,Online Wallet,Takeaway,Completed,4.0
+ORD-00593,2026-03-28,19,Gulshan,Chicken Karahi,Main Course,2,2200,10,4400,3960.0,2729.45,Card,Delivery,Completed,1.0
+ORD-00594,2026-01-02,21,Clifton,Beef Burger,Fast Food,1,1100,0,1100,1100.0,612.23,Card,Takeaway,Completed,3.0
+ORD-00595,2026-01-04,22,Clifton,Cold Coffee,Beverages,1,450,10,450,405.0,265.82,Cash,Delivery,Cancelled,5.0
+ORD-00596,2026-01-12,20,Gulshan,Cold Coffee,Beverages,1,450,15,450,382.5,278.37,Cash,Delivery,Completed,3.0
+ORD-00597,2026-02-07,23,DHA,French Fries,Snacks,2,350,0,700,700.0,410.26,Online Wallet,Delivery,Completed,5.0
+ORD-00598,2026-02-11,13,Gulshan,Margherita Pizza,Pizza,1,1500,0,1500,1500.0,738.14,Card,Takeaway,Completed,3.0
+ORD-00599,2026-01-09,16,Gulshan,French Fries,Snacks,4,350,0,1400,1400.0,810.15,Online Wallet,Takeaway,Completed,3.0
+ORD-00600,2026-03-24,11,Clifton,Beef Burger,Fast Food,3,1100,15,3300,2805.0,1608.22,Card,Takeaway,Completed,1.0
+ORD-00601,2026-03-05,21,Clifton,Zinger Burger,Fast Food,2,950,0,1900,1900.0,1258.85,Card,Takeaway,Completed,4.0
+ORD-00602,2026-03-07,21,Clifton,French Fries,Snacks,1,350,5,350,332.5,223.81,Cash,Dine-in,Completed,4.0
+ORD-00603,2026-03-30,18,DHA,French Fries,Snacks,1,350,10,350,315.0,232.09,Cash,Delivery,Completed,5.0
+ORD-00604,2026-03-24,19,Clifton,Beef Burger,Fast Food,1,1100,0,1100,1100.0,485.01,Cash,Dine-in,Completed,4.0
+ORD-00605,2026-02-19,20,Gulshan,Chicken Karahi,Main Course,1,2200,5,2200,2090.0,1436.78,Online Wallet,Takeaway,Completed,5.0
+ORD-00606,2026-01-18,17,Clifton,Chicken Biryani,Main Course,1,850,15,850,722.5,577.2,Online Wallet,Takeaway,Completed,4.0
+ORD-00607,2026-02-27,21,Gulshan,Chicken Biryani,Main Course,1,850,0,850,850.0,431.64,Online Wallet,Delivery,Completed,4.0
+ORD-00608,2026-03-28,13,DHA,Fresh Lime,Beverages,1,250,10,250,225.0,120.14,Online Wallet,Dine-in,Completed,4.0
+ORD-00609,2026-03-21,16,DHA,Chicken Biryani,Main Course,1,850,15,850,722.5,385.85,Cash,Takeaway,Completed,5.0
+ORD-00610,2026-03-17,20,Gulshan,Beef Burger,Fast Food,2,1100,0,2200,2200.0,989.31,Cash,Takeaway,Completed,4.0
+ORD-00611,2026-03-28,15,Gulshan,Club Sandwich,Snacks,1,750,15,750,637.5,427.31,Cash,Delivery,Completed,3.0
+ORD-00612,2026-01-09,18,Gulshan,Beef Burger,Fast Food,1,1100,5,1100,1045.0,510.06,Online Wallet,Dine-in,Completed,3.0
+ORD-00613,2026-03-22,19,Gulshan,Cold Coffee,Beverages,1,450,0,450,450.0,190.83,Cash,Delivery,Completed,5.0
+ORD-00614,2026-02-06,16,Clifton,Club Sandwich,Snacks,2,750,5,1500,1425.0,900.02,Card,Takeaway,Completed,4.0
+ORD-00615,2026-01-23,19,Clifton,Cold Coffee,Beverages,2,450,10,900,810.0,420.12,Card,Takeaway,Cancelled,4.0
+ORD-00616,2026-03-13,20,Clifton,Chicken Karahi,Main Course,1,2200,10,2200,1980.0,1482.72,Online Wallet,Dine-in,Completed,4.0
+ORD-00617,2026-03-22,15,DHA,Chicken Karahi,Main Course,1,2200,0,2200,2200.0,988.45,Card,Dine-in,Completed,3.0
+ORD-00618,2026-01-06,17,DHA,Chicken Biryani,Main Course,2,850,0,1700,1700.0,806.64,Cash,Dine-in,Completed,5.0
+ORD-00619,2026-03-10,14,Clifton,Zinger Burger,Fast Food,1,950,0,950,950.0,518.81,Card,Delivery,Completed,4.0
+ORD-00620,2026-02-23,14,Gulshan,Chicken Karahi,Main Course,2,2200,0,4400,4400.0,2111.19,Online Wallet,Takeaway,Completed,5.0
+ORD-00621,2026-02-18,22,Clifton,Chicken Karahi,Main Course,1,2200,10,2200,1980.0,1201.08,Card,Dine-in,Completed,4.0
+ORD-00622,2026-01-18,17,Gulshan,French Fries,Snacks,2,350,15,700,595.0,359.26,Online Wallet,Delivery,Completed,2.0
+ORD-00623,2026-01-18,21,DHA,Beef Burger,Fast Food,3,1100,5,3300,3135.0,1744.84,Online Wallet,Dine-in,Completed,5.0
+ORD-00624,2026-03-23,22,Clifton,Cold Coffee,Beverages,3,450,10,1350,1215.0,907.52,Card,Dine-in,Completed,4.0
+ORD-00625,2026-03-01,17,Clifton,Margherita Pizza,Pizza,1,1500,5,1500,1425.0,917.11,Cash,Delivery,Completed,5.0
+ORD-00626,2026-03-15,19,Gulshan,Chicken Biryani,Main Course,1,850,0,850,850.0,365.85,Card,Delivery,Completed,4.0
+ORD-00627,2026-03-31,21,DHA,Beef Burger,Fast Food,1,1100,0,1100,1100.0,485.76,Cash,Dine-in,Completed,4.0
+ORD-00628,2026-01-31,21,Clifton,Beef Burger,Fast Food,1,1100,15,1100,935.0,549.18,Online Wallet,Dine-in,Completed,5.0
+ORD-00629,2026-03-01,22,Clifton,Zinger Burger,Fast Food,3,950,5,2850,2707.5,1334.04,Online Wallet,Dine-in,Completed,5.0
+ORD-00630,2026-01-10,17,Clifton,Club Sandwich,Snacks,3,750,0,2250,2250.0,1255.59,Online Wallet,Delivery,Completed,4.0
+ORD-00631,2026-01-27,12,Clifton,Beef Burger,Fast Food,2,1100,0,2200,2200.0,1344.86,Card,Dine-in,Cancelled,3.0
+ORD-00632,2026-02-16,20,Clifton,French Fries,Snacks,2,350,0,700,700.0,360.69,Online Wallet,Dine-in,Completed,3.0
+ORD-00633,2026-02-12,23,Clifton,Chicken Karahi,Main Course,1,2200,15,2200,1870.0,1197.7,Cash,Delivery,Completed,5.0
+ORD-00634,2026-02-11,17,DHA,Pepperoni Pizza,Pizza,3,1900,10,5700,5130.0,3402.1,Card,Takeaway,Completed,4.0
+ORD-00635,2026-01-16,22,DHA,French Fries,Snacks,2,350,15,700,595.0,444.22,Online Wallet,Delivery,Completed,5.0
+ORD-00636,2026-01-09,18,Gulshan,Chicken Karahi,Main Course,3,2200,5,6600,6270.0,2921.82,Cash,Dine-in,Completed,4.0
+ORD-00637,2026-03-31,20,Clifton,Zinger Burger,Fast Food,1,950,0,950,950.0,527.61,Online Wallet,Dine-in,Completed,4.0
+ORD-00638,2026-02-23,13,Gulshan,French Fries,Snacks,2,350,0,700,700.0,347.06,Online Wallet,Delivery,Completed,4.0
+ORD-00639,2026-03-16,21,Clifton,Pepperoni Pizza,Pizza,2,1900,0,3800,3800.0,2076.31,Card,Takeaway,Completed,4.0
+ORD-00640,2026-01-17,18,Gulshan,Margherita Pizza,Pizza,1,1500,0,1500,1500.0,718.44,Cash,Takeaway,Completed,4.0
+ORD-00641,2026-01-22,16,Clifton,Cold Coffee,Beverages,0,450,15,1350,1147.5,754.9,Online Wallet,Delivery,Completed,5.0
+ORD-00642,2026-01-21,19,Gulshan,Chicken Karahi,Main Course,1,2200,0,2200,2200.0,1252.63,Online Wallet,Delivery,Completed,2.0
+ORD-00643,2026-02-10,16,Gulshan,Pepperoni Pizza,Pizza,1,1900,5,1900,1805.0,1064.69,Card,Takeaway,Completed,5.0
+ORD-00644,2026-02-28,19,DHA,Pepperoni Pizza,Pizza,1,1900,15,1900,1615.0,1067.8,Card,Takeaway,Completed,5.0
+ORD-00645,2026-03-15,19,Clifton,Zinger Burger,Fast Food,2,950,15,1900,1615.0,1246.0,Card,Dine-in,Completed,3.0
+ORD-00646,2026-03-12,17,DHA,Beef Burger,Fast Food,1,1100,5,1100,1045.0,638.61,Cash,Delivery,Completed,5.0
+ORD-00647,2026-03-16,14,Clifton,Fresh Lime,Beverages,1,250,0,250,250.0,117.72,Online Wallet,Dine-in,Completed,5.0
+ORD-00648,2026-02-20,23,DHA,Chicken Karahi,Main Course,1,2200,10,2200,1980.0,1270.1,Card,Dine-in,Completed,5.0
+ORD-00649,2026-02-24,18,Clifton,Pepperoni Pizza,Pizza,1,1900,0,1900,1900.0,938.62,Cash,Dine-in,Refunded,5.0
+ORD-00650,2026-02-26,21,Clifton,Club Sandwich,Snacks,2,750,0,1500,1500.0,693.88,Card,Dine-in,Completed,5.0
+ORD-00651,2026-03-18,22,Gulshan,Beef Burger,Fast Food,1,1100,0,1100,1100.0,597.74,Online Wallet,Takeaway,Refunded,3.0
+ORD-00652,2026-02-22,20,Gulshan,Margherita Pizza,Pizza,1,1500,10,1500,1350.0,810.23,Cash,Takeaway,Completed,4.0
+ORD-00653,2026-03-04,18,DHA,Chicken Biryani,Main Course,2,850,0,1700,1700.0,1082.89,Cash,Dine-in,Completed,5.0
+ORD-00654,2026-01-20,19,DHA,Margherita Pizza,Pizza,1,1500,15,1500,1275.0,955.35,Card,Dine-in,Completed,4.0
+ORD-00655,2026-03-30,23,DHA,Chicken Karahi,Main Course,1,2200,0,2200,2200.0,1206.02,Online Wallet,Takeaway,Completed,4.0
+ORD-00656,2026-02-03,21,DHA,French Fries,Snacks,4,350,0,1400,1400.0,723.85,Cash,Delivery,Completed,2.0
+ORD-00657,2026-02-10,12,Clifton,French Fries,Snacks,3,350,0,1050,1050.0,538.57,Card,Dine-in,Completed,4.0
+ORD-00658,2026-03-09,14,Clifton,Beef Burger,Fast Food,1,1100,15,1100,935.0,514.41,Card,Takeaway,Completed,5.0
+ORD-00659,2026-03-29,14,Gulshan,Margherita Pizza,Pizza,1,1500,15,1500,1275.0,898.46,Cash,Dine-in,Completed,4.0
+ORD-00660,2026-02-17,15,Gulshan,French Fries,Snacks,1,350,0,350,350.0,156.32,Online Wallet,Delivery,Completed,5.0
+ORD-00661,2026-03-09,14,Gulshan,Fresh Lime,Beverages,2,250,15,500,425.0,308.32,Cash,Dine-in,Completed,5.0
+ORD-00662,2026-03-03,19,Clifton,Pepperoni Pizza,Pizza,1,1900,0,1900,1900.0,866.67,Card,Dine-in,Refunded,5.0
+ORD-00663,2026-01-04,17,Gulshan,Beef Burger,Fast Food,1,1100,15,1100,935.0,502.71,Cash,Takeaway,Completed,5.0
+ORD-00664,2026-01-15,12,Clifton,Beef Burger,Fast Food,1,1100,5,1100,1045.0,678.6,Online Wallet,Delivery,Completed,2.0
+ORD-00665,2026-01-16,21,Clifton,Margherita Pizza,Pizza,1,1500,0,1500,1500.0,890.36,Cash,Delivery,Completed,5.0
+ORD-00666,2026-01-24,23,DHA,Pepperoni Pizza,Pizza,1,1900,0,1900,1900.0,1215.86,Card,Dine-in,Cancelled,5.0
+ORD-00667,2026-03-20,20,Gulshan,Chicken Karahi,Main Course,1,2200,0,2200,2200.0,980.69,Online Wallet,Dine-in,Completed,5.0
+ORD-00668,2026-01-22,16,Clifton,Fresh Lime,Beverages,1,250,15,250,212.5,111.41,Card,Takeaway,Completed,5.0
+ORD-00669,2026-01-24,18,Gulshan,French Fries,Snacks,2,350,0,700,700.0,326.91,Online Wallet,Dine-in,Completed,4.0
+ORD-00670,2026-02-10,21,Clifton,Beef Burger,Fast Food,1,1100,10,1100,990.0,500.87,Online Wallet,Dine-in,Completed,3.0
+ORD-00671,2026-03-05,18,DHA,Beef Burger,Fast Food,1,1100,5,1100,1045.0,633.71,Cash,Delivery,Refunded,4.0
+ORD-00672,2026-02-24,18,Clifton,Chicken Karahi,Main Course,3,2200,5,6600,6270.0,4383.46,Card,Delivery,Completed,3.0
+ORD-00673,2026-02-26,18,Gulshan,Fresh Lime,Beverages,2,250,0,500,500.0,225.5,Online Wallet,Dine-in,Completed,2.0
+ORD-00674,2026-01-26,22,DHA,Pepperoni Pizza,Pizza,1,1900,5,1900,1805.0,858.64,Online Wallet,Delivery,Completed,4.0
+ORD-00675,2026-03-24,19,DHA,Club Sandwich,Snacks,1,750,15,750,637.5,432.62,Cash,Takeaway,Completed,3.0
+ORD-00676,2026-02-02,11,Gulshan,French Fries,Snacks,1,350,15,350,297.5,232.76,Card,Delivery,Completed,1.0
+ORD-00677,2026-01-23,20,Gulshan,Club Sandwich,Snacks,2,750,0,1500,1500.0,689.57,Online Wallet,Delivery,Completed,5.0
+ORD-00678,2026-03-01,17,Clifton,Chicken Karahi,Main Course,1,2200,5,2200,2090.0,1204.42,Online Wallet,Dine-in,Completed,5.0
+ORD-00679,2026-01-05,18,DHA,Club Sandwich,Snacks,3,750,0,2250,2250.0,1169.42,Cash,Dine-in,Completed,3.0
+ORD-00680,2026-03-26,15,DHA,Margherita Pizza,Pizza,3,1500,0,4500,4500.0,2465.03,Cash,Delivery,Completed,5.0
+ORD-00681,2026-03-26,20,Gulshan,Fresh Lime,Beverages,2,250,10,500,450.0,271.08,Card,Takeaway,Completed,4.0
+ORD-00682,2026-02-18,11,DHA,Cold Coffee,Beverages,2,450,0,900,900.0,452.99,Card,Delivery,Completed,4.0
+ORD-00683,2026-03-22,18,Clifton,Pepperoni Pizza,Pizza,1,1900,5,1900,1805.0,968.5,Cash,Dine-in,Completed,4.0
+ORD-00684,2026-02-09,18,Gulshan,Cold Coffee,Beverages,1,450,15,450,382.5,196.66,Online Wallet,Takeaway,Completed,2.0
+ORD-00685,2026-03-26,21,DHA,Club Sandwich,Snacks,2,750,5,1500,1425.0,733.98,Card,Delivery,Completed,4.0
+ORD-00686,2026-03-15,16,Clifton,Beef Burger,Fast Food,2,1100,0,2200,2200.0,1319.17,Card,Dine-in,Completed,5.0
+ORD-00687,2026-02-16,21,Clifton,Club Sandwich,Snacks,1,750,15,750,637.5,480.23,Cash,Takeaway,Completed,4.0
+ORD-00688,2026-02-08,23,Clifton,Cold Coffee,Beverages,1,450,0,450,450.0,262.07,Cash,Delivery,Completed,4.0
+ORD-00689,2026-01-09,18,DHA,Cold Coffee,Beverages,2,450,5,900,855.0,477.94,Online Wallet,Takeaway,Completed,4.0
+ORD-00690,2026-03-11,19,Clifton,Pepperoni Pizza,Pizza,1,1900,5,1900,1805.0,922.12,Cash,Dine-in,Completed,5.0
+ORD-00691,2026-03-08,22,DHA,Zinger Burger,Fast Food,2,950,0,1900,1900.0,1124.44,Online Wallet,Delivery,Cancelled,5.0
+ORD-00692,2026-02-25,18,Gulshan,Cold Coffee,Beverages,2,450,0,900,900.0,500.21,Online Wallet,Delivery,Completed,5.0
+ORD-00693,2026-02-25,22,DHA,Club Sandwich,Snacks,1,750,0,750,750.0,438.62,Online Wallet,Dine-in,Completed,4.0
+ORD-00694,2026-03-18,11,DHA,Chicken Karahi,Main Course,1,2200,0,2200,2200.0,1009.78,Card,Takeaway,Completed,4.0
+ORD-00695,2026-02-25,17,DHA,Club Sandwich,Snacks,2,750,0,1500,1500.0,708.78,Online Wallet,Delivery,Completed,3.0
+ORD-00696,2026-01-06,14,Gulshan,French Fries,Snacks,2,350,0,700,700.0,450.44,Card,Takeaway,Completed,5.0
+ORD-00697,2026-01-12,17,Clifton,Club Sandwich,Snacks,3,750,15,2250,1912.5,1438.01,Cash,Delivery,Completed,5.0
+ORD-00698,2026-03-16,15,DHA,Fresh Lime,Beverages,1,250,0,250,250.0,120.47,Online Wallet,Delivery,Completed,4.0
+ORD-00699,2026-01-31,23,DHA,Club Sandwich,Snacks,1,750,0,750,750.0,349.16,Online Wallet,Dine-in,Completed,4.0
+ORD-00700,2026-02-17,17,Gulshan,Beef Burger,Fast Food,1,1100,5,1100,1045.0,597.81,Card,Takeaway,Completed,5.0
+ORD-00701,2026-02-09,21,Gulshan,Chicken Biryani,Main Course,2,850,10,1700,1530.0,729.39,Online Wallet,Delivery,Completed,4.0
+ORD-00702,2026-03-12,22,Gulshan,Club Sandwich,Snacks,1,750,15,750,637.5,385.76,Card,Takeaway,Completed,1.0
+ORD-00703,2026-02-20,22,DHA,Margherita Pizza,Pizza,1,1500,0,1500,1500.0,745.99,Online Wallet,Takeaway,Completed,5.0
+ORD-00704,2026-03-24,22,DHA,Club Sandwich,Snacks,2,750,0,1500,1500.0,967.91,Online Wallet,Takeaway,Cancelled,5.0
+ORD-00705,2026-02-12,21,DHA,Club Sandwich,Snacks,3,750,0,2250,2250.0,1427.27,Card,Delivery,Completed,5.0
+ORD-00706,2026-03-12,20,DHA,Pepperoni Pizza,Pizza,1,1900,0,1900,1900.0,1174.42,Online Wallet,Dine-in,Completed,1.0
+ORD-00707,2026-01-26,17,Clifton,Margherita Pizza,Pizza,1,1500,0,1500,1500.0,673.22,Cash,Delivery,Completed,5.0
+ORD-00708,2026-02-10,16,DHA,French Fries,Snacks,1,350,15,350,297.5,159.15,Card,Dine-in,Completed,3.0
+ORD-00709,2026-02-17,22,Gulshan,Zinger Burger,Fast Food,1,950,5,950,902.5,632.36,Online Wallet,Delivery,Completed,5.0
+ORD-00710,2026-01-30,22,Clifton,Beef Burger,Fast Food,4,1100,0,4400,4400.0,2147.48,Card,Delivery,Completed,4.0
+ORD-00711,2026-01-12,21,DHA,Pepperoni Pizza,Pizza,1,1900,10,1900,1710.0,855.97,Online Wallet,Takeaway,Completed,3.0
+ORD-00712,2026-01-27,19,Gulshan,Chicken Karahi,Main Course,3,2200,0,6600,6600.0,3266.14,Online Wallet,Dine-in,Completed,5.0
+ORD-00713,2026-02-06,11,Gulshan,Chicken Karahi,Main Course,1,2200,5,2200,2090.0,1377.29,Online Wallet,Takeaway,Refunded,5.0
+ORD-00714,2026-02-17,19,Clifton,Cold Coffee,Beverages,2,450,5,900,855.0,398.06,Card,Delivery,Completed,3.0
+ORD-00715,2026-02-19,20,Gulshan,Club Sandwich,Snacks,2,750,0,1500,1500.0,658.49,Card,Takeaway,Completed,5.0
+ORD-00716,2026-03-27,19,DHA,Cold Coffee,Beverages,2,450,0,900,900.0,379.25,Online Wallet,Takeaway,Completed,3.0
+ORD-00717,2026-03-13,19,DHA,Chicken Biryani,Main Course,2,850,0,1700,1700.0,789.08,Cash,Dine-in,Completed,4.0
+ORD-00718,2026-03-09,23,DHA,Club Sandwich,Snacks,1,750,0,750,750.0,376.09,Online Wallet,Takeaway,Completed,5.0
+ORD-00719,2026-02-06,19,Clifton,Margherita Pizza,Pizza,2,1500,0,3000,3000.0,1663.24,Card,Dine-in,Completed,4.0
+ORD-00720,2026-03-26,16,Gulshan,French Fries,Snacks,1,350,0,350,350.0,151.97,Online Wallet,Takeaway,Completed,4.0
+ORD-00721,2026-03-05,19,Clifton,Chicken Biryani,Main Course,1,850,15,850,722.5,480.95,Cash,Dine-in,Completed,4.0
+ORD-00722,2026-01-27,22,Clifton,Margherita Pizza,Pizza,1,1500,0,1500,1500.0,922.48,Online Wallet,Dine-in,Completed,4.0
+ORD-00723,2026-01-01,13,Clifton,Fresh Lime,Beverages,2,250,0,500,500.0,264.13,Cash,Takeaway,Completed,1.0
+ORD-00724,2026-03-29,14,Gulshan,Beef Burger,Fast Food,1,1100,10,1100,990.0,727.74,Cash,Takeaway,Completed,5.0
+ORD-00725,2026-03-26,10,Clifton,French Fries,Snacks,1,350,0,350,350.0,201.07,Online Wallet,Takeaway,Cancelled,4.0
+ORD-00726,2026-03-14,17,Clifton,Zinger Burger,Fast Food,1,950,0,950,950.0,596.98,Cash,Delivery,Completed,5.0
+ORD-00727,2026-02-18,21,Gulshan,Beef Burger,Fast Food,1,1100,0,1100,1100.0,530.66,Cash,Dine-in,Completed,4.0
+ORD-00728,2026-02-21,17,Clifton,Margherita Pizza,Pizza,2,1500,15,3000,2550.0,1380.23,Card,Delivery,Completed,5.0
+ORD-00729,2026-02-15,19,DHA,Beef Burger,Fast Food,2,1100,10,2200,1980.0,1038.33,Online Wallet,Delivery,Completed,4.0
+ORD-00730,2026-02-24,14,DHA,Pepperoni Pizza,Pizza,2,1900,5,3800,3610.0,2219.12,Online Wallet,Dine-in,Completed,5.0
+ORD-00731,2026-01-20,17,DHA,French Fries,Snacks,1,350,15,350,297.5,194.75,Card,Dine-in,Completed,5.0
+ORD-00732,2026-03-29,20,Gulshan,Margherita Pizza,Pizza,3,1500,10,4500,4050.0,2390.45,Online Wallet,Dine-in,Completed,4.0
+ORD-00733,2026-02-22,17,Gulshan,Beef Burger,Fast Food,1,1100,15,1100,935.0,624.58,Online Wallet,Dine-in,Completed,3.0
+ORD-00734,2026-03-26,12,Clifton,French Fries,Snacks,1,350,0,350,350.0,223.7,Card,Takeaway,Completed,4.0
+ORD-00735,2026-02-28,22,Gulshan,French Fries,Snacks,2,350,0,700,700.0,356.12,Cash,Dine-in,Completed,5.0
+ORD-00736,2026-03-19,10,Gulshan,Margherita Pizza,Pizza,3,1500,0,4500,4500.0,2397.54,Cash,Delivery,Completed,4.0
+ORD-00737,2026-03-30,19,Clifton,Club Sandwich,Snacks,3,750,15,2250,1912.5,1297.1,Card,Delivery,Completed,5.0
+ORD-00738,2026-03-30,10,Gulshan,Club Sandwich,Snacks,2,750,0,1500,1500.0,678.78,Online Wallet,Dine-in,Completed,5.0
+ORD-00739,2026-01-27,22,Clifton,French Fries,Snacks,2,350,15,700,595.0,338.0,Cash,Dine-in,Completed,4.0
+ORD-00740,2026-03-01,22,DHA,Zinger Burger,Fast Food,1,950,0,950,950.0,427.77,Card,Takeaway,Completed,1.0
+ORD-00741,2026-02-27,22,Gulshan,Cold Coffee,Beverages,1,450,0,450,450.0,255.62,Cash,Delivery,Completed,5.0
+ORD-00742,2026-02-25,21,Gulshan,Club Sandwich,Snacks,3,750,15,2250,1912.5,1283.52,Card,Takeaway,Refunded,4.0
+ORD-00743,2026-03-17,13,Clifton,Cold Coffee,Beverages,3,450,5,1350,1282.5,648.4,Card,Delivery,Completed,2.0
+ORD-00744,2026-03-24,23,Clifton,Club Sandwich,Snacks,3,750,0,2250,2250.0,1234.45,Card,Dine-in,Completed,3.0
+ORD-00745,2026-01-25,20,Clifton,French Fries,Snacks,1,350,0,350,350.0,193.19,Online Wallet,Delivery,Completed,4.0
+ORD-00746,2026-02-07,18,Gulshan,Club Sandwich,Snacks,3,750,15,2250,1912.5,1326.71,Online Wallet,Dine-in,Completed,4.0
+ORD-00747,2026-01-12,19,DHA,French Fries,Snacks,1,350,0,350,350.0,161.22,Card,Dine-in,Completed,3.0
+ORD-00748,2026-01-07,15,Clifton,Chicken Biryani,Main Course,1,850,0,850,850.0,435.91,Cash,Dine-in,Completed,4.0
+ORD-00749,2026-01-15,17,DHA,Cold Coffee,Beverages,1,450,10,450,405.0,215.22,Cash,Delivery,Completed,4.0
+ORD-00750,2026-01-20,23,DHA,Fresh Lime,Beverages,2,250,0,500,500.0,301.83,Cash,Dine-in,Completed,5.0
+ORD-00751,2026-03-20,16,Gulshan,Beef Burger,Fast Food,2,1100,0,2200,2200.0,1214.18,Card,Dine-in,Completed,5.0
+ORD-00752,2026-02-26,18,Gulshan,Fresh Lime,Beverages,1,250,0,250,250.0,115.03,Cash,Takeaway,Completed,5.0
+ORD-00753,2026-01-01,19,DHA,Chicken Karahi,Main Course,2,2200,5,4400,4180.0,2238.47,Online Wallet,Takeaway,Completed,4.0
+ORD-00754,2026-03-27,17,DHA,Chicken Karahi,Main Course,1,2200,10,2200,1980.0,1165.23,Card,Takeaway,Completed,5.0
+ORD-00755,2026-03-08,10,Gulshan,Pepperoni Pizza,Pizza,3,1900,5,5700,5415.0,2609.76,Cash,Takeaway,Completed,4.0
+ORD-00756,2026-01-22,20,Gulshan,Club Sandwich,Snacks,1,750,0,750,750.0,443.73,Online Wallet,Delivery,Completed,5.0
+ORD-00757,2026-03-08,22,DHA,Margherita Pizza,Pizza,1,1500,15,1500,1275.0,903.31,Card,Dine-in,Completed,5.0
+ORD-00758,2026-03-09,20,Clifton,Cold Coffee,Beverages,3,450,15,1350,1147.5,708.78,Online Wallet,Delivery,Completed,4.0
+ORD-00759,2026-02-14,20,Clifton,Club Sandwich,Snacks,2,750,0,1500,1500.0,662.87,Online Wallet,Dine-in,Completed,4.0
+ORD-00760,2026-03-11,20,Gulshan,Margherita Pizza,Pizza,1,1500,10,1500,1350.0,845.2,Cash,Dine-in,Completed,5.0
+ORD-00761,2026-03-11,23,Gulshan,Cold Coffee,Beverages,1,450,0,450,450.0,274.0,Card,Takeaway,Completed,5.0
+ORD-00762,2026-02-15,19,Gulshan,Beef Burger,Fast Food,1,1100,15,1100,935.0,731.22,Card,Takeaway,Completed,5.0
+ORD-00763,2026-03-16,22,DHA,Cold Coffee,Beverages,2,450,15,900,765.0,533.73,Card,Delivery,Completed,5.0
+ORD-00764,2026-03-15,14,Gulshan,Zinger Burger,Fast Food,2,950,10,1900,1710.0,1162.33,Card,Takeaway,Completed,3.0
+ORD-00765,2026-02-24,15,Gulshan,Club Sandwich,Snacks,1,750,0,750,750.0,397.85,Card,Delivery,Completed,4.0
+ORD-00766,2026-03-17,20,DHA,Fresh Lime,Beverages,1,250,5,250,237.5,161.68,Online Wallet,Takeaway,Completed,5.0
+ORD-00767,2026-02-23,19,Clifton,Zinger Burger,Fast Food,1,950,0,950,950.0,518.74,Online Wallet,Dine-in,Cancelled,5.0
+ORD-00768,2026-02-28,18,Clifton,French Fries,Snacks,1,350,0,350,350.0,232.91,Card,Dine-in,Cancelled,3.0
+ORD-00769,2026-03-15,18,DHA,Margherita Pizza,Pizza,1,1500,0,1500,1500.0,675.92,Card,Dine-in,Completed,5.0
+ORD-00770,2026-01-19,16,DHA,Cold Coffee,Beverages,1,450,0,450,450.0,293.02,Cash,Dine-in,Completed,4.0
+ORD-00771,2026-01-09,19,DHA,Chicken Biryani,Main Course,1,850,10,850,765.0,425.44,Card,Delivery,Completed,5.0
+ORD-00772,2026-01-17,21,Clifton,Zinger Burger,Fast Food,1,950,5,950,902.5,587.13,Card,Dine-in,Completed,5.0
+ORD-00773,2026-03-27,18,Clifton,Cold Coffee,Beverages,1,450,0,450,450.0,294.33,Card,Delivery,Completed,4.0
+ORD-00774,2026-01-12,21,Clifton,Zinger Burger,Fast Food,2,950,10,1900,1710.0,1109.27,Cash,Delivery,Completed,4.0
+ORD-00775,2026-01-25,20,Clifton,Cold Coffee,Beverages,1,450,0,450,450.0,301.0,Cash,Dine-in,Completed,5.0
+ORD-00776,2026-03-10,17,Clifton,Zinger Burger,Fast Food,4,950,0,3800,3800.0,2373.32,Card,Dine-in,Completed,5.0
+ORD-00777,2026-03-19,23,Gulshan,Pepperoni Pizza,Pizza,1,1900,0,1900,1900.0,1040.79,Card,Dine-in,Completed,5.0
+ORD-00778,2026-02-10,20,Gulshan,Club Sandwich,Snacks,1,750,0,750,750.0,506.06,Card,Dine-in,Completed,3.0
+ORD-00779,2026-02-22,21,Gulshan,Zinger Burger,Fast Food,1,950,0,950,950.0,443.82,Card,Dine-in,Completed,4.0
+ORD-00780,2026-02-11,17,Gulshan,Margherita Pizza,Pizza,1,1500,0,1500,1500.0,650.23,Card,Delivery,Completed,5.0
+ORD-00781,2026-02-19,19,DHA,Beef Burger,Fast Food,1,1100,0,1100,1100.0,594.94,Online Wallet,Dine-in,Completed,5.0
+ORD-00782,2026-01-03,17,Gulshan,Margherita Pizza,Pizza,1,1500,10,1500,1350.0,893.29,,Delivery,Completed,4.0
+ORD-00783,2026-01-11,23,Clifton,Fresh Lime,Beverages,1,250,0,250,250.0,129.26,Card,Delivery,Completed,4.0
+ORD-00784,2026-01-01,23,DHA,French Fries,Snacks,4,350,10,1400,1260.0,693.29,Card,Delivery,Completed,4.0
+ORD-00785,2026-03-29,22,Gulshan,Club Sandwich,Snacks,4,750,15,3000,2550.0,1425.95,Online Wallet,Delivery,Completed,4.0
+ORD-00786,2026-02-08,21,DHA,Beef Burger,Fast Food,1,1100,0,1100,1100.0,699.52,Cash,Delivery,Refunded,4.0
+ORD-00787,2026-02-10,17,DHA,Pepperoni Pizza,Pizza,2,1900,15,3800,3230.0,2043.29,Cash,Takeaway,Refunded,5.0
+ORD-00788,2026-02-12,10,Gulshan,Chicken Biryani,Main Course,3,850,0,2550,2550.0,1499.59,Online Wallet,Dine-in,Completed,4.0
+ORD-00789,2026-03-31,22,Clifton,French Fries,Snacks,2,350,10,700,630.0,308.77,Cash,Delivery,Completed,4.0
+ORD-00790,2026-01-16,18,Clifton,Pepperoni Pizza,Pizza,4,1900,5,7600,7220.0,4827.07,Cash,Dine-in,Completed,4.0
+ORD-00791,2026-01-25,17,DHA,French Fries,Snacks,1,350,15,350,297.5,148.8,Cash,Dine-in,Cancelled,5.0
+ORD-00792,2026-03-22,19,DHA,Margherita Pizza,Pizza,2,1500,0,3000,3000.0,1442.72,Card,Delivery,Completed,5.0
+ORD-00793,2026-01-27,22,DHA,Chicken Biryani,Main Course,1,850,15,850,722.5,444.54,Cash,Delivery,Completed,3.0
+ORD-00794,2026-03-14,21,Clifton,Cold Coffee,Beverages,2,450,0,900,900.0,515.63,Cash,Delivery,Completed,5.0
+ORD-00795,2026-02-05,21,DHA,Chicken Karahi,Main Course,3,2200,0,6600,6600.0,4474.19,Online Wallet,Delivery,Completed,5.0
+ORD-00796,2026-01-01,23,DHA,Club Sandwich,Snacks,2,750,15,1500,1275.0,650.23,Card,Dine-in,Completed,5.0
+ORD-00797,2026-03-01,17,DHA,French Fries,Snacks,1,350,0,350,350.0,227.43,Online Wallet,Takeaway,Completed,4.0
+ORD-00798,2026-02-20,23,Clifton,Chicken Karahi,Main Course,1,2200,10,2200,1980.0,1385.99,Card,Dine-in,Completed,5.0
+ORD-00799,2026-01-26,14,Gulshan,Zinger Burger,Fast Food,1,950,0,950,950.0,553.62,Online Wallet,Delivery,Completed,5.0
+ORD-00800,2026-02-02,22,Clifton,Chicken Karahi,Main Course,1,2200,0,2200,2200.0,1472.44,Cash,Dine-in,Completed,5.0
+ORD-00801,2026-03-21,15,Gulshan,French Fries,Snacks,2,350,15,700,595.0,375.26,Card,Takeaway,Refunded,5.0
+ORD-00802,2026-03-30,19,Clifton,Beef Burger,Fast Food,2,1100,0,2200,2200.0,1449.73,Card,Dine-in,Completed,3.0
+ORD-00803,2026-01-08,20,Clifton,Fresh Lime,Beverages,1,250,5,250,237.5,131.11,Online Wallet,Delivery,Completed,1.0
+ORD-00804,2026-02-19,18,Gulshan,French Fries,Snacks,2,350,10,700,630.0,406.7,Card,Delivery,Cancelled,4.0
+ORD-00805,2026-01-25,20,Clifton,Beef Burger,Fast Food,1,1100,10,1100,990.0,666.0,Cash,Delivery,Completed,4.0
+ORD-00806,2026-02-15,17,Gulshan,Club Sandwich,Snacks,1,750,10,750,675.0,401.7,Cash,Takeaway,Completed,4.0
+ORD-00807,2026-03-07,15,DHA,Pepperoni Pizza,Pizza,1,1900,10,1900,1710.0,1181.09,Card,Takeaway,Completed,5.0
+ORD-00808,2026-03-08,19,Gulshan,Cold Coffee,Beverages,2,450,0,900,900.0,391.41,Card,Takeaway,Completed,3.0
+ORD-00809,2026-01-26,19,DHA,Chicken Karahi,Main Course,2,2200,0,4400,4400.0,2064.62,Online Wallet,Delivery,Completed,4.0
+ORD-00810,2026-03-16,18,Gulshan,Cold Coffee,Beverages,4,450,10,1800,1620.0,896.23,Card,Dine-in,Completed,5.0
+ORD-00811,2026-03-23,17,DHA,Chicken Karahi,Main Course,2,2200,5,4400,4180.0,2561.76,Online Wallet,Takeaway,Completed,3.0
+ORD-00812,2026-01-24,20,DHA,Chicken Biryani,Main Course,1,850,0,850,850.0,436.09,Cash,Delivery,Completed,4.0
+ORD-00813,2026-02-16,16,Clifton,Chicken Biryani,Main Course,4,850,0,3400,3400.0,1602.88,Cash,Takeaway,Completed,5.0
+ORD-00814,2026-02-01,22,Clifton,Zinger Burger,Fast Food,1,950,0,950,950.0,607.19,Cash,Takeaway,Completed,5.0
+ORD-00815,2026-01-15,18,Gulshan,Pepperoni Pizza,Pizza,3,1900,0,5700,5700.0,3070.09,Online Wallet,Delivery,Completed,5.0
+ORD-00816,2026-01-09,16,DHA,Beef Burger,Fast Food,1,1100,0,1100,1100.0,689.34,Card,Delivery,Completed,4.0
+ORD-00817,2026-03-23,22,Gulshan,Chicken Karahi,Main Course,3,2200,10,6600,5940.0,3779.85,Card,Dine-in,Completed,2.0
+ORD-00818,2026-02-05,16,DHA,Zinger Burger,Fast Food,3,950,10,2850,2565.0,1853.4,Online Wallet,Delivery,Completed,2.0
+ORD-00819,2026-03-07,18,Gulshan,Club Sandwich,Snacks,2,750,15,1500,1275.0,922.94,Card,Delivery,Completed,4.0
+ORD-00820,2026-03-30,20,Clifton,French Fries,Snacks,2,350,5,700,665.0,380.22,Online Wallet,Dine-in,Completed,3.0
+ORD-00821,2026-01-26,19,Gulshan,French Fries,Snacks,3,350,5,1050,997.5,500.68,Card,Takeaway,Completed,4.0
+ORD-00822,2026-01-18,20,Clifton,Beef Burger,Fast Food,1,1100,10,1100,990.0,562.55,Card,Takeaway,Completed,4.0
+ORD-00823,2026-02-25,18,Gulshan,Club Sandwich,Snacks,1,750,5,750,712.5,376.82,Card,Delivery,Completed,2.0
+ORD-00824,2026-01-11,13,Gulshan,Margherita Pizza,Pizza,3,1500,10,4500,4050.0,2529.58,Cash,Dine-in,Completed,2.0
+ORD-00825,2026-01-05,17,Clifton,Fresh Lime,Beverages,1,250,0,250,250.0,148.88,Card,Dine-in,Completed,5.0
+ORD-00826,2026-01-18,17,DHA,Fresh Lime,Beverages,3,250,0,750,750.0,465.16,Card,Delivery,Completed,5.0
+ORD-00827,2026-01-02,17,Gulshan,French Fries,Snacks,2,350,0,700,700.0,451.51,Card,Dine-in,Completed,4.0
+ORD-00828,2026-03-12,14,DHA,French Fries,Snacks,2,350,5,700,665.0,356.0,Online Wallet,Takeaway,Completed,3.0
+ORD-00829,2026-02-27,15,Gulshan,Fresh Lime,Beverages,1,250,0,250,250.0,142.54,,Delivery,Cancelled,5.0
+ORD-00830,2026-02-13,21,DHA,Chicken Karahi,Main Course,1,2200,15,2200,1870.0,1354.5,Card,Delivery,Completed,1.0
+ORD-00831,2026-01-05,21,Clifton,Zinger Burger,Fast Food,1,950,0,950,950.0,539.34,Card,Takeaway,Completed,3.0
+ORD-00832,2026-02-20,18,Clifton,Beef Burger,Fast Food,1,1100,0,1100,1100.0,597.79,Card,Dine-in,Cancelled,3.0
+ORD-00833,2026-03-28,11,DHA,Fresh Lime,Beverages,1,250,15,250,212.5,144.22,Card,Dine-in,Completed,4.0
+ORD-00834,2026-03-26,10,DHA,Fresh Lime,Beverages,1,250,0,250,250.0,128.96,Card,Dine-in,Completed,5.0
+ORD-00835,2026-01-17,23,Gulshan,Fresh Lime,Beverages,1,250,15,250,212.5,109.47,Cash,Takeaway,Completed,4.0
+ORD-00836,2026-03-27,20,Clifton,French Fries,Snacks,1,350,10,350,315.0,232.46,Card,Takeaway,Completed,3.0
+ORD-00837,2026-01-19,17,Clifton,French Fries,Snacks,1,350,5,350,332.5,202.04,Card,Takeaway,Completed,4.0
+ORD-00838,2026-01-06,22,DHA,Beef Burger,Fast Food,1,1100,5,1100,1045.0,561.18,Online Wallet,Dine-in,Completed,4.0
+ORD-00839,2026-01-23,20,Gulshan,Cold Coffee,Beverages,2,450,5,900,855.0,468.01,Card,Delivery,Completed,5.0
+ORD-00840,2026-01-31,21,Clifton,Zinger Burger,Fast Food,1,950,15,950,807.5,531.82,Online Wallet,Dine-in,Completed,5.0
+ORD-00841,2026-02-22,14,DHA,Fresh Lime,Beverages,1,250,0,250,250.0,109.97,Card,Takeaway,Completed,3.0
+ORD-00842,2026-01-27,21,DHA,Fresh Lime,Beverages,1,250,0,250,250.0,109.76,Card,Delivery,Completed,4.0
+ORD-00843,2026-01-25,22,Clifton,Club Sandwich,Snacks,1,750,0,750,750.0,337.36,Card,Takeaway,Completed,4.0
+ORD-00844,2026-01-11,15,Gulshan,Fresh Lime,Beverages,2,250,15,500,425.0,333.5,Cash,Dine-in,Completed,5.0
+ORD-00845,2026-01-23,13,Clifton,Margherita Pizza,Pizza,1,1500,15,1500,1275.0,782.43,Card,Dine-in,Completed,4.0
+ORD-00846,2026-01-23,19,Clifton,Chicken Karahi,Main Course,2,2200,15,4400,3740.0,2456.95,Online Wallet,Delivery,Completed,5.0
+ORD-00847,2026-03-26,20,DHA,Beef Burger,Fast Food,1,1100,0,1100,1100.0,588.98,Cash,Dine-in,Completed,4.0
+ORD-00848,2026-01-31,10,Clifton,Chicken Karahi,Main Course,1,2200,5,2200,2090.0,939.98,Online Wallet,Dine-in,Completed,3.0
+ORD-00849,2026-01-13,14,Clifton,Zinger Burger,Fast Food,2,950,0,1900,1900.0,1003.35,Online Wallet,Dine-in,Completed,5.0
+ORD-00850,2026-03-11,14,Gulshan,Club Sandwich,Snacks,3,750,0,2250,2250.0,1080.96,Card,Delivery,Completed,4.0
+ORD-00851,2026-02-19,17,Gulshan,Chicken Karahi,Main Course,1,2200,0,2200,2200.0,1300.35,Cash,Dine-in,Completed,4.0
+ORD-00852,2026-03-18,21,Clifton,French Fries,Snacks,4,350,0,1400,1400.0,847.36,Cash,Takeaway,Cancelled,5.0
+ORD-00853,2026-03-18,23,Gulshan,Pepperoni Pizza,Pizza,4,1900,15,7600,6460.0,3959.81,Card,Dine-in,Completed,5.0
+ORD-00854,2026-03-30,18,Clifton,Pepperoni Pizza,Pizza,4,1900,15,7600,6460.0,4144.69,Card,Takeaway,Completed,4.0
+ORD-00855,2026-01-30,20,DHA,Fresh Lime,Beverages,2,250,0,500,500.0,240.24,Cash,Delivery,Completed,4.0
+ORD-00856,2026-02-01,17,Gulshan,Cold Coffee,Beverages,1,450,0,450,450.0,232.82,Online Wallet,Dine-in,Completed,4.0
+ORD-00857,2026-03-18,18,Gulshan,French Fries,Snacks,2,350,0,700,700.0,318.44,Online Wallet,Takeaway,Completed,5.0
+ORD-00858,2026-02-06,17,Clifton,Chicken Biryani,Main Course,1,850,15,850,722.5,430.21,Cash,Delivery,Completed,5.0
+ORD-00859,2026-01-29,19,DHA,Cold Coffee,Beverages,3,450,10,1350,1215.0,679.89,Cash,Dine-in,Completed,2.0
+ORD-00860,2026-01-19,22,Gulshan,Chicken Karahi,Main Course,1,2200,0,2200,2200.0,1262.98,Online Wallet,Dine-in,Cancelled,4.0
+ORD-00861,2026-03-01,16,DHA,Margherita Pizza,Pizza,1,1500,0,1500,1500.0,725.52,Online Wallet,Takeaway,Completed,5.0
+ORD-00862,2026-01-26,23,Gulshan,Margherita Pizza,Pizza,3,1500,5,4500,4275.0,1983.62,Card,Takeaway,Completed,4.0
+ORD-00863,2026-03-20,18,DHA,Club Sandwich,Snacks,2,750,5,1500,1425.0,637.73,Online Wallet,Delivery,Completed,3.0
+ORD-00864,2026-01-23,18,Gulshan,Margherita Pizza,Pizza,1,1500,0,1500,1500.0,806.91,Card,Dine-in,Completed,5.0
+ORD-00865,2026-01-26,19,DHA,Zinger Burger,Fast Food,3,950,0,2850,2850.0,1206.51,Card,Takeaway,Completed,5.0
+ORD-00866,2026-02-17,13,Gulshan,Club Sandwich,Snacks,1,750,15,750,637.5,507.57,Card,Delivery,Completed,
+ORD-00867,2026-02-25,21,DHA,Margherita Pizza,Pizza,2,1500,15,3000,2550.0,1531.89,Online Wallet,Dine-in,Completed,5.0
+ORD-00868,2026-02-24,18,Gulshan,Chicken Karahi,Main Course,1,2200,0,2200,2200.0,1451.08,Online Wallet,Delivery,Completed,5.0
+ORD-00869,2026-02-03,17,Clifton,Cold Coffee,Beverages,1,450,15,450,382.5,206.24,Cash,Dine-in,Completed,3.0
+ORD-00870,2026-01-12,14,DHA,Club Sandwich,Snacks,1,750,10,750,675.0,504.96,Cash,Takeaway,Completed,4.0
+ORD-00871,2026-02-08,20,Clifton,Fresh Lime,Beverages,4,250,15,1000,850.0,650.53,Cash,Dine-in,Completed,5.0
+ORD-00872,2026-02-14,18,Gulshan,Zinger Burger,Fast Food,1,950,0,950,950.0,628.71,Card,Dine-in,Completed,3.0
+ORD-00873,2026-03-31,19,Gulshan,Club Sandwich,Snacks,1,750,15,750,637.5,371.23,Online Wallet,Dine-in,Completed,3.0
+ORD-00874,2026-01-24,16,Clifton,Fresh Lime,Beverages,3,250,5,750,712.5,425.58,Cash,Dine-in,Completed,4.0
+ORD-00875,2026-02-22,20,Gulshan,French Fries,Snacks,2,350,10,700,630.0,313.87,Card,Dine-in,Completed,4.0
+ORD-00876,2026-02-13,21,DHA,Chicken Biryani,Main Course,2,850,5,1700,1615.0,928.46,Cash,Delivery,Completed,4.0
+ORD-00877,2026-01-06,20,DHA,Beef Burger,Fast Food,1,1100,0,1100,1100.0,569.44,Card,Takeaway,Cancelled,5.0
+ORD-00878,2026-03-19,23,DHA,Club Sandwich,Snacks,1,750,15,750,637.5,488.58,Online Wallet,Takeaway,Completed,4.0
+ORD-00879,2026-01-08,22,Gulshan,Pepperoni Pizza,Pizza,3,1900,0,5700,5700.0,2398.57,Cash,Delivery,Completed,3.0
+ORD-00880,2026-03-09,20,DHA,Margherita Pizza,Pizza,3,1500,0,4500,4500.0,2321.06,Online Wallet,Takeaway,Completed,5.0
+ORD-00881,2026-01-01,23,Clifton,Pepperoni Pizza,Pizza,1,1900,0,1900,1900.0,1229.48,Card,Dine-in,Completed,5.0
+ORD-00882,2026-02-21,23,Clifton,Cold Coffee,Beverages,2,450,0,900,900.0,478.13,Online Wallet,Dine-in,Cancelled,5.0
+ORD-00883,2026-02-07,22,Clifton,Cold Coffee,Beverages,1,450,0,450,450.0,290.77,Online Wallet,Dine-in,Completed,3.0
+ORD-00884,2026-01-12,19,Gulshan,Margherita Pizza,Pizza,2,1500,10,3000,2700.0,2030.03,Card,Delivery,Completed,4.0
+ORD-00885,2026-02-01,14,Gulshan,Chicken Karahi,Main Course,1,2200,15,2200,1870.0,1324.35,Cash,Takeaway,Refunded,5.0
+ORD-00886,2026-02-05,22,Gulshan,Chicken Karahi,Main Course,2,2200,15,4400,3740.0,2392.89,Online Wallet,Delivery,Completed,5.0
+ORD-00887,2026-01-12,20,DHA,Pepperoni Pizza,Pizza,3,1900,10,5700,5130.0,3529.71,Online Wallet,Delivery,Completed,5.0
+ORD-00888,2026-02-18,17,Gulshan,Fresh Lime,Beverages,4,250,5,1000,950.0,630.2,Cash,Dine-in,Completed,4.0
+ORD-00889,2026-03-17,15,DHA,Chicken Karahi,Main Course,2,2200,0,4400,4400.0,2503.33,Online Wallet,Delivery,Completed,1.0
+ORD-00890,2026-01-08,18,Clifton,Cold Coffee,Beverages,1,450,5,450,427.5,303.64,Cash,Delivery,Completed,5.0
+ORD-00891,2026-03-17,19,DHA,Chicken Karahi,Main Course,1,2200,0,2200,2200.0,1231.9,Cash,Takeaway,Completed,5.0
+ORD-00892,2026-01-19,22,Clifton,Cold Coffee,Beverages,1,450,15,450,382.5,266.85,Card,Takeaway,Completed,4.0
+ORD-00893,2026-03-30,20,DHA,Beef Burger,Fast Food,1,1100,15,1100,935.0,626.16,Online Wallet,Takeaway,Completed,2.0
+ORD-00894,2026-02-12,23,Clifton,Zinger Burger,Fast Food,2,950,0,1900,1900.0,1216.95,Cash,Dine-in,Completed,5.0
+ORD-00895,2026-02-20,15,DHA,Margherita Pizza,Pizza,4,1500,15,6000,5100.0,3943.31,Card,Takeaway,Completed,5.0
+ORD-00896,2026-02-14,17,Clifton,Club Sandwich,Snacks,1,750,10,750,675.0,456.72,Online Wallet,Takeaway,Cancelled,3.0
+ORD-00897,2026-02-11,21,Gulshan,Cold Coffee,Beverages,3,450,0,1350,1350.0,865.28,Online Wallet,Dine-in,Completed,4.0
+ORD-00898,2026-03-03,21,Gulshan,Margherita Pizza,Pizza,3,1500,0,4500,4500.0,2145.22,Card,Delivery,Completed,5.0
+ORD-00899,2026-01-14,16,DHA,Zinger Burger,Fast Food,1,950,5,950,902.5,566.82,Card,Dine-in,Completed,5.0
+ORD-00900,2026-01-16,15,Gulshan,Fresh Lime,Beverages,2,250,10,500,450.0,266.4,Cash,Dine-in,Completed,4.0
+ORD-00901,2026-03-04,18,Clifton,Margherita Pizza,Pizza,2,1500,0,3000,3000.0,1769.18,Online Wallet,Dine-in,Completed,5.0
+ORD-00902,2026-03-25,10,Gulshan,Club Sandwich,Snacks,1,750,15,750,637.5,401.8,Card,Delivery,Completed,5.0
+ORD-00903,2026-03-07,19,Gulshan,Chicken Karahi,Main Course,1,2200,10,2200,1980.0,1488.76,Online Wallet,Dine-in,Completed,4.0
+ORD-00904,2026-03-24,13,Clifton,Club Sandwich,Snacks,1,750,0,750,750.0,334.39,Cash,Takeaway,Completed,5.0
+ORD-00905,2026-01-03,20,Clifton,Club Sandwich,Snacks,1,750,10,750,675.0,467.78,Online Wallet,Delivery,Completed,5.0
+ORD-00906,2026-03-25,22,Clifton,Beef Burger,Fast Food,2,1100,0,2200,2200.0,1476.37,Online Wallet,Dine-in,Completed,1.0
+ORD-00907,2026-02-27,20,DHA,Pepperoni Pizza,Pizza,1,1900,0,1900,1900.0,1082.09,Cash,Dine-in,Completed,5.0
+ORD-00908,2026-03-06,23,Gulshan,Margherita Pizza,Pizza,1,1500,10,1500,1350.0,696.93,Card,Dine-in,Completed,5.0
+ORD-00909,2026-03-08,19,DHA,Margherita Pizza,Pizza,2,1500,5,3000,2850.0,1369.09,Online Wallet,Delivery,Completed,4.0
+ORD-00910,2026-03-30,16,Gulshan,Beef Burger,Fast Food,2,1100,0,2200,2200.0,1059.62,Cash,Delivery,Completed,4.0
+ORD-00911,2026-03-17,13,DHA,Pepperoni Pizza,Pizza,1,1900,15,1900,1615.0,1105.42,Online Wallet,Dine-in,Completed,4.0
+ORD-00912,2026-01-11,16,DHA,Margherita Pizza,Pizza,2,1500,15,3000,2550.0,1371.73,Online Wallet,Delivery,Completed,5.0
+ORD-00913,2026-02-17,19,DHA,Cold Coffee,Beverages,2,450,10,900,810.0,519.56,Card,Dine-in,Completed,5.0
+ORD-00914,2026-02-01,20,Clifton,Beef Burger,Fast Food,1,1100,10,1100,990.0,493.46,Cash,Takeaway,Completed,5.0
+ORD-00915,2026-02-04,14,Gulshan,Zinger Burger,Fast Food,3,950,0,2850,2850.0,1399.77,Card,Dine-in,Refunded,5.0
+ORD-00916,2026-01-16,22,DHA,Zinger Burger,Fast Food,1,950,0,950,950.0,544.44,Online Wallet,Delivery,Completed,5.0
+ORD-00917,2026-03-12,23,DHA,Margherita Pizza,Pizza,2,1500,0,3000,3000.0,1393.18,Online Wallet,Delivery,Completed,5.0
+ORD-00918,2026-03-10,15,Clifton,Fresh Lime,Beverages,2,250,5,500,475.0,271.99,Online Wallet,Dine-in,Completed,5.0
+ORD-00919,2026-01-19,21,Clifton,Club Sandwich,Snacks,2,750,0,1500,1500.0,650.62,Cash,Delivery,Refunded,5.0
+ORD-00920,2026-02-28,19,DHA,Zinger Burger,Fast Food,1,950,0,950,950.0,596.22,Online Wallet,Delivery,Completed,5.0
+ORD-00921,2026-01-30,19,Gulshan,Margherita Pizza,Pizza,2,1500,0,3000,3000.0,1999.01,Online Wallet,Dine-in,Completed,2.0
+ORD-00922,2026-01-31,17,Gulshan,Beef Burger,Fast Food,1,1100,0,1100,1100.0,486.19,Card,Delivery,Cancelled,4.0
+ORD-00923,2026-01-18,22,DHA,French Fries,Snacks,1,350,15,350,297.5,237.81,Cash,Delivery,Completed,3.0
+ORD-00924,2026-01-01,23,Clifton,Club Sandwich,Snacks,2,750,15,1500,1275.0,764.57,Online Wallet,Delivery,Completed,2.0
+ORD-00925,2026-02-27,16,Gulshan,Zinger Burger,Fast Food,2,950,10,1900,1710.0,1244.48,Online Wallet,Takeaway,Completed,5.0
+ORD-00926,2026-02-24,18,Clifton,French Fries,Snacks,1,350,0,350,350.0,235.25,Cash,Takeaway,Completed,4.0
+ORD-00927,2026-02-07,18,Clifton,Margherita Pizza,Pizza,1,1500,15,1500,1275.0,876.16,Online Wallet,Dine-in,Cancelled,5.0
+ORD-00928,2026-03-21,18,Gulshan,French Fries,Snacks,1,350,0,350,350.0,203.01,Card,Delivery,Completed,3.0
+ORD-00929,2026-02-15,20,DHA,Chicken Biryani,Main Course,1,850,5,850,807.5,400.66,Cash,Takeaway,Completed,1.0
+ORD-00930,2026-03-26,18,Clifton,Margherita Pizza,Pizza,1,1500,5,1500,1425.0,775.98,Card,Dine-in,Completed,5.0
+ORD-00931,2026-03-26,10,Clifton,French Fries,Snacks,1,350,0,350,350.0,214.99,Cash,Dine-in,Completed,3.0
+ORD-00932,2026-01-06,11,DHA,Zinger Burger,Fast Food,1,950,15,950,807.5,480.81,Online Wallet,Takeaway,Completed,3.0
+ORD-00933,2026-03-04,18,DHA,Fresh Lime,Beverages,1,250,15,250,212.5,151.43,Online Wallet,Delivery,Completed,5.0
+ORD-00934,2026-02-19,15,Gulshan,Zinger Burger,Fast Food,1,950,0,950,950.0,594.8,Online Wallet,Dine-in,Completed,2.0
+ORD-00935,2026-02-13,19,Gulshan,Club Sandwich,Snacks,4,750,15,3000,2550.0,1266.26,Card,Dine-in,Completed,5.0
+ORD-00936,2026-03-07,23,DHA,Zinger Burger,Fast Food,1,950,0,950,950.0,612.45,Cash,Takeaway,Completed,5.0
+ORD-00937,2026-01-14,20,Gulshan,Fresh Lime,Beverages,2,250,0,500,500.0,339.03,Cash,Dine-in,Completed,4.0
+ORD-00938,2026-02-05,16,DHA,Chicken Karahi,Main Course,3,2200,5,6600,6270.0,2802.31,Card,Delivery,Completed,4.0
+ORD-00939,2026-03-23,19,DHA,Chicken Karahi,Main Course,1,2200,5,2200,2090.0,1198.1,Cash,Takeaway,Completed,4.0
+ORD-00940,2026-02-14,10,DHA,Club Sandwich,Snacks,1,750,0,750,750.0,350.44,Cash,Takeaway,Completed,4.0
+ORD-00941,2026-03-19,18,Gulshan,Beef Burger,Fast Food,1,1100,0,1100,1100.0,733.22,Online Wallet,Dine-in,Completed,5.0
+ORD-00942,2026-01-17,20,Gulshan,Pepperoni Pizza,Pizza,0,1900,0,1900,1900.0,1165.01,Online Wallet,Takeaway,Completed,3.0
+ORD-00943,2026-02-19,20,Clifton,Beef Burger,Fast Food,3,1100,0,3300,3300.0,1926.16,Cash,Dine-in,Completed,5.0
+ORD-00944,2026-01-13,21,Gulshan,Beef Burger,Fast Food,3,1100,10,3300,2970.0,1680.21,Online Wallet,Delivery,Refunded,3.0
+ORD-00945,2026-01-17,22,Clifton,Chicken Karahi,Main Course,1,2200,15,2200,1870.0,1068.44,Card,Takeaway,Completed,4.0
+ORD-00946,2026-01-16,23,Gulshan,Club Sandwich,Snacks,1,750,5,750,712.5,417.13,Online Wallet,Takeaway,Completed,5.0
+ORD-00947,2026-01-17,23,DHA,Margherita Pizza,Pizza,1,1500,10,1500,1350.0,653.71,Card,Delivery,Completed,4.0
+ORD-00948,2026-03-07,21,DHA,Beef Burger,Fast Food,1,1100,10,1100,990.0,571.87,Cash,Dine-in,Completed,1.0
+ORD-00949,2026-03-15,21,Clifton,Chicken Karahi,Main Course,2,2200,0,4400,4400.0,2853.75,Online Wallet,Delivery,Completed,4.0
+ORD-00950,2026-01-29,17,DHA,Margherita Pizza,Pizza,2,1500,10,3000,2700.0,1352.9,Cash,Delivery,Completed,3.0
+ORD-00951,2026-02-05,17,Clifton,Zinger Burger,Fast Food,1,950,0,950,950.0,557.68,Cash,Dine-in,Completed,5.0
+ORD-00952,2026-03-22,21,Clifton,Cold Coffee,Beverages,4,450,0,1800,1800.0,794.96,Cash,Takeaway,Completed,5.0
+ORD-00953,2026-02-07,22,DHA,Pepperoni Pizza,Pizza,4,1900,15,7600,6460.0,4804.26,Cash,Takeaway,Completed,5.0
+ORD-00954,2026-03-10,23,Clifton,Cold Coffee,Beverages,1,450,15,450,382.5,269.51,Online Wallet,Delivery,Completed,4.0
+ORD-00955,2026-02-26,22,Gulshan,Chicken Karahi,Main Course,1,2200,0,2200,2200.0,1256.71,Card,Dine-in,Completed,5.0
+ORD-00956,2026-02-25,16,Gulshan,Pepperoni Pizza,Pizza,1,1900,5,1900,1805.0,844.28,Cash,Delivery,Completed,4.0
+ORD-00957,2026-01-24,22,Gulshan,Margherita Pizza,Pizza,1,1500,0,1500,1500.0,975.25,Cash,Dine-in,Completed,2.0
+ORD-00958,2026-02-01,20,Gulshan,French Fries,Snacks,3,350,5,1050,997.5,468.36,Online Wallet,Dine-in,Completed,4.0
+ORD-00959,2026-01-03,15,DHA,Beef Burger,Fast Food,2,1100,15,2200,1870.0,1458.64,Cash,Delivery,Completed,4.0
+ORD-00960,2026-01-02,14,Clifton,Beef Burger,Fast Food,1,1100,0,1100,1100.0,705.88,Card,Dine-in,Completed,4.0
+ORD-00961,2026-03-03,20,Gulshan,Zinger Burger,Fast Food,1,950,10,950,855.0,569.93,Cash,Delivery,Completed,4.0
+ORD-00962,2026-03-07,19,Clifton,Club Sandwich,Snacks,1,750,0,750,750.0,319.68,Card,Dine-in,Completed,5.0
+ORD-00963,2026-03-29,14,Gulshan,Club Sandwich,Snacks,2,750,15,1500,1275.0,950.89,Cash,Dine-in,Completed,5.0
+ORD-00964,2026-02-06,23,Gulshan,Pepperoni Pizza,Pizza,1,1900,0,1900,1900.0,856.47,Online Wallet,Dine-in,Completed,3.0
+ORD-00965,2026-03-09,22,Clifton,Pepperoni Pizza,Pizza,2,1900,15,3800,3230.0,2016.14,Card,Takeaway,Completed,5.0
+ORD-00966,2026-02-04,21,Gulshan,French Fries,Snacks,2,350,0,700,700.0,441.55,Cash,Delivery,Completed,3.0
+ORD-00967,2026-01-19,14,Clifton,Club Sandwich,Snacks,1,750,5,750,712.5,473.86,Card,Dine-in,Completed,3.0
+ORD-00968,2026-01-17,19,DHA,Zinger Burger,Fast Food,2,950,0,1900,1900.0,955.74,Online Wallet,Delivery,Completed,4.0
+ORD-00969,2026-03-25,20,Gulshan,Chicken Karahi,Main Course,1,2200,10,2200,1980.0,1208.34,Card,Dine-in,Completed,4.0
+ORD-00970,2026-02-23,16,DHA,Fresh Lime,Beverages,2,250,15,500,425.0,315.47,Cash,Dine-in,Completed,5.0
+ORD-00971,2026-01-03,12,Gulshan,Pepperoni Pizza,Pizza,1,1900,0,1900,1900.0,1252.93,Card,Takeaway,Completed,3.0
+ORD-00972,2026-03-12,15,Clifton,Club Sandwich,Snacks,1,750,0,750,750.0,325.89,Cash,Takeaway,Cancelled,5.0
+ORD-00973,2026-03-31,20,Clifton,Club Sandwich,Snacks,1,750,15,750,637.5,335.67,Cash,Dine-in,Completed,3.0
+ORD-00974,2026-01-19,22,Gulshan,Beef Burger,Fast Food,1,1100,0,1100,1100.0,624.79,Card,Delivery,Completed,3.0
+ORD-00975,2026-03-09,21,DHA,Margherita Pizza,Pizza,1,1500,15,1500,1275.0,761.56,Cash,Dine-in,Completed,2.0
+ORD-00976,2026-03-24,10,Clifton,Chicken Biryani,Main Course,2,850,0,1700,1700.0,936.46,Card,Delivery,Completed,5.0
+ORD-00977,2026-02-03,23,Gulshan,Cold Coffee,Beverages,1,450,15,450,382.5,215.6,Online Wallet,Takeaway,Completed,5.0
+ORD-00978,2026-01-17,16,Clifton,Chicken Karahi,Main Course,1,2200,0,2200,2200.0,1049.21,Online Wallet,Dine-in,Completed,5.0
+ORD-00979,2026-03-01,18,DHA,French Fries,Snacks,1,350,15,350,297.5,183.86,Online Wallet,Takeaway,Completed,3.0
+ORD-00980,2026-01-14,18,Gulshan,Beef Burger,Fast Food,1,1100,10,1100,990.0,684.74,Online Wallet,Dine-in,Completed,2.0
+ORD-00981,2026-03-18,16,Gulshan,Chicken Biryani,Main Course,2,850,0,1700,1700.0,796.98,Card,Dine-in,Cancelled,5.0
+ORD-00982,2026-03-14,18,Gulshan,Chicken Biryani,Main Course,2,850,5,1700,1615.0,734.19,Card,Takeaway,Cancelled,5.0
+ORD-00983,2026-03-06,23,Gulshan,Chicken Karahi,Main Course,1,2200,5,2200,2090.0,1339.09,Card,Takeaway,Completed,5.0
+ORD-00984,2026-03-06,21,Gulshan,Beef Burger,Fast Food,1,1100,0,1100,1100.0,468.77,Card,Dine-in,Completed,3.0
+ORD-00985,2026-03-01,17,Clifton,Beef Burger,Fast Food,3,1100,0,3300,3300.0,2203.52,Online Wallet,Dine-in,Completed,5.0
+ORD-00986,2026-01-21,20,DHA,Fresh Lime,Beverages,1,250,15,250,212.5,144.57,Cash,Takeaway,Completed,4.0
+ORD-00987,2026-03-21,18,Clifton,Club Sandwich,Snacks,1,750,15,750,637.5,465.96,Online Wallet,Dine-in,Completed,5.0
+ORD-00988,2026-03-14,22,Gulshan,French Fries,Snacks,1,350,0,350,350.0,159.98,Card,Dine-in,Completed,4.0
+ORD-00989,2026-01-22,18,Clifton,Margherita Pizza,Pizza,1,1500,0,1500,1500.0,854.84,Card,Takeaway,Completed,5.0
+ORD-00990,2026-02-02,23,DHA,French Fries,Snacks,2,350,0,700,700.0,465.05,Card,Takeaway,Completed,4.0
+ORD-00991,2026-03-21,23,Clifton,Zinger Burger,Fast Food,1,950,10,950,855.0,607.67,Card,Delivery,Completed,4.0
+ORD-00992,2026-03-29,21,Clifton,Chicken Biryani,Main Course,2,850,15,1700,1445.0,739.22,Cash,Dine-in,Completed,5.0
+ORD-00993,2026-02-07,17,Clifton,Club Sandwich,Snacks,1,750,5,750,712.5,481.5,Cash,Takeaway,Completed,4.0
+ORD-00994,2026-03-24,16,DHA,Fresh Lime,Beverages,3,250,5,750,712.5,336.28,,Dine-in,Completed,4.0
+ORD-00995,2026-01-09,21,DHA,Pepperoni Pizza,Pizza,1,1900,10,1900,1710.0,1038.23,Card,Dine-in,Completed,4.0
+ORD-00996,2026-03-02,23,Gulshan,Zinger Burger,Fast Food,2,950,0,1900,1900.0,1078.69,Card,Takeaway,Completed,5.0
+ORD-00997,2026-01-28,21,Clifton,Chicken Biryani,Main Course,1,850,0,850,850.0,567.53,Cash,Dine-in,Completed,3.0
+ORD-00998,2026-02-05,19,DHA,Club Sandwich,Snacks,1,750,15,750,637.5,403.03,Cash,Dine-in,Completed,3.0
+ORD-00999,2026-02-24,18,DHA,Pepperoni Pizza,Pizza,4,1900,0,7600,7600.0,3517.12,Online Wallet,Delivery,Completed,5.0
+ORD-01000,2026-03-31,22,Clifton,Club Sandwich,Snacks,1,750,15,750,637.5,426.21,Cash,Dine-in,Completed,5.0
+ORD-01001,2026-03-16,23,Clifton,Cold Coffee,Beverages,1,450,15,450,382.5,304.41,Online Wallet,Takeaway,Completed,1.0
+ORD-01002,2026-02-28,23,Clifton,Zinger Burger,Fast Food,1,950,0,950,950.0,427.06,Online Wallet,Dine-in,Completed,5.0
+ORD-01003,2026-01-17,16,DHA,French Fries,Snacks,2,350,10,700,630.0,311.74,Online Wallet,Delivery,Refunded,5.0
+ORD-01004,2026-03-18,23,Gulshan,Club Sandwich,Snacks,1,750,0,750,750.0,500.71,Card,Takeaway,Completed,1.0
+ORD-01005,2026-02-09,20,DHA,Fresh Lime,Beverages,2,250,0,500,500.0,300.91,Card,Takeaway,Completed,5.0
+ORD-01006,2026-02-24,16,Gulshan,Fresh Lime,Beverages,4,250,0,1000,1000.0,449.48,Online Wallet,Delivery,Completed,3.0
+ORD-01007,2026-02-25,19,Clifton,Club Sandwich,Snacks,1,750,15,750,637.5,449.27,Cash,Dine-in,Completed,5.0
+ORD-01008,2026-01-14,14,Clifton,Beef Burger,Fast Food,2,1100,10,2200,1980.0,1457.39,Online Wallet,Dine-in,Completed,5.0
+ORD-01009,2026-03-06,19,DHA,Cold Coffee,Beverages,2,450,15,900,765.0,445.84,Online Wallet,Takeaway,Completed,3.0
+ORD-01010,2026-03-02,22,Clifton,Beef Burger,Fast Food,1,1100,5,1100,1045.0,580.1,Card,Dine-in,Completed,5.0
+ORD-01011,2026-01-29,22,DHA,Fresh Lime,Beverages,1,250,15,250,212.5,122.19,Online Wallet,Dine-in,Completed,1.0
+ORD-01012,2026-02-23,22,Clifton,Chicken Biryani,Main Course,1,850,0,850,850.0,531.7,Online Wallet,Takeaway,Completed,4.0
+ORD-01013,2026-03-15,20,Clifton,Club Sandwich,Snacks,1,750,5,750,712.5,352.57,Card,Dine-in,Completed,5.0
+ORD-01014,2026-02-19,19,Gulshan,Zinger Burger,Fast Food,1,950,0,950,950.0,526.77,Online Wallet,Dine-in,Completed,5.0
+ORD-01015,2026-02-20,16,DHA,Margherita Pizza,Pizza,2,1500,0,3000,3000.0,1999.99,Cash,Delivery,Completed,5.0
+ORD-01016,2026-01-20,13,Clifton,Chicken Biryani,Main Course,2,850,10,1700,1530.0,1120.9,Online Wallet,Dine-in,Completed,5.0
+ORD-01017,2026-03-23,17,Gulshan,Pepperoni Pizza,Pizza,1,1900,15,1900,1615.0,1241.57,Online Wallet,Takeaway,Completed,5.0
+ORD-01018,2026-03-26,20,Gulshan,Chicken Biryani,Main Course,1,850,0,850,850.0,495.66,Cash,Takeaway,Completed,5.0
+ORD-01019,2026-01-16,14,DHA,Beef Burger,Fast Food,1,1100,0,1100,1100.0,717.86,Cash,Takeaway,Completed,3.0
+ORD-01020,2026-01-03,21,DHA,Club Sandwich,Snacks,1,750,15,750,637.5,329.88,Online Wallet,Takeaway,Completed,5.0
+ORD-01021,2026-01-24,20,Gulshan,Margherita Pizza,Pizza,1,1500,0,1500,1500.0,887.27,Card,Takeaway,Completed,4.0
+ORD-01022,2026-03-20,17,Clifton,Cold Coffee,Beverages,1,450,0,450,450.0,250.04,Cash,Delivery,Completed,1.0
+ORD-01023,2026-03-07,16,Gulshan,Zinger Burger,Fast Food,1,950,0,950,950.0,427.35,Cash,Delivery,Completed,5.0
+ORD-01024,2026-01-17,18,DHA,Margherita Pizza,Pizza,1,1500,0,1500,1500.0,1001.76,Card,Delivery,Completed,5.0
+ORD-01025,2026-02-25,16,Clifton,Fresh Lime,Beverages,3,250,0,750,750.0,363.77,Card,Takeaway,Completed,3.0
+ORD-01026,2026-03-17,19,DHA,Margherita Pizza,Pizza,1,1500,0,1500,1500.0,1001.97,Online Wallet,Delivery,Completed,4.0
+ORD-01027,2026-02-10,20,Clifton,Cold Coffee,Beverages,1,450,5,450,427.5,239.23,Cash,Takeaway,Completed,3.0
+ORD-01028,2026-01-05,22,Clifton,Fresh Lime,Beverages,1,250,5,250,237.5,124.08,Card,Takeaway,Completed,1.0
+ORD-01029,2026-01-24,13,DHA,Pepperoni Pizza,Pizza,1,1900,0,1900,1900.0,974.73,Cash,Takeaway,Completed,3.0
+ORD-01030,2026-02-10,21,Clifton,Chicken Biryani,Main Course,2,850,0,1700,1700.0,919.7,Cash,Takeaway,Completed,4.0
+ORD-01031,2026-01-28,20,Clifton,Fresh Lime,Beverages,1,250,10,250,225.0,123.07,Cash,Delivery,Completed,5.0
+ORD-01032,2026-02-23,12,Gulshan,Club Sandwich,Snacks,1,750,0,750,750.0,353.64,Card,Takeaway,Completed,3.0
+ORD-01033,2026-02-27,20,Clifton,Zinger Burger,Fast Food,2,950,10,1900,1710.0,987.13,Online Wallet,Dine-in,Completed,5.0
+ORD-01034,2026-02-06,20,DHA,Zinger Burger,Fast Food,3,950,5,2850,2707.5,1224.42,Online Wallet,Dine-in,Completed,2.0
+ORD-01035,2026-01-13,18,DHA,Club Sandwich,Snacks,2,750,0,1500,1500.0,753.7,Card,Delivery,Completed,2.0
+ORD-01036,2026-02-08,15,Clifton,French Fries,Snacks,1,350,15,350,297.5,235.01,Cash,Dine-in,Completed,3.0
+ORD-01037,2026-01-02,21,Gulshan,Zinger Burger,Fast Food,1,950,0,950,950.0,611.76,Cash,Delivery,Completed,5.0
+ORD-01038,2026-02-17,17,Gulshan,Fresh Lime,Beverages,4,250,15,1000,850.0,645.68,Cash,Takeaway,Completed,2.0
+ORD-01039,2026-02-12,16,,Cold Coffee,Beverages,2,450,5,900,855.0,441.16,Cash,Dine-in,Completed,4.0
+ORD-01040,2026-01-19,21,Gulshan,Cold Coffee,Beverages,3,450,5,1350,1282.5,790.55,Online Wallet,Takeaway,Completed,5.0
+ORD-01041,2026-02-05,17,Gulshan,Pepperoni Pizza,Pizza,2,1900,5,3800,3610.0,1819.12,Card,Delivery,Completed,5.0
+ORD-01042,2026-02-01,13,Gulshan,Chicken Karahi,Main Course,2,2200,0,4400,4400.0,2959.7,Card,Takeaway,Completed,3.0
+ORD-01043,2026-01-14,19,DHA,Pepperoni Pizza,Pizza,1,1900,10,1900,1710.0,1174.23,Online Wallet,Takeaway,Completed,5.0
+ORD-01044,2026-03-06,18,Clifton,Beef Burger,Fast Food,3,1100,0,3300,3300.0,2172.53,Online Wallet,Dine-in,Completed,5.0
+ORD-01045,2026-01-25,23,Gulshan,Beef Burger,Fast Food,1,1100,0,1100,1100.0,658.27,Cash,Takeaway,Completed,5.0
+ORD-01046,2026-01-15,11,DHA,Chicken Karahi,Main Course,1,2200,5,2200,2090.0,1030.98,Card,Takeaway,Completed,3.0
+ORD-01047,2026-03-12,19,Gulshan,Beef Burger,Fast Food,1,1100,0,1100,1100.0,505.08,Card,Takeaway,Completed,4.0
+ORD-01048,2026-01-07,16,DHA,Club Sandwich,Snacks,2,750,5,1500,1425.0,705.63,Online Wallet,Delivery,Completed,4.0
+ORD-01049,2026-02-25,14,Gulshan,Beef Burger,Fast Food,2,1100,15,2200,1870.0,1066.4,Online Wallet,Takeaway,Completed,4.0
+ORD-01050,2026-03-10,19,Gulshan,Beef Burger,Fast Food,1,1100,10,1100,990.0,662.06,Online Wallet,Delivery,Completed,4.0
+ORD-01051,2026-01-27,21,Gulshan,Zinger Burger,Fast Food,2,950,0,1900,1900.0,1112.63,Cash,Dine-in,Completed,4.0
+ORD-01052,2026-03-31,21,Clifton,Cold Coffee,Beverages,1,450,0,450,450.0,288.75,Cash,Dine-in,Completed,3.0
+ORD-01053,2026-02-28,18,DHA,Zinger Burger,Fast Food,4,950,15,3800,3230.0,2064.91,Cash,Dine-in,Completed,5.0
+ORD-01054,2026-01-02,19,Gulshan,Cold Coffee,Beverages,1,450,5,450,427.5,257.23,Cash,Dine-in,Completed,4.0
+ORD-01055,2026-02-07,21,Clifton,Chicken Karahi,Main Course,1,2200,0,2200,2200.0,1355.86,Card,Takeaway,Completed,4.0
+ORD-01056,2026-02-14,19,DHA,Fresh Lime,Beverages,1,250,5,250,237.5,121.48,Online Wallet,Takeaway,Completed,5.0
+ORD-01057,2026-03-26,21,DHA,Cold Coffee,Beverages,1,450,0,450,450.0,269.24,Cash,Delivery,Completed,5.0
+ORD-01058,2026-02-15,23,Clifton,French Fries,Snacks,1,350,10,350,315.0,214.43,Cash,Dine-in,Completed,5.0
+ORD-01059,2026-02-18,22,Clifton,Beef Burger,Fast Food,4,1100,15,4400,3740.0,2624.55,Cash,Takeaway,Completed,5.0
+ORD-01060,2026-02-14,17,Clifton,Pepperoni Pizza,Pizza,1,1900,5,1900,1805.0,1264.96,Online Wallet,Delivery,Completed,4.0
+ORD-01061,2026-03-20,21,Gulshan,Beef Burger,Fast Food,1,1100,5,1100,1045.0,624.07,Cash,Takeaway,Completed,5.0
+ORD-01062,2026-01-19,20,DHA,French Fries,Snacks,2,350,10,700,630.0,469.93,Card,Takeaway,Completed,2.0
+ORD-01063,2026-02-07,20,DHA,Chicken Biryani,Main Course,1,850,0,850,850.0,419.55,Cash,Takeaway,Completed,4.0
+ORD-01064,2026-01-01,21,Clifton,Chicken Biryani,Main Course,1,850,0,850,850.0,551.2,Cash,Dine-in,Completed,5.0
+ORD-01065,2026-01-19,11,Gulshan,Chicken Karahi,Main Course,1,2200,0,2200,2200.0,1090.34,Online Wallet,Delivery,Cancelled,4.0
+ORD-01066,2026-02-21,16,DHA,Beef Burger,Fast Food,3,1100,0,3300,3300.0,1898.26,Online Wallet,Dine-in,Completed,5.0
+ORD-01067,2026-01-26,18,Clifton,Margherita Pizza,Pizza,1,1500,10,1500,1350.0,707.81,Card,Delivery,Completed,3.0
+ORD-01068,2026-02-25,19,DHA,Beef Burger,Fast Food,1,1100,5,1100,1045.0,660.52,Card,Takeaway,Completed,4.0
+ORD-01069,2026-02-23,21,Gulshan,Club Sandwich,Snacks,1,750,10,750,675.0,320.15,Online Wallet,Takeaway,Completed,5.0
+ORD-01070,2026-03-16,20,DHA,Fresh Lime,Beverages,1,250,10,250,225.0,140.31,Cash,Takeaway,Completed,5.0
+ORD-01071,2026-03-01,17,Gulshan,Fresh Lime,Beverages,1,250,0,250,250.0,110.5,Card,Delivery,Refunded,3.0
+ORD-01072,2026-02-07,15,Clifton,Cold Coffee,Beverages,1,450,0,450,450.0,290.12,Online Wallet,Delivery,Completed,2.0
+ORD-01073,2026-01-27,15,Clifton,Fresh Lime,Beverages,1,250,15,250,212.5,167.87,Cash,Takeaway,Completed,5.0
+ORD-01074,2026-01-01,10,Gulshan,French Fries,Snacks,2,350,0,700,700.0,314.88,Online Wallet,Dine-in,Completed,4.0
+ORD-01075,2026-01-14,12,DHA,French Fries,Snacks,1,350,10,350,315.0,187.39,Card,Dine-in,Completed,5.0
+ORD-01076,2026-03-11,20,Gulshan,Margherita Pizza,Pizza,2,1500,15,3000,2550.0,1602.52,Online Wallet,Dine-in,Completed,3.0
+ORD-01077,2026-03-26,16,DHA,Chicken Karahi,Main Course,1,2200,15,2200,1870.0,1324.19,Online Wallet,Dine-in,Completed,5.0
+ORD-01078,2026-03-05,21,DHA,Pepperoni Pizza,Pizza,2,1900,5,3800,3610.0,1977.19,Cash,Dine-in,Completed,4.0
+ORD-01079,2026-01-16,20,Clifton,Cold Coffee,Beverages,1,450,10,450,405.0,224.42,Card,Dine-in,Completed,5.0
+ORD-01080,2026-02-15,10,Clifton,Zinger Burger,Fast Food,1,950,15,950,807.5,512.21,Online Wallet,Dine-in,Completed,4.0
+ORD-01081,2026-03-09,18,DHA,Club Sandwich,Snacks,1,750,0,750,750.0,442.9,Card,Delivery,Completed,5.0
+ORD-01082,2026-01-18,18,Clifton,Margherita Pizza,Pizza,2,1500,15,3000,2550.0,1496.29,Card,Takeaway,Completed,5.0
+ORD-01083,2026-03-19,20,DHA,Zinger Burger,Fast Food,2,950,10,1900,1710.0,1181.05,Online Wallet,Delivery,Completed,4.0
+ORD-01084,2026-03-21,15,Gulshan,Club Sandwich,Snacks,1,750,0,750,750.0,481.15,Card,Delivery,Completed,4.0
+ORD-01085,2026-01-30,18,Gulshan,Chicken Karahi,Main Course,1,2200,0,2200,2200.0,1340.51,Cash,Delivery,Refunded,4.0
+ORD-01086,2026-01-05,22,DHA,Beef Burger,Fast Food,1,1100,0,1100,1100.0,635.47,Cash,Delivery,Cancelled,4.0
+ORD-01087,2026-01-18,19,Gulshan,Cold Coffee,Beverages,1,450,0,450,450.0,218.54,Online Wallet,Dine-in,Completed,4.0
+ORD-01088,2026-03-09,21,Gulshan,Chicken Karahi,Main Course,1,2200,0,2200,2200.0,1283.85,Cash,Takeaway,Completed,5.0
+ORD-01089,2026-03-14,21,Clifton,Fresh Lime,Beverages,3,250,0,750,750.0,351.13,Online Wallet,Takeaway,Completed,3.0
+ORD-01090,2026-01-27,20,Gulshan,Cold Coffee,Beverages,2,450,10,900,810.0,460.39,Cash,Takeaway,Completed,4.0
+ORD-01091,2026-02-18,17,Gulshan,Beef Burger,Fast Food,2,1100,0,2200,2200.0,1371.53,Cash,Delivery,Completed,4.0
+ORD-01092,2026-01-03,17,Gulshan,Chicken Karahi,Main Course,2,2200,0,4400,4400.0,2903.08,Cash,Takeaway,Completed,2.0
+ORD-01093,2026-03-15,18,Clifton,Chicken Karahi,Main Course,3,2200,10,6600,5940.0,3630.08,Cash,Delivery,Completed,4.0
+ORD-01094,2026-02-03,18,Gulshan,Chicken Biryani,Main Course,1,850,5,850,807.5,414.65,Cash,Delivery,Completed,5.0
+ORD-01095,2026-02-12,20,Gulshan,Chicken Biryani,Main Course,1,850,0,850,850.0,535.05,Card,Dine-in,Completed,5.0
+ORD-01096,2026-03-18,15,Gulshan,Cold Coffee,Beverages,3,450,10,1350,1215.0,735.05,Cash,Takeaway,Completed,4.0
+ORD-01097,2026-03-25,22,Gulshan,Pepperoni Pizza,Pizza,1,1900,0,1900,1900.0,1184.08,Cash,Dine-in,Completed,4.0
+ORD-01098,2026-02-18,18,Clifton,Chicken Biryani,Main Course,1,850,0,850,850.0,442.55,Card,Delivery,Completed,3.0
+ORD-01099,2026-02-26,18,Gulshan,Beef Burger,Fast Food,3,1100,0,3300,3300.0,1687.84,,Dine-in,Completed,4.0
+ORD-01100,2026-01-30,23,Clifton,Club Sandwich,Snacks,2,750,10,1500,1350.0,851.54,Cash,Dine-in,Completed,2.0
+ORD-01101,2026-01-17,20,DHA,French Fries,Snacks,1,350,0,350,350.0,175.59,Cash,Delivery,Completed,4.0
+ORD-01102,2026-03-26,20,Clifton,Beef Burger,Fast Food,2,1100,0,2200,2200.0,1067.11,Card,Dine-in,Completed,4.0
+ORD-01103,2026-02-08,17,DHA,Pepperoni Pizza,Pizza,2,1900,0,3800,3800.0,2454.54,Online Wallet,Delivery,Completed,4.0
+ORD-01104,2026-01-07,19,Gulshan,Pepperoni Pizza,Pizza,3,1900,15,5700,4845.0,3802.74,Online Wallet,Dine-in,Completed,4.0
+ORD-01105,2026-03-12,15,Clifton,Chicken Karahi,Main Course,1,2200,15,2200,1870.0,1390.97,Card,Delivery,Refunded,5.0
+ORD-01106,2026-01-15,20,Gulshan,Chicken Biryani,Main Course,1,850,0,850,850.0,416.74,Cash,Takeaway,Completed,5.0
+ORD-01107,2026-02-19,12,Gulshan,French Fries,Snacks,1,350,5,350,332.5,182.0,Online Wallet,Takeaway,Completed,4.0
+ORD-01108,2026-03-26,22,DHA,Margherita Pizza,Pizza,1,1500,0,1500,1500.0,995.52,Card,Delivery,Completed,3.0
+ORD-01109,2026-01-04,19,Clifton,Pepperoni Pizza,Pizza,2,1900,10,3800,3420.0,2024.87,Cash,Dine-in,Completed,4.0
+ORD-01110,2026-03-28,20,Clifton,Margherita Pizza,Pizza,3,1500,10,4500,4050.0,2432.3,Card,Dine-in,Completed,5.0
+ORD-01111,2026-03-01,21,Gulshan,Chicken Karahi,Main Course,1,2200,0,2200,2200.0,1084.56,Online Wallet,Takeaway,Completed,4.0
+ORD-01112,2026-02-20,17,Clifton,Chicken Biryani,Main Course,2,850,0,1700,1700.0,832.79,Cash,Dine-in,Completed,4.0
+ORD-01113,2026-03-26,10,Gulshan,Pepperoni Pizza,Pizza,2,1900,0,3800,3800.0,2034.48,Card,Takeaway,Completed,5.0
+ORD-01114,2026-03-13,17,DHA,Chicken Karahi,Main Course,1,2200,10,2200,1980.0,1461.01,Cash,Takeaway,Completed,3.0
+ORD-01115,2026-02-05,16,Clifton,Margherita Pizza,Pizza,3,1500,0,4500,4500.0,2156.08,Cash,Dine-in,Completed,3.0
+ORD-01116,2026-01-05,12,Gulshan,Zinger Burger,Fast Food,2,950,5,1900,1805.0,1084.47,Online Wallet,Takeaway,Completed,5.0
+ORD-01117,2026-01-03,18,DHA,Pepperoni Pizza,Pizza,1,1900,0,1900,1900.0,1094.69,Cash,Delivery,Completed,2.0
+ORD-01118,2026-01-27,20,Gulshan,Pepperoni Pizza,Pizza,2,1900,15,3800,3230.0,2006.98,Cash,Takeaway,Completed,5.0
+ORD-01119,2026-02-16,23,Gulshan,Pepperoni Pizza,Pizza,4,1900,15,7600,6460.0,3932.44,Cash,Takeaway,Completed,2.0
+ORD-01120,2026-01-20,18,Clifton,Cold Coffee,Beverages,1,450,10,450,405.0,213.74,Online Wallet,Delivery,Completed,5.0
+ORD-01121,2026-01-28,15,Clifton,Club Sandwich,Snacks,2,750,0,1500,1500.0,886.25,Cash,Dine-in,Completed,5.0
+ORD-01122,2026-01-29,21,Gulshan,Cold Coffee,Beverages,1,450,10,450,405.0,262.75,Online Wallet,Dine-in,Completed,5.0
+ORD-01123,2026-03-26,22,Gulshan,Fresh Lime,Beverages,1,250,0,250,250.0,122.5,Card,Dine-in,Completed,5.0
+ORD-01124,2026-02-16,21,DHA,Chicken Karahi,Main Course,1,2200,15,2200,1870.0,1480.21,Card,Dine-in,Completed,4.0
+ORD-01125,2026-03-06,17,,Beef Burger,Fast Food,3,1100,15,3300,2805.0,1801.4,Online Wallet,Dine-in,Completed,5.0
+ORD-01126,2026-02-01,17,DHA,Club Sandwich,Snacks,2,750,15,1500,1275.0,683.87,Cash,Dine-in,Completed,4.0
+ORD-01127,2026-03-06,16,DHA,Zinger Burger,Fast Food,2,950,15,1900,1615.0,1233.43,Cash,Dine-in,Completed,3.0
+ORD-01128,2026-02-03,15,DHA,Fresh Lime,Beverages,2,250,5,500,475.0,306.57,Cash,Delivery,Completed,3.0
+ORD-01129,2026-01-10,22,DHA,Zinger Burger,Fast Food,1,950,10,950,855.0,625.9,Online Wallet,Delivery,Completed,4.0
+ORD-01130,2026-02-07,20,Gulshan,Beef Burger,Fast Food,1,1100,0,1100,1100.0,631.16,Cash,Delivery,Refunded,5.0
+ORD-01131,2026-02-27,17,Gulshan,Club Sandwich,Snacks,2,750,15,1500,1275.0,955.57,Online Wallet,Dine-in,Completed,5.0
+ORD-01132,2026-03-17,18,DHA,Fresh Lime,Beverages,1,250,0,250,250.0,143.58,Card,Takeaway,Completed,3.0
+ORD-01133,2026-03-17,19,Clifton,Margherita Pizza,Pizza,3,1500,0,4500,4500.0,2161.75,Online Wallet,Delivery,Completed,4.0
+ORD-01134,2026-02-24,23,Clifton,Margherita Pizza,Pizza,1,1500,0,1500,1500.0,925.35,Online Wallet,Dine-in,Completed,4.0
+ORD-01135,2026-02-05,17,DHA,Cold Coffee,Beverages,3,450,0,1350,1350.0,601.91,Card,Takeaway,Completed,3.0
+ORD-01136,2026-01-22,21,Clifton,Margherita Pizza,Pizza,3,1500,0,4500,4500.0,3046.9,Card,Dine-in,Cancelled,3.0
+ORD-01137,2026-03-12,11,Clifton,Fresh Lime,Beverages,2,250,0,500,500.0,287.79,Cash,Dine-in,Completed,4.0
+ORD-01138,2026-01-04,19,DHA,Pepperoni Pizza,Pizza,1,1900,10,1900,1710.0,1008.69,Card,Dine-in,Completed,5.0
+ORD-01139,2026-01-16,22,Clifton,French Fries,Snacks,3,350,5,1050,997.5,512.81,Online Wallet,Dine-in,Refunded,5.0
+ORD-01140,2026-01-11,18,Clifton,Chicken Karahi,Main Course,2,2200,0,4400,4400.0,2027.3,Online Wallet,Delivery,Completed,5.0
+ORD-01141,2026-03-30,23,DHA,Pepperoni Pizza,Pizza,3,1900,0,5700,5700.0,3036.27,Cash,Delivery,Completed,5.0
+ORD-01142,2026-03-22,15,Gulshan,Chicken Biryani,Main Course,3,850,15,2550,2167.5,1076.28,Online Wallet,Dine-in,Completed,4.0
+ORD-01143,2026-01-20,15,Gulshan,French Fries,Snacks,2,350,15,700,595.0,384.4,Online Wallet,Delivery,Completed,5.0
+ORD-01144,2026-01-01,21,Clifton,Club Sandwich,Snacks,1,750,10,750,675.0,434.19,Card,Delivery,Completed,4.0
+ORD-01145,2026-03-16,23,Gulshan,Chicken Karahi,Main Course,2,2200,5,4400,4180.0,2454.85,Card,Delivery,Completed,4.0
+ORD-01146,2026-03-22,14,DHA,Club Sandwich,Snacks,2,750,10,1500,1350.0,817.57,Card,Takeaway,Completed,4.0
+ORD-01147,2026-03-26,21,DHA,Club Sandwich,Snacks,1,750,5,750,712.5,501.48,Online Wallet,Dine-in,Completed,5.0
+ORD-01148,2026-03-03,17,DHA,French Fries,Snacks,2,350,15,700,595.0,336.74,Cash,Delivery,Completed,5.0
+ORD-01149,2026-02-03,17,DHA,Pepperoni Pizza,Pizza,1,1900,5,1900,1805.0,1008.05,Online Wallet,Dine-in,Completed,4.0
+ORD-01150,2026-01-06,16,Clifton,Margherita Pizza,Pizza,1,1500,0,1500,1500.0,853.28,Cash,Delivery,Completed,5.0
+ORD-01151,2026-01-17,18,DHA,Cold Coffee,Beverages,1,450,15,450,382.5,191.47,Card,Delivery,Completed,2.0
+ORD-01152,2026-01-07,15,Clifton,Fresh Lime,Beverages,1,250,10,250,225.0,117.9,Cash,Takeaway,Completed,5.0
+ORD-01153,2026-02-17,23,Gulshan,Pepperoni Pizza,Pizza,1,1900,10,1900,1710.0,1160.27,Online Wallet,Dine-in,Completed,4.0
+ORD-01154,2026-03-04,20,Gulshan,Chicken Biryani,Main Course,1,850,0,850,850.0,362.36,Card,Delivery,Completed,3.0
+ORD-01155,2026-02-18,22,Clifton,Club Sandwich,Snacks,1,750,15,750,637.5,485.94,Online Wallet,Delivery,Completed,5.0
+ORD-01156,2026-02-23,15,DHA,Chicken Biryani,Main Course,1,850,10,850,765.0,490.68,Cash,Delivery,Completed,5.0
+ORD-01157,2026-02-11,19,Clifton,Club Sandwich,Snacks,1,750,0,750,750.0,373.92,Online Wallet,Takeaway,Completed,4.0
+ORD-01158,2026-02-24,19,Clifton,Beef Burger,Fast Food,1,1100,5,1100,1045.0,622.44,Online Wallet,Dine-in,Completed,4.0
+ORD-01159,2026-03-05,19,Gulshan,Club Sandwich,Snacks,3,750,10,2250,2025.0,1363.03,Card,Dine-in,Completed,4.0
+ORD-01160,2026-03-03,22,Gulshan,Cold Coffee,Beverages,1,450,0,450,450.0,227.89,Online Wallet,Dine-in,Refunded,3.0
+ORD-01161,2026-03-04,22,Clifton,Cold Coffee,Beverages,1,450,0,450,450.0,236.17,Cash,Dine-in,Completed,5.0
+ORD-01162,2026-02-02,11,Clifton,Club Sandwich,Snacks,1,750,0,750,750.0,477.69,Card,Dine-in,Completed,4.0
+ORD-01163,2026-01-27,23,DHA,Fresh Lime,Beverages,2,250,10,500,450.0,274.98,Online Wallet,Takeaway,Completed,4.0
+ORD-01164,2026-01-11,21,Clifton,Beef Burger,Fast Food,1,1100,0,1100,1100.0,569.45,Cash,Dine-in,Completed,3.0
+ORD-01165,2026-01-15,22,Clifton,Chicken Biryani,Main Course,3,850,5,2550,2422.5,1184.19,Online Wallet,Takeaway,Completed,4.0
+ORD-01166,2026-02-07,22,DHA,Beef Burger,Fast Food,1,1100,0,1100,1100.0,667.9,Online Wallet,Takeaway,Completed,4.0
+ORD-01167,2026-01-22,20,Clifton,Zinger Burger,Fast Food,1,950,15,950,807.5,449.5,Online Wallet,Takeaway,Completed,4.0
+ORD-01168,2026-01-27,23,Clifton,Pepperoni Pizza,Pizza,3,1900,15,5700,4845.0,3870.35,Card,Dine-in,Completed,4.0
+ORD-01169,2026-01-23,16,Clifton,Zinger Burger,Fast Food,1,950,0,950,950.0,476.02,Card,Takeaway,Completed,3.0
+ORD-01170,2026-03-21,20,Clifton,French Fries,Snacks,2,350,0,700,700.0,357.78,Cash,Dine-in,Completed,4.0
+ORD-01171,2026-02-24,19,Clifton,Cold Coffee,Beverages,2,450,0,900,900.0,524.13,Online Wallet,Delivery,Completed,3.0
+ORD-01172,2026-03-17,17,Clifton,Zinger Burger,Fast Food,1,950,0,950,950.0,468.16,Online Wallet,Delivery,Completed,5.0
+ORD-01173,2026-02-12,23,Clifton,Cold Coffee,Beverages,2,450,10,900,810.0,519.52,Online Wallet,Takeaway,Completed,3.0
+ORD-01174,2026-01-01,20,DHA,Chicken Karahi,Main Course,4,2200,0,8800,8800.0,5822.8,Cash,Takeaway,Completed,2.0
+ORD-01175,2026-01-07,19,Gulshan,Zinger Burger,Fast Food,1,950,5,950,902.5,504.08,Cash,Delivery,Completed,4.0
+ORD-01176,2026-02-19,13,Gulshan,French Fries,Snacks,1,350,10,350,315.0,175.84,Cash,Delivery,Completed,5.0
+ORD-01177,2026-01-19,17,DHA,Club Sandwich,Snacks,2,750,5,1500,1425.0,901.09,Online Wallet,Takeaway,Completed,3.0
+ORD-01178,2026-02-16,16,Gulshan,French Fries,Snacks,2,350,0,700,700.0,426.59,Card,Takeaway,Completed,3.0
+ORD-01179,2026-01-02,20,DHA,Chicken Karahi,Main Course,1,2200,10,2200,1980.0,1035.48,Card,Delivery,Completed,
+ORD-01180,2026-03-19,18,Clifton,Margherita Pizza,Pizza,1,1500,0,1500,1500.0,880.25,Card,Takeaway,Refunded,5.0
+ORD-01181,2026-03-15,20,DHA,Chicken Biryani,Main Course,3,850,5,2550,2422.5,1732.16,Online Wallet,Delivery,Completed,5.0
+ORD-01182,2026-01-14,15,Gulshan,Chicken Biryani,Main Course,1,850,10,850,765.0,554.63,Cash,Takeaway,Completed,5.0
+ORD-01183,2026-01-16,14,Gulshan,Chicken Biryani,Main Course,1,850,15,850,722.5,370.77,Online Wallet,Delivery,Completed,5.0
+ORD-01184,2026-02-12,20,Clifton,Pepperoni Pizza,Pizza,3,1900,0,5700,5700.0,3736.28,Cash,Delivery,Cancelled,4.0
+ORD-01185,2026-03-27,17,Gulshan,Chicken Biryani,Main Course,1,850,10,850,765.0,389.6,Card,Delivery,Completed,3.0
+ORD-01186,2026-03-06,23,Clifton,Club Sandwich,Snacks,1,750,15,750,637.5,479.21,Card,Dine-in,Completed,4.0
+ORD-01187,2026-03-14,22,Gulshan,Beef Burger,Fast Food,2,1100,5,2200,2090.0,974.43,Cash,Takeaway,Completed,4.0
+ORD-01188,2026-01-03,19,Gulshan,Zinger Burger,Fast Food,2,950,0,1900,1900.0,1113.15,Card,Delivery,Completed,5.0
+ORD-01189,2026-01-25,16,DHA,Zinger Burger,Fast Food,1,950,5,950,902.5,573.36,Card,Dine-in,Completed,5.0
+ORD-01190,2026-02-04,19,DHA,Chicken Karahi,Main Course,1,2200,0,2200,2200.0,1072.35,Online Wallet,Takeaway,Completed,4.0
+ORD-01191,2026-03-24,16,Clifton,Fresh Lime,Beverages,1,250,15,250,212.5,149.66,Card,Dine-in,Cancelled,4.0
+ORD-01192,2026-01-27,16,Clifton,Club Sandwich,Snacks,1,750,15,750,637.5,470.27,Online Wallet,Delivery,Completed,5.0
+ORD-01193,2026-01-12,17,Clifton,Fresh Lime,Beverages,2,250,0,500,500.0,238.37,Online Wallet,Delivery,Cancelled,3.0
+ORD-01194,2026-01-18,20,DHA,French Fries,Snacks,2,350,0,700,700.0,396.61,Online Wallet,Dine-in,Completed,5.0
+ORD-01195,2026-01-02,22,DHA,Zinger Burger,Fast Food,1,950,0,950,950.0,482.16,Card,Dine-in,Completed,4.0
+ORD-01196,2026-01-24,20,DHA,Chicken Biryani,Main Course,1,850,10,850,765.0,457.87,Card,Dine-in,Completed,4.0
+ORD-01197,2026-02-17,12,Gulshan,Cold Coffee,Beverages,1,450,15,450,382.5,235.93,Online Wallet,Dine-in,Cancelled,4.0
+ORD-01198,2026-02-04,16,Clifton,Cold Coffee,Beverages,1,450,0,450,450.0,208.19,Online Wallet,Delivery,Completed,3.0
+ORD-01199,2026-03-14,12,Gulshan,Zinger Burger,Fast Food,1,950,0,950,950.0,593.78,Card,Takeaway,Completed,4.0
+ORD-01200,2026-02-28,18,Gulshan,Chicken Biryani,Main Course,2,850,0,1700,1700.0,1104.27,Cash,Takeaway,Completed,3.0
